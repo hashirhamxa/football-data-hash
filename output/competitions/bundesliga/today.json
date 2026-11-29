@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-11-28T17:51:45.557780+00:00",
+  "generated_at": "2026-11-29T00:14:15.004315+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-11-28",
-  "target_day_name": "Saturday",
-  "total_events": 1,
+  "target_date_pkt": "2026-11-29",
+  "target_day_name": "Sunday",
+  "total_events": 3,
   "events": [
     {
-      "event_id": "bundesliga-2026-11-28-1730-vfb-stuttgart-eintracht-frankfurt",
-      "event_name": "Eintracht Frankfurt at VfB Stuttgart",
+      "event_id": "bundesliga-2026-11-29-1430-sc-freiburg-rb-leipzig",
+      "event_name": "RB Leipzig at SC Freiburg",
       "competition": {
         "id": "bundesliga",
         "name": "German Bundesliga",
@@ -25,38 +25,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-11-28",
-      "match_date": "2026-11-28",
-      "match_date_utc": "2026-11-28",
-      "match_date_pkt": "2026-11-28",
-      "start_time_utc": "2026-11-28T17:30:00Z",
-      "start_time_pkt": "2026-11-28T22:30:00+05:00",
-      "start_timestamp": 1795887000,
-      "display_date": "2026-11-28",
-      "display_time": "10:30 PM",
+      "source_date": "2026-11-29",
+      "match_date": "2026-11-29",
+      "match_date_utc": "2026-11-29",
+      "match_date_pkt": "2026-11-29",
+      "start_time_utc": "2026-11-29T14:30:00Z",
+      "start_time_pkt": "2026-11-29T19:30:00+05:00",
+      "start_timestamp": 1795962600,
+      "display_date": "2026-11-29",
+      "display_time": "07:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "VfB Stuttgart",
-        "slug": "vfb-stuttgart",
-        "espn_id": "134",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+        "name": "SC Freiburg",
+        "slug": "sc-freiburg",
+        "espn_id": "126",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "VfB Stuttgart",
+          "matched_name": "SC Freiburg",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Eintracht Frankfurt",
-        "slug": "eintracht-frankfurt",
-        "espn_id": "125",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+        "name": "RB Leipzig",
+        "slug": "rb-leipzig",
+        "espn_id": "11420",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Eintracht Frankfurt",
+          "matched_name": "RB Leipzig",
           "is_fallback": false
         }
       },
@@ -66,8 +66,120 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-28T17:41:03.156662+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-11-28-1730-vfb-stuttgart-eintracht-frankfurt.png"
+      "last_updated": "2026-11-29T00:11:45.551947+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-11-29-1430-sc-freiburg-rb-leipzig.png"
+    },
+    {
+      "event_id": "bundesliga-2026-11-29-1630-tsg-hoffenheim-fc-augsburg",
+      "event_name": "FC Augsburg at TSG Hoffenheim",
+      "competition": {
+        "id": "bundesliga",
+        "name": "German Bundesliga",
+        "country": "Germany",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-11-29",
+      "match_date": "2026-11-29",
+      "match_date_utc": "2026-11-29",
+      "match_date_pkt": "2026-11-29",
+      "start_time_utc": "2026-11-29T16:30:00Z",
+      "start_time_pkt": "2026-11-29T21:30:00+05:00",
+      "start_timestamp": 1795969800,
+      "display_date": "2026-11-29",
+      "display_time": "09:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "TSG Hoffenheim",
+        "slug": "tsg-hoffenheim",
+        "espn_id": "7911",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "TSG Hoffenheim",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "FC Augsburg",
+        "slug": "fc-augsburg",
+        "espn_id": "3841",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC Augsburg",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-29T00:11:45.551947+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-11-29-1630-tsg-hoffenheim-fc-augsburg.png"
+    },
+    {
+      "event_id": "bundesliga-2026-11-29-1830-borussia-dortmund-bayer-leverkusen",
+      "event_name": "Bayer Leverkusen at Borussia Dortmund",
+      "competition": {
+        "id": "bundesliga",
+        "name": "German Bundesliga",
+        "country": "Germany",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-11-29",
+      "match_date": "2026-11-29",
+      "match_date_utc": "2026-11-29",
+      "match_date_pkt": "2026-11-29",
+      "start_time_utc": "2026-11-29T18:30:00Z",
+      "start_time_pkt": "2026-11-29T23:30:00+05:00",
+      "start_timestamp": 1795977000,
+      "display_date": "2026-11-29",
+      "display_time": "11:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Borussia Dortmund",
+        "slug": "borussia-dortmund",
+        "espn_id": "124",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Borussia Dortmund",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Bayer Leverkusen",
+        "slug": "bayer-leverkusen",
+        "espn_id": "131",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Bayer Leverkusen",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-29T00:11:45.551947+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-11-29-1830-borussia-dortmund-bayer-leverkusen.png"
     }
   ]
 }

@@ -7,8 +7,121 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-11-29T00:14:15.052148+00:00",
+  "generated_at": "2026-11-29T18:12:53.653463+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 0,
-  "events": []
+  "total_events": 2,
+  "events": [
+    {
+      "event_id": "fa-cup-2026-12-04-1930-wimborne-town-bradford-city",
+      "event_name": "Bradford City at Wimborne Town",
+      "competition": {
+        "id": "fa-cup",
+        "name": "English FA Cup",
+        "country": "England",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/40.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-05",
+      "start_time_utc": "2026-12-04T19:30:00Z",
+      "start_time_pkt": "2026-12-05T00:30:00+05:00",
+      "start_timestamp": 1796412600,
+      "display_date": "2026-12-05",
+      "display_time": "12:30 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Wimborne Town",
+        "slug": "wimborne-town",
+        "espn_id": "133370",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/wimborne-town.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Bradford City",
+        "slug": "bradford-city",
+        "espn_id": "387",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Bradford City",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-29T18:03:00.061192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fa-cup-2026-12-04-1930-wimborne-town-bradford-city.png"
+    },
+    {
+      "event_id": "fa-cup-2026-12-04-1945-wycombe-wanderers-milton-keynes-dons",
+      "event_name": "Milton Keynes Dons at Wycombe Wanderers",
+      "competition": {
+        "id": "fa-cup",
+        "name": "English FA Cup",
+        "country": "England",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/40.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-05",
+      "start_time_utc": "2026-12-04T19:45:00Z",
+      "start_time_pkt": "2026-12-05T00:45:00+05:00",
+      "start_timestamp": 1796413500,
+      "display_date": "2026-12-05",
+      "display_time": "12:45 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Wycombe Wanderers",
+        "slug": "wycombe-wanderers",
+        "espn_id": "344",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Wycombe Wanderers",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Milton Keynes Dons",
+        "slug": "milton-keynes-dons",
+        "espn_id": "390",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Milton Keynes Dons",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-29T18:03:00.061192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fa-cup-2026-12-04-1945-wycombe-wanderers-milton-keynes-dons.png"
+    }
+  ]
 }

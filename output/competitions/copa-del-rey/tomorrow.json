@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-11-30T01:02:43.878660+00:00",
+  "generated_at": "2026-11-30T21:23:57.446606+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-01",
-  "target_day_name": "Tuesday",
-  "total_events": 3,
+  "target_date_pkt": "2026-12-02",
+  "target_day_name": "Wednesday",
+  "total_events": 10,
   "events": [
     {
-      "event_id": "copa-del-rey-2026-12-01-1800-antequera-cf-levante",
-      "event_name": "Levante at Antequera CF",
+      "event_id": "copa-del-rey-2026-12-01-1900-albacete-las-palmas",
+      "event_name": "Las Palmas at Albacete",
       "competition": {
         "id": "copa-del-rey",
         "name": "Spanish Copa del Rey",
@@ -28,19 +28,131 @@
       "source_date": "2026-12-01",
       "match_date": "2026-12-01",
       "match_date_utc": "2026-12-01",
-      "match_date_pkt": "2026-12-01",
-      "start_time_utc": "2026-12-01T18:00:00Z",
-      "start_time_pkt": "2026-12-01T23:00:00+05:00",
-      "start_timestamp": 1796148000,
-      "display_date": "2026-12-01",
-      "display_time": "11:00 PM",
+      "match_date_pkt": "2026-12-02",
+      "start_time_utc": "2026-12-01T19:00:00Z",
+      "start_time_pkt": "2026-12-02T00:00:00+05:00",
+      "start_timestamp": 1796151600,
+      "display_date": "2026-12-02",
+      "display_time": "12:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Antequera CF",
-        "slug": "antequera-cf",
-        "espn_id": "9449",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/antequera-cf.png",
+        "name": "Albacete",
+        "slug": "albacete",
+        "espn_id": "2737",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Albacete",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Las Palmas",
+        "slug": "las-palmas",
+        "espn_id": "98",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Las Palmas",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-1900-albacete-las-palmas.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-01-1900-ponferradina-fc-andorra",
+      "event_name": "FC Andorra at Ponferradina",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-02",
+      "start_time_utc": "2026-12-01T19:00:00Z",
+      "start_time_pkt": "2026-12-02T00:00:00+05:00",
+      "start_timestamp": 1796151600,
+      "display_date": "2026-12-02",
+      "display_time": "12:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Ponferradina",
+        "slug": "ponferradina",
+        "espn_id": "5463",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5463.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Ponferradina",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "FC Andorra",
+        "slug": "fc-andorra",
+        "espn_id": "20179",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC Andorra",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-1900-ponferradina-fc-andorra.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-01-2000-cd-extremadura-real-betis",
+      "event_name": "Real Betis at CD Extremadura",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-02",
+      "start_time_utc": "2026-12-01T20:00:00Z",
+      "start_time_pkt": "2026-12-02T01:00:00+05:00",
+      "start_timestamp": 1796155200,
+      "display_date": "2026-12-02",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "CD Extremadura",
+        "slug": "cd-extremadura",
+        "espn_id": "22430",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/cd-extremadura.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -49,14 +161,14 @@
         }
       },
       "away_team": {
-        "name": "Levante",
-        "slug": "levante",
-        "espn_id": "1538",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+        "name": "Real Betis",
+        "slug": "real-betis",
+        "espn_id": "244",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Levante",
+          "matched_name": "Real Betis",
           "is_fallback": false
         }
       },
@@ -66,12 +178,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-30T01:00:15.371877+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-1800-antequera-cf-levante.png"
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-2000-cd-extremadura-real-betis.png"
     },
     {
-      "event_id": "copa-del-rey-2026-12-01-1800-reus-fc-reddis-racing-santander",
-      "event_name": "Racing Santander at Reus FC Reddis",
+      "event_id": "copa-del-rey-2026-12-01-2000-ce-europa-rayo-vallecano",
+      "event_name": "Rayo Vallecano at CE Europa",
       "competition": {
         "id": "copa-del-rey",
         "name": "Spanish Copa del Rey",
@@ -84,19 +196,19 @@
       "source_date": "2026-12-01",
       "match_date": "2026-12-01",
       "match_date_utc": "2026-12-01",
-      "match_date_pkt": "2026-12-01",
-      "start_time_utc": "2026-12-01T18:00:00Z",
-      "start_time_pkt": "2026-12-01T23:00:00+05:00",
-      "start_timestamp": 1796148000,
-      "display_date": "2026-12-01",
-      "display_time": "11:00 PM",
+      "match_date_pkt": "2026-12-02",
+      "start_time_utc": "2026-12-01T20:00:00Z",
+      "start_time_pkt": "2026-12-02T01:00:00+05:00",
+      "start_timestamp": 1796155200,
+      "display_date": "2026-12-02",
+      "display_time": "01:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Reus FC Reddis",
-        "slug": "reus-fc-reddis",
-        "espn_id": "131470",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/reus-fc-reddis.png",
+        "name": "CE Europa",
+        "slug": "ce-europa",
+        "espn_id": "21290",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/ce-europa.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -105,14 +217,14 @@
         }
       },
       "away_team": {
-        "name": "Racing Santander",
-        "slug": "racing-santander",
-        "espn_id": "87",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+        "name": "Rayo Vallecano",
+        "slug": "rayo-vallecano",
+        "espn_id": "101",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Racing Santander",
+          "matched_name": "Rayo Vallecano",
           "is_fallback": false
         }
       },
@@ -122,12 +234,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-30T01:00:15.371877+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-1800-reus-fc-reddis-racing-santander.png"
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-2000-ce-europa-rayo-vallecano.png"
     },
     {
-      "event_id": "copa-del-rey-2026-12-01-1830-huesca-girona",
-      "event_name": "Girona at Huesca",
+      "event_id": "copa-del-rey-2026-12-01-2000-fc-cartagena-elche",
+      "event_name": "Elche at FC Cartagena",
       "competition": {
         "id": "copa-del-rey",
         "name": "Spanish Copa del Rey",
@@ -140,35 +252,35 @@
       "source_date": "2026-12-01",
       "match_date": "2026-12-01",
       "match_date_utc": "2026-12-01",
-      "match_date_pkt": "2026-12-01",
-      "start_time_utc": "2026-12-01T18:30:00Z",
-      "start_time_pkt": "2026-12-01T23:30:00+05:00",
-      "start_timestamp": 1796149800,
-      "display_date": "2026-12-01",
-      "display_time": "11:30 PM",
+      "match_date_pkt": "2026-12-02",
+      "start_time_utc": "2026-12-01T20:00:00Z",
+      "start_time_pkt": "2026-12-02T01:00:00+05:00",
+      "start_timestamp": 1796155200,
+      "display_date": "2026-12-02",
+      "display_time": "01:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Huesca",
-        "slug": "huesca",
-        "espn_id": "5413",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5413.png",
+        "name": "FC Cartagena",
+        "slug": "fc-cartagena",
+        "espn_id": "5419",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Huesca",
+          "matched_name": "FC Cartagena",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Girona",
-        "slug": "girona",
-        "espn_id": "9812",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+        "name": "Elche",
+        "slug": "elche",
+        "espn_id": "3751",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Girona",
+          "matched_name": "Elche",
           "is_fallback": false
         }
       },
@@ -178,8 +290,288 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-30T01:00:15.371877+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-1830-huesca-girona.png"
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-2000-fc-cartagena-elche.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-01-2000-gimnastica-torrelavega-alaves",
+      "event_name": "Alavés at Gimnástica Torrelavega",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-02",
+      "start_time_utc": "2026-12-01T20:00:00Z",
+      "start_time_pkt": "2026-12-02T01:00:00+05:00",
+      "start_timestamp": 1796155200,
+      "display_date": "2026-12-02",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Gimnástica Torrelavega",
+        "slug": "gimnastica-torrelavega",
+        "espn_id": "17570",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/gimnastica-torrelavega.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Alavés",
+        "slug": "alaves",
+        "espn_id": "96",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Alavés",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-2000-gimnastica-torrelavega-alaves.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-01-2000-numancia-athletic-club",
+      "event_name": "Athletic Club at Numancia",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-02",
+      "start_time_utc": "2026-12-01T20:00:00Z",
+      "start_time_pkt": "2026-12-02T01:00:00+05:00",
+      "start_timestamp": 1796155200,
+      "display_date": "2026-12-02",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Numancia",
+        "slug": "numancia",
+        "espn_id": "100",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/100.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Numancia",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Athletic Club",
+        "slug": "athletic-club",
+        "espn_id": "93",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Athletic Club",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-2000-numancia-athletic-club.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-02-1730-ceuta-cadiz",
+      "event_name": "Cádiz at Ceuta",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-02",
+      "match_date": "2026-12-02",
+      "match_date_utc": "2026-12-02",
+      "match_date_pkt": "2026-12-02",
+      "start_time_utc": "2026-12-02T17:30:00Z",
+      "start_time_pkt": "2026-12-02T22:30:00+05:00",
+      "start_timestamp": 1796232600,
+      "display_date": "2026-12-02",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Ceuta",
+        "slug": "ceuta",
+        "espn_id": "5404",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Ceuta",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Cádiz",
+        "slug": "cadiz",
+        "espn_id": "3842",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Cádiz",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-02-1730-ceuta-cadiz.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-02-1800-portugalete-deportivo",
+      "event_name": "Deportivo at Portugalete",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-02",
+      "match_date": "2026-12-02",
+      "match_date_utc": "2026-12-02",
+      "match_date_pkt": "2026-12-02",
+      "start_time_utc": "2026-12-02T18:00:00Z",
+      "start_time_pkt": "2026-12-02T23:00:00+05:00",
+      "start_timestamp": 1796234400,
+      "display_date": "2026-12-02",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Portugalete",
+        "slug": "portugalete",
+        "espn_id": "5464",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/portugalete.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Deportivo",
+        "slug": "deportivo",
+        "espn_id": "90",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Deportivo",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-02-1800-portugalete-deportivo.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-02-1800-sant-andreu-eibar",
+      "event_name": "Eibar at Sant Andreu",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-02",
+      "match_date": "2026-12-02",
+      "match_date_utc": "2026-12-02",
+      "match_date_pkt": "2026-12-02",
+      "start_time_utc": "2026-12-02T18:00:00Z",
+      "start_time_pkt": "2026-12-02T23:00:00+05:00",
+      "start_timestamp": 1796234400,
+      "display_date": "2026-12-02",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Sant Andreu",
+        "slug": "sant-andreu",
+        "espn_id": "5424",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/sant-andreu.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Eibar",
+        "slug": "eibar",
+        "espn_id": "3752",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Eibar",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-02-1800-sant-andreu-eibar.png"
     }
   ]
 }

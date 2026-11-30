@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-11-30T01:02:43.888080+00:00",
+  "generated_at": "2026-11-30T21:23:57.515722+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 3,
+  "total_events": 5,
   "events": [
     {
       "event_id": "south-african-premiership-2026-12-04-1730-marumo-gallants-chippa-united",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-04-1730-marumo-gallants-chippa-united.png"
     },
     {
@@ -120,7 +120,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-05-1330-golden-arrows-kruger-united.png"
     },
     {
@@ -176,8 +176,120 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-05-1330-milford-fc-kaizer-chiefs.png"
+    },
+    {
+      "event_id": "south-african-premiership-2026-12-05-1600-mamelodi-sundowns-polokwane-city-fc",
+      "event_name": "Polokwane City FC at Mamelodi Sundowns",
+      "competition": {
+        "id": "south-african-premiership",
+        "name": "South African Premiership",
+        "country": "South Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2311.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-05",
+      "match_date": "2026-12-05",
+      "match_date_utc": "2026-12-05",
+      "match_date_pkt": "2026-12-05",
+      "start_time_utc": "2026-12-05T16:00:00Z",
+      "start_time_pkt": "2026-12-05T21:00:00+05:00",
+      "start_timestamp": 1796486400,
+      "display_date": "2026-12-05",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Mamelodi Sundowns",
+        "slug": "mamelodi-sundowns",
+        "espn_id": "7084",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Mamelodi Sundowns",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Polokwane City FC",
+        "slug": "polokwane-city-fc",
+        "espn_id": "7099",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7099.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Polokwane City FC",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-05-1600-mamelodi-sundowns-polokwane-city-fc.png"
+    },
+    {
+      "event_id": "south-african-premiership-2026-12-05-1600-sekhukhune-united-fc-amazulu",
+      "event_name": "AmaZulu at Sekhukhune United FC",
+      "competition": {
+        "id": "south-african-premiership",
+        "name": "South African Premiership",
+        "country": "South Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2311.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-05",
+      "match_date": "2026-12-05",
+      "match_date_utc": "2026-12-05",
+      "match_date_pkt": "2026-12-05",
+      "start_time_utc": "2026-12-05T16:00:00Z",
+      "start_time_pkt": "2026-12-05T21:00:00+05:00",
+      "start_timestamp": 1796486400,
+      "display_date": "2026-12-05",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Sekhukhune United FC",
+        "slug": "sekhukhune-united-fc",
+        "espn_id": "20814",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20814.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Sekhukhune United FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "AmaZulu",
+        "slug": "amazulu",
+        "espn_id": "7079",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7079.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "AmaZulu",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T21:17:26.915784+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-05-1600-sekhukhune-united-fc-amazulu.png"
     }
   ]
 }

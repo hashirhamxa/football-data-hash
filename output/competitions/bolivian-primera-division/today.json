@@ -7,10 +7,67 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-11-29T18:12:53.716339+00:00",
+  "generated_at": "2026-11-30T01:02:43.898523+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-11-29",
-  "target_day_name": "Sunday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-11-30",
+  "target_day_name": "Monday",
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "bolivian-primera-division-2026-11-29-2330-blooming-san-antonio-bulo-bulo",
+      "event_name": "San Antonio Bulo Bulo at Blooming",
+      "competition": {
+        "id": "bolivian-primera-division",
+        "name": "Bolivian División Profesional",
+        "country": "Bolivia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1949.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-11-29",
+      "match_date": "2026-11-29",
+      "match_date_utc": "2026-11-29",
+      "match_date_pkt": "2026-11-30",
+      "start_time_utc": "2026-11-29T23:30:00Z",
+      "start_time_pkt": "2026-11-30T04:30:00+05:00",
+      "start_timestamp": 1795995000,
+      "display_date": "2026-11-30",
+      "display_time": "04:30 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Blooming",
+        "slug": "blooming",
+        "espn_id": "6047",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6047.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Blooming",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "San Antonio Bulo Bulo",
+        "slug": "san-antonio-bulo-bulo",
+        "espn_id": "22137",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22137.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "San Antonio Bulo Bulo",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bolivian-primera-division-2026-11-29-2330-blooming-san-antonio-bulo-bulo.png"
+    }
+  ]
 }

@@ -2,518 +2,70 @@
   "version": "1.1.0",
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "target_date_pkt": "2026-11-30",
-  "target_day_name": "Monday",
-  "generated_at": "2026-11-29T18:12:53.189838+00:00",
-  "total_events": 44,
+  "target_date_pkt": "2026-12-01",
+  "target_day_name": "Tuesday",
+  "generated_at": "2026-11-30T01:02:43.833601+00:00",
+  "total_events": 25,
   "events": [
     {
-      "event_id": "bolivian-primera-division-2026-11-29-1900-aurora-the-strongest",
-      "event_name": "The Strongest at Aurora",
+      "event_id": "serie-b-2026-11-30-1930-catanzaro-us-avellino",
+      "event_name": "US Avellino at Catanzaro",
       "competition": {
-        "id": "bolivian-primera-division",
-        "name": "Bolivian División Profesional",
-        "country": "Bolivia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1949.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T19:00:00Z",
-      "start_time_pkt": "2026-11-30T00:00:00+05:00",
-      "start_timestamp": 1795978800,
-      "display_date": "2026-11-30",
-      "display_time": "12:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Aurora",
-        "slug": "aurora",
-        "espn_id": "6046",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6046.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Aurora",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "The Strongest",
-        "slug": "the-strongest",
-        "espn_id": "2687",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2687.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "The Strongest",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bolivian-primera-division-2026-11-29-1900-aurora-the-strongest.png"
-    },
-    {
-      "event_id": "brazilian-serie-a-2026-11-29-1900-coritiba-flamengo",
-      "event_name": "Flamengo at Coritiba",
-      "competition": {
-        "id": "brazilian-serie-a",
-        "name": "Brazilian Série A",
-        "country": "Brazil",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/85.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T19:00:00Z",
-      "start_time_pkt": "2026-11-30T00:00:00+05:00",
-      "start_timestamp": 1795978800,
-      "display_date": "2026-11-30",
-      "display_time": "12:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Coritiba",
-        "slug": "coritiba",
-        "espn_id": "3456",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3456.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Coritiba",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Flamengo",
-        "slug": "flamengo",
-        "espn_id": "819",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/819.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Flamengo",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/brazilian-serie-a-2026-11-29-1900-coritiba-flamengo.png"
-    },
-    {
-      "event_id": "brazilian-serie-a-2026-11-29-1900-vitoria-santos",
-      "event_name": "Santos at Vitória",
-      "competition": {
-        "id": "brazilian-serie-a",
-        "name": "Brazilian Série A",
-        "country": "Brazil",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/85.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T19:00:00Z",
-      "start_time_pkt": "2026-11-30T00:00:00+05:00",
-      "start_timestamp": 1795978800,
-      "display_date": "2026-11-30",
-      "display_time": "12:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Vitória",
-        "slug": "vitoria",
-        "espn_id": "3457",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3457.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Vitória",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Santos",
-        "slug": "santos",
-        "espn_id": "2674",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2674.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Santos",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/brazilian-serie-a-2026-11-29-1900-vitoria-santos.png"
-    },
-    {
-      "event_id": "eredivisie-2026-11-29-1900-nec-nijmegen-fc-twente",
-      "event_name": "FC Twente at NEC Nijmegen",
-      "competition": {
-        "id": "eredivisie",
-        "name": "Dutch Eredivisie",
-        "country": "Netherlands",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T19:00:00Z",
-      "start_time_pkt": "2026-11-30T00:00:00+05:00",
-      "start_timestamp": 1795978800,
-      "display_date": "2026-11-30",
-      "display_time": "12:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "NEC Nijmegen",
-        "slug": "nec-nijmegen",
-        "espn_id": "147",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "NEC Nijmegen",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "FC Twente",
-        "slug": "fc-twente",
-        "espn_id": "152",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "FC Twente",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eredivisie-2026-11-29-1900-nec-nijmegen-fc-twente.png"
-    },
-    {
-      "event_id": "ligue-1-2026-11-29-1945-lyon-as-monaco",
-      "event_name": "AS Monaco at Lyon",
-      "competition": {
-        "id": "ligue-1",
-        "name": "French Ligue 1",
-        "country": "France",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T19:45:00Z",
-      "start_time_pkt": "2026-11-30T00:45:00+05:00",
-      "start_timestamp": 1795981500,
-      "display_date": "2026-11-30",
-      "display_time": "12:45 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Lyon",
-        "slug": "lyon",
-        "espn_id": "167",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Lyon",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "AS Monaco",
-        "slug": "as-monaco",
-        "espn_id": "174",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "AS Monaco",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2026-11-29-1945-lyon-as-monaco.png"
-    },
-    {
-      "event_id": "serie-a-2026-11-29-1945-como-juventus",
-      "event_name": "Juventus at Como",
-      "competition": {
-        "id": "serie-a",
-        "name": "Italian Serie A",
+        "id": "serie-b",
+        "name": "Italian Serie B",
         "country": "Italy",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T19:45:00Z",
-      "start_time_pkt": "2026-11-30T00:45:00+05:00",
-      "start_timestamp": 1795981500,
-      "display_date": "2026-11-30",
-      "display_time": "12:45 AM",
+      "source_date": "2026-11-30",
+      "match_date": "2026-11-30",
+      "match_date_utc": "2026-11-30",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-11-30T19:30:00Z",
+      "start_time_pkt": "2026-12-01T00:30:00+05:00",
+      "start_timestamp": 1796067000,
+      "display_date": "2026-12-01",
+      "display_time": "12:30 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Como",
-        "slug": "como",
-        "espn_id": "2572",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+        "name": "Catanzaro",
+        "slug": "catanzaro",
+        "espn_id": "3257",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Como",
+          "matched_name": "Catanzaro",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Juventus",
-        "slug": "juventus",
-        "espn_id": "111",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+        "name": "US Avellino",
+        "slug": "us-avellino",
+        "espn_id": "4055",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Juventus",
+          "matched_name": "US Avellino",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2026-11-29-1945-como-juventus.png"
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-b-2026-11-30-1930-catanzaro-us-avellino.png"
     },
     {
-      "event_id": "liga-profesional-argentina-2026-11-29-2000-rosario-central-barracas-central",
-      "event_name": "Barracas Central at Rosario Central",
-      "competition": {
-        "id": "liga-profesional-argentina",
-        "name": "Liga Profesional de Fútbol",
-        "country": "Argentina",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T20:00:00Z",
-      "start_time_pkt": "2026-11-30T01:00:00+05:00",
-      "start_timestamp": 1795982400,
-      "display_date": "2026-11-30",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Rosario Central",
-        "slug": "rosario-central",
-        "espn_id": "17",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Rosario Central",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Barracas Central",
-        "slug": "barracas-central",
-        "espn_id": "10060",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/10060.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Barracas Central",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-profesional-argentina-2026-11-29-2000-rosario-central-barracas-central.png"
-    },
-    {
-      "event_id": "liga-1-te-apuesto-2026-11-29-2000-sport-huancayo-universitario",
-      "event_name": "Universitario at Sport Huancayo",
-      "competition": {
-        "id": "liga-1-te-apuesto",
-        "name": "Peruvian Liga 1",
-        "country": "Peru",
-        "round": "1st Leg",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1813.png"
-      },
-      "round": "1st Leg",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T20:00:00Z",
-      "start_time_pkt": "2026-11-30T01:00:00+05:00",
-      "start_timestamp": 1795982400,
-      "display_date": "2026-11-30",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Sport Huancayo",
-        "slug": "sport-huancayo",
-        "espn_id": "10318",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/10318.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sport Huancayo",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Universitario",
-        "slug": "universitario",
-        "espn_id": "2685",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2685.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Universitario",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/per.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-1-te-apuesto-2026-11-29-2000-sport-huancayo-universitario.png"
-    },
-    {
-      "event_id": "la-liga-2026-11-29-2000-real-sociedad-sevilla",
-      "event_name": "Sevilla at Real Sociedad",
-      "competition": {
-        "id": "la-liga",
-        "name": "Spanish La Liga",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T20:00:00Z",
-      "start_time_pkt": "2026-11-30T01:00:00+05:00",
-      "start_timestamp": 1795982400,
-      "display_date": "2026-11-30",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Real Sociedad",
-        "slug": "real-sociedad",
-        "espn_id": "89",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Real Sociedad",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Sevilla",
-        "slug": "sevilla",
-        "espn_id": "243",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sevilla",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2026-11-29-2000-real-sociedad-sevilla.png"
-    },
-    {
-      "event_id": "la-liga-2-2026-11-29-2000-almeria-sporting-gijon",
-      "event_name": "Sporting Gijón at Almería",
+      "event_id": "la-liga-2-2026-11-30-1930-real-oviedo-rc-celta-fortuna",
+      "event_name": "RC Celta Fortuna at Real Oviedo",
       "competition": {
         "id": "la-liga-2",
         "name": "Spanish La Liga 2",
@@ -523,38 +75,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/107.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T20:00:00Z",
-      "start_time_pkt": "2026-11-30T01:00:00+05:00",
-      "start_timestamp": 1795982400,
-      "display_date": "2026-11-30",
-      "display_time": "01:00 AM",
+      "source_date": "2026-11-30",
+      "match_date": "2026-11-30",
+      "match_date_utc": "2026-11-30",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-11-30T19:30:00Z",
+      "start_time_pkt": "2026-12-01T00:30:00+05:00",
+      "start_timestamp": 1796067000,
+      "display_date": "2026-12-01",
+      "display_time": "12:30 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Almería",
-        "slug": "almeria",
-        "espn_id": "6832",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6832.png",
+        "name": "Real Oviedo",
+        "slug": "real-oviedo",
+        "espn_id": "92",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/92.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Almería",
+          "matched_name": "Real Oviedo",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Sporting Gijón",
-        "slug": "sporting-gijon",
-        "espn_id": "3788",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
+        "name": "RC Celta Fortuna",
+        "slug": "rc-celta-fortuna",
+        "espn_id": "131858",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131858.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Sporting Gijón",
+          "matched_name": "RC Celta Fortuna",
           "is_fallback": false
         }
       },
@@ -564,1804 +116,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-11-29-2000-almeria-sporting-gijon.png"
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-11-30-1930-real-oviedo-rc-celta-fortuna.png"
     },
     {
-      "event_id": "paraguayan-primera-division-2026-11-29-2030-cerro-porteno-guarani",
-      "event_name": "Guaraní at Cerro Porteño",
-      "competition": {
-        "id": "paraguayan-primera-division",
-        "name": "Paraguayan Primera División",
-        "country": "Paraguay",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1892.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T20:30:00Z",
-      "start_time_pkt": "2026-11-30T01:30:00+05:00",
-      "start_timestamp": 1795984200,
-      "display_date": "2026-11-30",
-      "display_time": "01:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Cerro Porteño",
-        "slug": "cerro-porteno",
-        "espn_id": "2671",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2671.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Cerro Porteño",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Guaraní",
-        "slug": "guarani",
-        "espn_id": "7385",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7385.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Guaraní",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/par.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/paraguayan-primera-division-2026-11-29-2030-cerro-porteno-guarani.png"
-    },
-    {
-      "event_id": "primeira-liga-2026-11-29-2030-fc-porto-sporting-cp",
-      "event_name": "Sporting CP at FC Porto",
-      "competition": {
-        "id": "primeira-liga",
-        "name": "Portuguese Primeira Liga",
-        "country": "Portugal",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T20:30:00Z",
-      "start_time_pkt": "2026-11-30T01:30:00+05:00",
-      "start_timestamp": 1795984200,
-      "display_date": "2026-11-30",
-      "display_time": "01:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "FC Porto",
-        "slug": "fc-porto",
-        "espn_id": "437",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "FC Porto",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Sporting CP",
-        "slug": "sporting-cp",
-        "espn_id": "2250",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sporting CP",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-11-29-2030-fc-porto-sporting-cp.png"
-    },
-    {
-      "event_id": "liga-de-primera-2026-11-29-2100-deportes-concepcion-universidad-de-chile",
-      "event_name": "Universidad de Chile at Deportes Concepcion",
-      "competition": {
-        "id": "liga-de-primera",
-        "name": "Chilean Primera División",
-        "country": "Chile",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/86.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T21:00:00Z",
-      "start_time_pkt": "2026-11-30T02:00:00+05:00",
-      "start_timestamp": 1795986000,
-      "display_date": "2026-11-30",
-      "display_time": "02:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Deportes Concepcion",
-        "slug": "deportes-concepcion",
-        "espn_id": "8110",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8110.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Deportes Concepcion",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Universidad de Chile",
-        "slug": "universidad-de-chile",
-        "espn_id": "4139",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4139.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Universidad de Chile",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-de-primera-2026-11-29-2100-deportes-concepcion-universidad-de-chile.png"
-    },
-    {
-      "event_id": "liga-de-primera-2026-11-29-2100-universidad-catolica-huachipato",
-      "event_name": "Huachipato at Universidad Católica",
-      "competition": {
-        "id": "liga-de-primera",
-        "name": "Chilean Primera División",
-        "country": "Chile",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/86.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T21:00:00Z",
-      "start_time_pkt": "2026-11-30T02:00:00+05:00",
-      "start_timestamp": 1795986000,
-      "display_date": "2026-11-30",
-      "display_time": "02:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Universidad Católica",
-        "slug": "universidad-catolica",
-        "espn_id": "885",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/885.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Universidad Católica",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Huachipato",
-        "slug": "huachipato",
-        "espn_id": "4134",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4134.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Huachipato",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-de-primera-2026-11-29-2100-universidad-catolica-huachipato.png"
-    },
-    {
-      "event_id": "bolivian-primera-division-2026-11-29-2115-bolivar-always-ready",
-      "event_name": "Always Ready at Bolívar",
-      "competition": {
-        "id": "bolivian-primera-division",
-        "name": "Bolivian División Profesional",
-        "country": "Bolivia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1949.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T21:15:00Z",
-      "start_time_pkt": "2026-11-30T02:15:00+05:00",
-      "start_timestamp": 1795986900,
-      "display_date": "2026-11-30",
-      "display_time": "02:15 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Bolívar",
-        "slug": "bolivar",
-        "espn_id": "2681",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2681.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Bolívar",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Always Ready",
-        "slug": "always-ready",
-        "espn_id": "19425",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19425.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Always Ready",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bolivian-primera-division-2026-11-29-2115-bolivar-always-ready.png"
-    },
-    {
-      "event_id": "brazilian-serie-a-2026-11-29-2130-corinthians-gremio",
-      "event_name": "Grêmio at Corinthians",
-      "competition": {
-        "id": "brazilian-serie-a",
-        "name": "Brazilian Série A",
-        "country": "Brazil",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/85.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T21:30:00Z",
-      "start_time_pkt": "2026-11-30T02:30:00+05:00",
-      "start_timestamp": 1795987800,
-      "display_date": "2026-11-30",
-      "display_time": "02:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Corinthians",
-        "slug": "corinthians",
-        "espn_id": "874",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Corinthians",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Grêmio",
-        "slug": "gremio",
-        "espn_id": "6273",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Grêmio",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/brazilian-serie-a-2026-11-29-2130-corinthians-gremio.png"
-    },
-    {
-      "event_id": "brazilian-serie-a-2026-11-29-2130-internacional-red-bull-bragantino",
-      "event_name": "Red Bull Bragantino at Internacional",
-      "competition": {
-        "id": "brazilian-serie-a",
-        "name": "Brazilian Série A",
-        "country": "Brazil",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/85.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T21:30:00Z",
-      "start_time_pkt": "2026-11-30T02:30:00+05:00",
-      "start_timestamp": 1795987800,
-      "display_date": "2026-11-30",
-      "display_time": "02:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Internacional",
-        "slug": "internacional",
-        "espn_id": "1936",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1936.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Internacional",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Red Bull Bragantino",
-        "slug": "red-bull-bragantino",
-        "espn_id": "6079",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6079.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Red Bull Bragantino",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/brazilian-serie-a-2026-11-29-2130-internacional-red-bull-bragantino.png"
-    },
-    {
-      "event_id": "brazilian-serie-a-2026-11-29-2130-mirassol-athletico-pr",
-      "event_name": "Athletico Paranaense at Mirassol",
-      "competition": {
-        "id": "brazilian-serie-a",
-        "name": "Brazilian Série A",
-        "country": "Brazil",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/85.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T21:30:00Z",
-      "start_time_pkt": "2026-11-30T02:30:00+05:00",
-      "start_timestamp": 1795987800,
-      "display_date": "2026-11-30",
-      "display_time": "02:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Mirassol",
-        "slug": "mirassol",
-        "espn_id": "9169",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9169.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Mirassol",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Athletico-PR",
-        "slug": "athletico-pr",
-        "espn_id": "3458",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3458.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Athletico-PR",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/brazilian-serie-a-2026-11-29-2130-mirassol-athletico-pr.png"
-    },
-    {
-      "event_id": "brazilian-serie-a-2026-11-29-2230-atletico-mg-vasco-da-gama",
-      "event_name": "Vasco da Gama at Atlético-MG",
-      "competition": {
-        "id": "brazilian-serie-a",
-        "name": "Brazilian Série A",
-        "country": "Brazil",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/85.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T22:30:00Z",
-      "start_time_pkt": "2026-11-30T03:30:00+05:00",
-      "start_timestamp": 1795991400,
-      "display_date": "2026-11-30",
-      "display_time": "03:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Atlético-MG",
-        "slug": "atletico-mg",
-        "espn_id": "7632",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7632.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Atlético-MG",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Vasco da Gama",
-        "slug": "vasco-da-gama",
-        "espn_id": "3454",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3454.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Vasco da Gama",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/brazilian-serie-a-2026-11-29-2230-atletico-mg-vasco-da-gama.png"
-    },
-    {
-      "event_id": "paraguayan-primera-division-2026-11-29-2300-libertad-2-de-mayo",
-      "event_name": "2 de Mayo at Libertad",
-      "competition": {
-        "id": "paraguayan-primera-division",
-        "name": "Paraguayan Primera División",
-        "country": "Paraguay",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1892.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T23:00:00Z",
-      "start_time_pkt": "2026-11-30T04:00:00+05:00",
-      "start_timestamp": 1795993200,
-      "display_date": "2026-11-30",
-      "display_time": "04:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Libertad",
-        "slug": "libertad",
-        "espn_id": "2670",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2670.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Libertad",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "2 de Mayo",
-        "slug": "2-de-mayo",
-        "espn_id": "6097",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6097.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "2 de Mayo",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/par.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/paraguayan-primera-division-2026-11-29-2300-libertad-2-de-mayo.png"
-    },
-    {
-      "event_id": "paraguayan-primera-division-2026-11-29-2300-sportivo-san-lorenzo-sportivo-ameliano",
-      "event_name": "Sportivo Ameliano at Sportivo San Lorenzo",
-      "competition": {
-        "id": "paraguayan-primera-division",
-        "name": "Paraguayan Primera División",
-        "country": "Paraguay",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1892.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T23:00:00Z",
-      "start_time_pkt": "2026-11-30T04:00:00+05:00",
-      "start_timestamp": 1795993200,
-      "display_date": "2026-11-30",
-      "display_time": "04:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Sportivo San Lorenzo",
-        "slug": "sportivo-san-lorenzo",
-        "espn_id": "17671",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17671.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sportivo San Lorenzo",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Sportivo Ameliano",
-        "slug": "sportivo-ameliano",
-        "espn_id": "21313",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21313.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sportivo Ameliano",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/par.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/paraguayan-primera-division-2026-11-29-2300-sportivo-san-lorenzo-sportivo-ameliano.png"
-    },
-    {
-      "event_id": "bolivian-primera-division-2026-11-29-2330-blooming-san-antonio-bulo-bulo",
-      "event_name": "San Antonio Bulo Bulo at Blooming",
-      "competition": {
-        "id": "bolivian-primera-division",
-        "name": "Bolivian División Profesional",
-        "country": "Bolivia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1949.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T23:30:00Z",
-      "start_time_pkt": "2026-11-30T04:30:00+05:00",
-      "start_timestamp": 1795995000,
-      "display_date": "2026-11-30",
-      "display_time": "04:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Blooming",
-        "slug": "blooming",
-        "espn_id": "6047",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6047.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Blooming",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "San Antonio Bulo Bulo",
-        "slug": "san-antonio-bulo-bulo",
-        "espn_id": "22137",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22137.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "San Antonio Bulo Bulo",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bol.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bolivian-primera-division-2026-11-29-2330-blooming-san-antonio-bulo-bulo.png"
-    },
-    {
-      "event_id": "liga-de-primera-2026-11-29-2330-audax-italiano-palestino",
-      "event_name": "Palestino at Audax Italiano",
-      "competition": {
-        "id": "liga-de-primera",
-        "name": "Chilean Primera División",
-        "country": "Chile",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/86.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T23:30:00Z",
-      "start_time_pkt": "2026-11-30T04:30:00+05:00",
-      "start_timestamp": 1795995000,
-      "display_date": "2026-11-30",
-      "display_time": "04:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Audax Italiano",
-        "slug": "audax-italiano",
-        "espn_id": "4138",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4138.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Audax Italiano",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Palestino",
-        "slug": "palestino",
-        "espn_id": "4422",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4422.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Palestino",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-de-primera-2026-11-29-2330-audax-italiano-palestino.png"
-    },
-    {
-      "event_id": "liga-de-primera-2026-11-29-2330-everton-cd-o-higgins",
-      "event_name": "O'Higgins at Everton CD",
-      "competition": {
-        "id": "liga-de-primera",
-        "name": "Chilean Primera División",
-        "country": "Chile",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/86.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T23:30:00Z",
-      "start_time_pkt": "2026-11-30T04:30:00+05:00",
-      "start_timestamp": 1795995000,
-      "display_date": "2026-11-30",
-      "display_time": "04:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Everton CD",
-        "slug": "everton-cd",
-        "espn_id": "4129",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4129.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Everton CD",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "O'Higgins",
-        "slug": "o-higgins",
-        "espn_id": "6072",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6072.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "O'Higgins",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-de-primera-2026-11-29-2330-everton-cd-o-higgins.png"
-    },
-    {
-      "event_id": "liga-de-primera-2026-11-29-2330-union-la-calera-universidad-de-concepcion",
-      "event_name": "Universidad de Concepción at Unión La Calera",
-      "competition": {
-        "id": "liga-de-primera",
-        "name": "Chilean Primera División",
-        "country": "Chile",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/86.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T23:30:00Z",
-      "start_time_pkt": "2026-11-30T04:30:00+05:00",
-      "start_timestamp": 1795995000,
-      "display_date": "2026-11-30",
-      "display_time": "04:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Unión La Calera",
-        "slug": "union-la-calera",
-        "espn_id": "10144",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/10144.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Unión La Calera",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Universidad de Concepción",
-        "slug": "universidad-de-concepcion",
-        "espn_id": "5362",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5362.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Universidad de Concepción",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-de-primera-2026-11-29-2330-union-la-calera-universidad-de-concepcion.png"
-    },
-    {
-      "event_id": "liga-de-primera-2026-11-29-2330-nublense-cobresal",
-      "event_name": "Cobresal at Ñublense",
-      "competition": {
-        "id": "liga-de-primera",
-        "name": "Chilean Primera División",
-        "country": "Chile",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/86.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T23:30:00Z",
-      "start_time_pkt": "2026-11-30T04:30:00+05:00",
-      "start_timestamp": 1795995000,
-      "display_date": "2026-11-30",
-      "display_time": "04:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Ñublense",
-        "slug": "nublense",
-        "espn_id": "7427",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7427.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Ñublense",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Cobresal",
-        "slug": "cobresal",
-        "espn_id": "4133",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4133.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Cobresal",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chi.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-de-primera-2026-11-29-2330-nublense-cobresal.png"
-    },
-    {
-      "event_id": "colombian-primera-a-2026-11-29-2330-independiente-medellin-once-caldas",
-      "event_name": "Once Caldas at Independiente Medellín",
-      "competition": {
-        "id": "colombian-primera-a",
-        "name": "Colombian Primera A",
-        "country": "Colombia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1543.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T23:30:00Z",
-      "start_time_pkt": "2026-11-30T04:30:00+05:00",
-      "start_timestamp": 1795995000,
-      "display_date": "2026-11-30",
-      "display_time": "04:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Independiente Medellín",
-        "slug": "independiente-medellin",
-        "espn_id": "2690",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Independiente Medellín",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Once Caldas",
-        "slug": "once-caldas",
-        "espn_id": "2919",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Once Caldas",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/colombian-primera-a-2026-11-29-2330-independiente-medellin-once-caldas.png"
-    },
-    {
-      "event_id": "liga-profesional-argentina-2026-11-29-2330-boca-juniors-gimnasia-la-plata",
-      "event_name": "Gimnasia La Plata at Boca Juniors",
-      "competition": {
-        "id": "liga-profesional-argentina",
-        "name": "Liga Profesional de Fútbol",
-        "country": "Argentina",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-29",
-      "match_date": "2026-11-29",
-      "match_date_utc": "2026-11-29",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-29T23:30:00Z",
-      "start_time_pkt": "2026-11-30T04:30:00+05:00",
-      "start_timestamp": 1795995000,
-      "display_date": "2026-11-30",
-      "display_time": "04:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Boca Juniors",
-        "slug": "boca-juniors",
-        "espn_id": "5",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Boca Juniors",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Gimnasia La Plata",
-        "slug": "gimnasia-la-plata",
-        "espn_id": "9",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Gimnasia La Plata",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-profesional-argentina-2026-11-29-2330-boca-juniors-gimnasia-la-plata.png"
-    },
-    {
-      "event_id": "liga-mx-2026-11-30-0107-guadalajara-pachuca",
-      "event_name": "Pachuca at Guadalajara",
-      "competition": {
-        "id": "liga-mx",
-        "name": "Mexican Liga BBVA MX",
-        "country": "Mexico",
-        "round": "2nd Leg - Pachuca lead 2-1 on aggregate",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/22.png"
-      },
-      "round": "2nd Leg - Pachuca lead 2-1 on aggregate",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T01:07:00Z",
-      "start_time_pkt": "2026-11-30T06:07:00+05:00",
-      "start_timestamp": 1796000820,
-      "display_date": "2026-11-30",
-      "display_time": "06:07 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Guadalajara",
-        "slug": "guadalajara",
-        "espn_id": "219",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Guadalajara",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Pachuca",
-        "slug": "pachuca",
-        "espn_id": "234",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/234.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Pachuca",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-mx-2026-11-30-0107-guadalajara-pachuca.png"
-    },
-    {
-      "event_id": "club-friendlies-2026-11-30-0200-montedio-yamagata-vegalta-sendai",
-      "event_name": "Vegalta Sendai at Montedio Yamagata",
-      "competition": {
-        "id": "club-friendlies",
-        "name": "Club Friendly Games",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": null
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T02:00:00Z",
-      "start_time_pkt": "2026-11-30T07:00:00+05:00",
-      "start_timestamp": 1796004000,
-      "display_date": "2026-11-30",
-      "display_time": "07:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Montedio Yamagata",
-        "slug": "montedio-yamagata",
-        "espn_id": "6915",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6915.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Montedio Yamagata",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Vegalta Sendai",
-        "slug": "vegalta-sendai",
-        "espn_id": "6918",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6918.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Vegalta Sendai",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-11-30-0200-montedio-yamagata-vegalta-sendai.png"
-    },
-    {
-      "event_id": "liga-mx-2026-11-30-0300-cruz-azul-leon",
-      "event_name": "León at Cruz Azul",
-      "competition": {
-        "id": "liga-mx",
-        "name": "Mexican Liga BBVA MX",
-        "country": "Mexico",
-        "round": "2nd Leg - Cruz Azul lead 4-0 on aggregate",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/22.png"
-      },
-      "round": "2nd Leg - Cruz Azul lead 4-0 on aggregate",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T03:00:00Z",
-      "start_time_pkt": "2026-11-30T08:00:00+05:00",
-      "start_timestamp": 1796007600,
-      "display_date": "2026-11-30",
-      "display_time": "08:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Cruz Azul",
-        "slug": "cruz-azul",
-        "espn_id": "218",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Cruz Azul",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "León",
-        "slug": "leon",
-        "espn_id": "228",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/228.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "León",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-mx-2026-11-30-0300-cruz-azul-leon.png"
-    },
-    {
-      "event_id": "fifa-u17-world-cup-2026-11-30-1230-croatia-u17-uruguay-u17",
-      "event_name": "Uruguay U17 at Croatia U17",
-      "competition": {
-        "id": "fifa-u17-world-cup",
-        "name": "FIFA Under-17 World Cup",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T12:30:00Z",
-      "start_time_pkt": "2026-11-30T17:30:00+05:00",
-      "start_timestamp": 1796041800,
-      "display_date": "2026-11-30",
-      "display_time": "05:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Croatia U17",
-        "slug": "croatia-u17",
-        "espn_id": "16287",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Croatia U17",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Uruguay U17",
-        "slug": "uruguay-u17",
-        "espn_id": "16445",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Uruguay U17",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-11-30-1230-croatia-u17-uruguay-u17.png"
-    },
-    {
-      "event_id": "fifa-u17-world-cup-2026-11-30-1230-italy-u17-tajikistan-u17",
-      "event_name": "Tajikistan U17 at Italy U17",
-      "competition": {
-        "id": "fifa-u17-world-cup",
-        "name": "FIFA Under-17 World Cup",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T12:30:00Z",
-      "start_time_pkt": "2026-11-30T17:30:00+05:00",
-      "start_timestamp": 1796041800,
-      "display_date": "2026-11-30",
-      "display_time": "05:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Italy U17",
-        "slug": "italy-u17",
-        "espn_id": "16218",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Italy U17",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Tajikistan U17",
-        "slug": "tajikistan-u17",
-        "espn_id": "8425",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/tjk.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Tajikistan U17",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-11-30-1230-italy-u17-tajikistan-u17.png"
-    },
-    {
-      "event_id": "fifa-u17-world-cup-2026-11-30-1300-brazil-u17-mozambique-u17",
-      "event_name": "Mozambique U17 at Brazil U17",
-      "competition": {
-        "id": "fifa-u17-world-cup",
-        "name": "FIFA Under-17 World Cup",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T13:00:00Z",
-      "start_time_pkt": "2026-11-30T18:00:00+05:00",
-      "start_timestamp": 1796043600,
-      "display_date": "2026-11-30",
-      "display_time": "06:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Brazil U17",
-        "slug": "brazil-u17",
-        "espn_id": "5377",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Brazil U17",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Mozambique U17",
-        "slug": "mozambique-u17",
-        "espn_id": "131745",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/moz.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Mozambique U17",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-11-30-1300-brazil-u17-mozambique-u17.png"
-    },
-    {
-      "event_id": "fifa-u17-world-cup-2026-11-30-1330-belgium-u17-saudi-arabia-u17",
-      "event_name": "Saudi Arabia U17 at Belgium U17",
-      "competition": {
-        "id": "fifa-u17-world-cup",
-        "name": "FIFA Under-17 World Cup",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T13:30:00Z",
-      "start_time_pkt": "2026-11-30T18:30:00+05:00",
-      "start_timestamp": 1796045400,
-      "display_date": "2026-11-30",
-      "display_time": "06:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Belgium U17",
-        "slug": "belgium-u17",
-        "espn_id": "6649",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Belgium U17",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Saudi Arabia U17",
-        "slug": "saudi-arabia-u17",
-        "espn_id": "130889",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Saudi Arabia U17",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-11-30-1330-belgium-u17-saudi-arabia-u17.png"
-    },
-    {
-      "event_id": "indian-super-league-2026-11-30-1400-northeast-united-fc-punjab-fc",
-      "event_name": "Punjab FC at NorthEast United FC",
-      "competition": {
-        "id": "indian-super-league",
-        "name": "Indian Super League",
-        "country": "India",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T14:00:00Z",
-      "start_time_pkt": "2026-11-30T19:00:00+05:00",
-      "start_timestamp": 1796047200,
-      "display_date": "2026-11-30",
-      "display_time": "07:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "NorthEast United FC",
-        "slug": "northeast-united-fc",
-        "espn_id": "18004",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18004.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "NorthEast United FC",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Punjab FC",
-        "slug": "punjab-fc",
-        "espn_id": "18894",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18894.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Punjab FC",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-11-30-1400-northeast-united-fc-punjab-fc.png"
-    },
-    {
-      "event_id": "fifa-u17-world-cup-2026-11-30-1430-republic-of-ireland-u17-ivory-coast-u17",
-      "event_name": "Ivory Coast U17 at Republic of Ireland U17",
-      "competition": {
-        "id": "fifa-u17-world-cup",
-        "name": "FIFA Under-17 World Cup",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T14:30:00Z",
-      "start_time_pkt": "2026-11-30T19:30:00+05:00",
-      "start_timestamp": 1796049000,
-      "display_date": "2026-11-30",
-      "display_time": "07:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Republic of Ireland U17",
-        "slug": "republic-of-ireland-u17",
-        "espn_id": "130891",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Republic of Ireland U17",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Ivory Coast U17",
-        "slug": "ivory-coast-u17",
-        "espn_id": "5351",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Ivory Coast U17",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-11-30-1430-republic-of-ireland-u17-ivory-coast-u17.png"
-    },
-    {
-      "event_id": "fifa-u17-world-cup-2026-11-30-1500-mexico-u17-argentina-u17",
-      "event_name": "Argentina U17 at Mexico U17",
-      "competition": {
-        "id": "fifa-u17-world-cup",
-        "name": "FIFA Under-17 World Cup",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T15:00:00Z",
-      "start_time_pkt": "2026-11-30T20:00:00+05:00",
-      "start_timestamp": 1796050800,
-      "display_date": "2026-11-30",
-      "display_time": "08:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Mexico U17",
-        "slug": "mexico-u17",
-        "espn_id": "5379",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Mexico U17",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Argentina U17",
-        "slug": "argentina-u17",
-        "espn_id": "8412",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Argentina U17",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-11-30-1500-mexico-u17-argentina-u17.png"
-    },
-    {
-      "event_id": "fifa-u17-world-cup-2026-11-30-1530-chile-u17-morocco-u17",
-      "event_name": "Morocco U17 at Chile U17",
-      "competition": {
-        "id": "fifa-u17-world-cup",
-        "name": "FIFA Under-17 World Cup",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T15:30:00Z",
-      "start_time_pkt": "2026-11-30T20:30:00+05:00",
-      "start_timestamp": 1796052600,
-      "display_date": "2026-11-30",
-      "display_time": "08:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Chile U17",
-        "slug": "chile-u17",
-        "espn_id": "17976",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Chile U17",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Morocco U17",
-        "slug": "morocco-u17",
-        "espn_id": "16295",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/mar.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Morocco U17",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-11-30-1530-chile-u17-morocco-u17.png"
-    },
-    {
-      "event_id": "fifa-u17-world-cup-2026-11-30-1530-spain-u17-uzbekistan-u17",
-      "event_name": "Uzbekistan U17 at Spain U17",
-      "competition": {
-        "id": "fifa-u17-world-cup",
-        "name": "FIFA Under-17 World Cup",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T15:30:00Z",
-      "start_time_pkt": "2026-11-30T20:30:00+05:00",
-      "start_timestamp": 1796052600,
-      "display_date": "2026-11-30",
-      "display_time": "08:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Spain U17",
-        "slug": "spain-u17",
-        "espn_id": "18767",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Spain U17",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Uzbekistan U17",
-        "slug": "uzbekistan-u17",
-        "espn_id": "16301",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Uzbekistan U17",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-11-30-1530-spain-u17-uzbekistan-u17.png"
-    },
-    {
-      "event_id": "turkish-super-lig-2026-11-30-1600-goztepe-trabzonspor",
-      "event_name": "Trabzonspor at Goztepe",
-      "competition": {
-        "id": "turkish-super-lig",
-        "name": "Turkish Super Lig",
-        "country": "Turkey",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T16:00:00Z",
-      "start_time_pkt": "2026-11-30T21:00:00+05:00",
-      "start_timestamp": 1796054400,
-      "display_date": "2026-11-30",
-      "display_time": "09:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Goztepe",
-        "slug": "goztepe",
-        "espn_id": "789",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Goztepe",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Trabzonspor",
-        "slug": "trabzonspor",
-        "espn_id": "997",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Trabzonspor",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-11-30-1600-goztepe-trabzonspor.png"
-    },
-    {
-      "event_id": "russian-premier-league-2026-11-30-1630-fakel-voronezh-spartak-moscow",
-      "event_name": "Spartak Moscow at Fakel Voronezh",
-      "competition": {
-        "id": "russian-premier-league",
-        "name": "Russian Premier League",
-        "country": "Russia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/106.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-11-30",
-      "match_date": "2026-11-30",
-      "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T16:30:00Z",
-      "start_time_pkt": "2026-11-30T21:30:00+05:00",
-      "start_timestamp": 1796056200,
-      "display_date": "2026-11-30",
-      "display_time": "09:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Fakel Voronezh",
-        "slug": "fakel-voronezh",
-        "espn_id": "21539",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21539.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Fakel Voronezh",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Spartak Moscow",
-        "slug": "spartak-moscow",
-        "espn_id": "1941",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1941.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Spartak Moscow",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/russian-premier-league-2026-11-30-1630-fakel-voronezh-spartak-moscow.png"
-    },
-    {
-      "event_id": "serie-a-2026-11-30-1730-lecce-atalanta",
-      "event_name": "Atalanta at Lecce",
+      "event_id": "serie-a-2026-11-30-1945-cagliari-ac-milan",
+      "event_name": "AC Milan at Cagliari",
       "competition": {
         "id": "serie-a",
         "name": "Italian Serie A",
@@ -2374,35 +134,35 @@
       "source_date": "2026-11-30",
       "match_date": "2026-11-30",
       "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T17:30:00Z",
-      "start_time_pkt": "2026-11-30T22:30:00+05:00",
-      "start_timestamp": 1796059800,
-      "display_date": "2026-11-30",
-      "display_time": "10:30 PM",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-11-30T19:45:00Z",
+      "start_time_pkt": "2026-12-01T00:45:00+05:00",
+      "start_timestamp": 1796067900,
+      "display_date": "2026-12-01",
+      "display_time": "12:45 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Lecce",
-        "slug": "lecce",
-        "espn_id": "113",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+        "name": "Cagliari",
+        "slug": "cagliari",
+        "espn_id": "2925",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Lecce",
+          "matched_name": "Cagliari",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Atalanta",
-        "slug": "atalanta",
-        "espn_id": "105",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+        "name": "AC Milan",
+        "slug": "ac-milan",
+        "espn_id": "103",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Atalanta",
+          "matched_name": "AC Milan",
           "is_fallback": false
         }
       },
@@ -2412,64 +172,1240 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2026-11-30-1730-lecce-atalanta.png"
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2026-11-30-1945-cagliari-ac-milan.png"
     },
     {
-      "event_id": "turkish-super-lig-2026-11-30-1800-besiktas-galatasaray",
-      "event_name": "Galatasaray at Besiktas",
+      "event_id": "la-liga-2026-11-30-2000-espanyol-getafe",
+      "event_name": "Getafe at Espanyol",
       "competition": {
-        "id": "turkish-super-lig",
-        "name": "Turkish Super Lig",
-        "country": "Turkey",
+        "id": "la-liga",
+        "name": "Spanish La Liga",
+        "country": "Spain",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
       },
       "round": "Regular Fixture",
       "source_date": "2026-11-30",
       "match_date": "2026-11-30",
       "match_date_utc": "2026-11-30",
-      "match_date_pkt": "2026-11-30",
-      "start_time_utc": "2026-11-30T18:00:00Z",
-      "start_time_pkt": "2026-11-30T23:00:00+05:00",
-      "start_timestamp": 1796061600,
-      "display_date": "2026-11-30",
-      "display_time": "11:00 PM",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-11-30T20:00:00Z",
+      "start_time_pkt": "2026-12-01T01:00:00+05:00",
+      "start_timestamp": 1796068800,
+      "display_date": "2026-12-01",
+      "display_time": "01:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Besiktas",
-        "slug": "besiktas",
-        "espn_id": "1895",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+        "name": "Espanyol",
+        "slug": "espanyol",
+        "espn_id": "88",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Besiktas",
+          "matched_name": "Espanyol",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Galatasaray",
-        "slug": "galatasaray",
-        "espn_id": "432",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+        "name": "Getafe",
+        "slug": "getafe",
+        "espn_id": "2922",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Galatasaray",
+          "matched_name": "Getafe",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-11-29T18:03:00.061192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-11-30-1800-besiktas-galatasaray.png"
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2026-11-30-2000-espanyol-getafe.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-11-30-2015-benfica-fc-famalicao",
+      "event_name": "FC Famalicao at Benfica",
+      "competition": {
+        "id": "primeira-liga",
+        "name": "Portuguese Primeira Liga",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-11-30",
+      "match_date": "2026-11-30",
+      "match_date_utc": "2026-11-30",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-11-30T20:15:00Z",
+      "start_time_pkt": "2026-12-01T01:15:00+05:00",
+      "start_timestamp": 1796069700,
+      "display_date": "2026-12-01",
+      "display_time": "01:15 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Benfica",
+        "slug": "benfica",
+        "espn_id": "1929",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Benfica",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "FC Famalicao",
+        "slug": "fc-famalicao",
+        "espn_id": "12698",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC Famalicao",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-11-30-2015-benfica-fc-famalicao.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-11-30-2015-casa-pia-braga",
+      "event_name": "Braga at Casa Pia",
+      "competition": {
+        "id": "primeira-liga",
+        "name": "Portuguese Primeira Liga",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-11-30",
+      "match_date": "2026-11-30",
+      "match_date_utc": "2026-11-30",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-11-30T20:15:00Z",
+      "start_time_pkt": "2026-12-01T01:15:00+05:00",
+      "start_timestamp": 1796069700,
+      "display_date": "2026-12-01",
+      "display_time": "01:15 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Casa Pia",
+        "slug": "casa-pia",
+        "espn_id": "21581",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Casa Pia",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Braga",
+        "slug": "braga",
+        "espn_id": "2994",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Braga",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-11-30-2015-casa-pia-braga.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-01-1000-kashiwa-reysol-cong-an-ha-noi",
+      "event_name": "Cong An Ha Noi at Kashiwa Reysol",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T10:00:00Z",
+      "start_time_pkt": "2026-12-01T15:00:00+05:00",
+      "start_timestamp": 1796119200,
+      "display_date": "2026-12-01",
+      "display_time": "03:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Kashiwa Reysol",
+        "slug": "kashiwa-reysol",
+        "espn_id": "7476",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7476.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Kashiwa Reysol",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Cong An Ha Noi",
+        "slug": "cong-an-ha-noi",
+        "espn_id": "131375",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/cong-an-ha-noi.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-01-1000-kashiwa-reysol-cong-an-ha-noi.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-01-1000-pohang-steelers-shanghai-port-fc",
+      "event_name": "Shanghai Port FC at Pohang Steelers",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T10:00:00Z",
+      "start_time_pkt": "2026-12-01T15:00:00+05:00",
+      "start_timestamp": 1796119200,
+      "display_date": "2026-12-01",
+      "display_time": "03:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Pohang Steelers",
+        "slug": "pohang-steelers",
+        "espn_id": "9693",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9693.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Pohang Steelers",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Shanghai Port FC",
+        "slug": "shanghai-port-fc",
+        "espn_id": "15515",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/15515.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Shanghai Port FC",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-01-1000-pohang-steelers-shanghai-port-fc.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-01-1000-vissel-kobe-newcastle-jets",
+      "event_name": "Newcastle Jets at Vissel Kobe",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T10:00:00Z",
+      "start_time_pkt": "2026-12-01T15:00:00+05:00",
+      "start_timestamp": 1796119200,
+      "display_date": "2026-12-01",
+      "display_time": "03:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Vissel Kobe",
+        "slug": "vissel-kobe",
+        "espn_id": "7477",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7477.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Vissel Kobe",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Newcastle Jets",
+        "slug": "newcastle-jets",
+        "espn_id": "5323",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Newcastle Jets",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-01-1000-vissel-kobe-newcastle-jets.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-01-1215-beijing-guoan-ratchaburi-fc",
+      "event_name": "Ratchaburi FC at Beijing Guoan",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T12:15:00Z",
+      "start_time_pkt": "2026-12-01T17:15:00+05:00",
+      "start_timestamp": 1796127300,
+      "display_date": "2026-12-01",
+      "display_time": "05:15 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Beijing Guoan",
+        "slug": "beijing-guoan",
+        "espn_id": "2052",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2052.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Beijing Guoan",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Ratchaburi FC",
+        "slug": "ratchaburi-fc",
+        "espn_id": "17760",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17760.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Ratchaburi FC",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-01-1215-beijing-guoan-ratchaburi-fc.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-01-1215-buriram-united-kyoto-sanga",
+      "event_name": "Kyoto Sanga at Buriram United",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T12:15:00Z",
+      "start_time_pkt": "2026-12-01T17:15:00+05:00",
+      "start_timestamp": 1796127300,
+      "display_date": "2026-12-01",
+      "display_time": "05:15 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Buriram United",
+        "slug": "buriram-united",
+        "espn_id": "7138",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7138.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Buriram United",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Kyoto Sanga",
+        "slug": "kyoto-sanga",
+        "espn_id": "21361",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21361.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Kyoto Sanga",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-01-1215-buriram-united-kyoto-sanga.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-01-1215-johor-darul-ta-zim-daejeon-hana-citizen-fc",
+      "event_name": "Daejeon Hana Citizen FC at Johor Darul Ta'zim",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T12:15:00Z",
+      "start_time_pkt": "2026-12-01T17:15:00+05:00",
+      "start_timestamp": 1796127300,
+      "display_date": "2026-12-01",
+      "display_time": "05:15 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Johor Darul Ta'zim",
+        "slug": "johor-darul-ta-zim",
+        "espn_id": "17689",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17689.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Johor Darul Ta'zim",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Daejeon Hana Citizen FC",
+        "slug": "daejeon-hana-citizen-fc",
+        "espn_id": "133171",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/daejeon-hana-citizen-fc.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-01-1215-johor-darul-ta-zim-daejeon-hana-citizen-fc.png"
+    },
+    {
+      "event_id": "fifa-u17-world-cup-2026-12-01-1230-australia-u17-senegal-u17",
+      "event_name": "Senegal U17 at Australia U17",
+      "competition": {
+        "id": "fifa-u17-world-cup",
+        "name": "FIFA Under-17 World Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T12:30:00Z",
+      "start_time_pkt": "2026-12-01T17:30:00+05:00",
+      "start_timestamp": 1796128200,
+      "display_date": "2026-12-01",
+      "display_time": "05:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Australia U17",
+        "slug": "australia-u17",
+        "espn_id": "17972",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Australia U17",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Senegal U17",
+        "slug": "senegal-u17",
+        "espn_id": "20064",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/sen.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Senegal U17",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-01-1230-australia-u17-senegal-u17.png"
+    },
+    {
+      "event_id": "fifa-u17-world-cup-2026-12-01-1230-mali-u17-dominican-republic-u17",
+      "event_name": "Dominican Republic U17 at Mali U17",
+      "competition": {
+        "id": "fifa-u17-world-cup",
+        "name": "FIFA Under-17 World Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T12:30:00Z",
+      "start_time_pkt": "2026-12-01T17:30:00+05:00",
+      "start_timestamp": 1796128200,
+      "display_date": "2026-12-01",
+      "display_time": "05:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Mali U17",
+        "slug": "mali-u17",
+        "espn_id": "17974",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/mli.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Mali U17",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Dominican Republic U17",
+        "slug": "dominican-republic-u17",
+        "espn_id": "134172",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/dom.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Dominican Republic U17",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-01-1230-mali-u17-dominican-republic-u17.png"
+    },
+    {
+      "event_id": "fifa-u17-world-cup-2026-12-01-1300-south-korea-u17-japan-u17",
+      "event_name": "Japan U17 at South Korea U17",
+      "competition": {
+        "id": "fifa-u17-world-cup",
+        "name": "FIFA Under-17 World Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T13:00:00Z",
+      "start_time_pkt": "2026-12-01T18:00:00+05:00",
+      "start_timestamp": 1796130000,
+      "display_date": "2026-12-01",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "South Korea U17",
+        "slug": "south-korea-u17",
+        "espn_id": "8414",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/kor.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "South Korea U17",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Japan U17",
+        "slug": "japan-u17",
+        "espn_id": "8420",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Japan U17",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-01-1300-south-korea-u17-japan-u17.png"
+    },
+    {
+      "event_id": "fifa-u17-world-cup-2026-12-01-1330-serbia-u17-china-u17",
+      "event_name": "China U17 at Serbia U17",
+      "competition": {
+        "id": "fifa-u17-world-cup",
+        "name": "FIFA Under-17 World Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T13:30:00Z",
+      "start_time_pkt": "2026-12-01T18:30:00+05:00",
+      "start_timestamp": 1796131800,
+      "display_date": "2026-12-01",
+      "display_time": "06:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Serbia U17",
+        "slug": "serbia-u17",
+        "espn_id": "131741",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/srb.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Serbia U17",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "China U17",
+        "slug": "china-u17",
+        "espn_id": "131735",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "China U17",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-01-1330-serbia-u17-china-u17.png"
+    },
+    {
+      "event_id": "fifa-u17-world-cup-2026-12-01-1430-greece-u17-ecuador-u17",
+      "event_name": "Ecuador U17 at Greece U17",
+      "competition": {
+        "id": "fifa-u17-world-cup",
+        "name": "FIFA Under-17 World Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T14:30:00Z",
+      "start_time_pkt": "2026-12-01T19:30:00+05:00",
+      "start_timestamp": 1796135400,
+      "display_date": "2026-12-01",
+      "display_time": "07:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Greece U17",
+        "slug": "greece-u17",
+        "espn_id": "131737",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Greece U17",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Ecuador U17",
+        "slug": "ecuador-u17",
+        "espn_id": "17973",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Ecuador U17",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-01-1430-greece-u17-ecuador-u17.png"
+    },
+    {
+      "event_id": "fifa-u17-world-cup-2026-12-01-1500-egypt-u17-colombia-u17",
+      "event_name": "Colombia U17 at Egypt U17",
+      "competition": {
+        "id": "fifa-u17-world-cup",
+        "name": "FIFA Under-17 World Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T15:00:00Z",
+      "start_time_pkt": "2026-12-01T20:00:00+05:00",
+      "start_timestamp": 1796137200,
+      "display_date": "2026-12-01",
+      "display_time": "08:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Egypt U17",
+        "slug": "egypt-u17",
+        "espn_id": "130886",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/egy.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Egypt U17",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Colombia U17",
+        "slug": "colombia-u17",
+        "espn_id": "18768",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/col.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Colombia U17",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-01-1500-egypt-u17-colombia-u17.png"
+    },
+    {
+      "event_id": "fifa-u17-world-cup-2026-12-01-1530-france-u17-uganda-u17",
+      "event_name": "Uganda U17 at France U17",
+      "competition": {
+        "id": "fifa-u17-world-cup",
+        "name": "FIFA Under-17 World Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T15:30:00Z",
+      "start_time_pkt": "2026-12-01T20:30:00+05:00",
+      "start_timestamp": 1796139000,
+      "display_date": "2026-12-01",
+      "display_time": "08:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "France U17",
+        "slug": "france-u17",
+        "espn_id": "8415",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "France U17",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Uganda U17",
+        "slug": "uganda-u17",
+        "espn_id": "130890",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/uga.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Uganda U17",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-01-1530-france-u17-uganda-u17.png"
+    },
+    {
+      "event_id": "fifa-u17-world-cup-2026-12-01-1530-venezuela-u17-algeria-u17",
+      "event_name": "Algeria U17 at Venezuela U17",
+      "competition": {
+        "id": "fifa-u17-world-cup",
+        "name": "FIFA Under-17 World Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T15:30:00Z",
+      "start_time_pkt": "2026-12-01T20:30:00+05:00",
+      "start_timestamp": 1796139000,
+      "display_date": "2026-12-01",
+      "display_time": "08:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Venezuela U17",
+        "slug": "venezuela-u17",
+        "espn_id": "16306",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Venezuela U17",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Algeria U17",
+        "slug": "algeria-u17",
+        "espn_id": "131734",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/alg.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Algeria U17",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-01-1530-venezuela-u17-algeria-u17.png"
+    },
+    {
+      "event_id": "dfb-pokal-2026-12-01-1700-holstein-kiel-fc-cologne",
+      "event_name": "FC Cologne at Holstein Kiel",
+      "competition": {
+        "id": "dfb-pokal",
+        "name": "German DFB-Pokal",
+        "country": "Germany",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2061.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T17:00:00Z",
+      "start_time_pkt": "2026-12-01T22:00:00+05:00",
+      "start_timestamp": 1796144400,
+      "display_date": "2026-12-01",
+      "display_time": "10:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Holstein Kiel",
+        "slug": "holstein-kiel",
+        "espn_id": "7884",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7884.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Holstein Kiel",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "FC Cologne",
+        "slug": "fc-cologne",
+        "espn_id": "122",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC Cologne",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/dfb-pokal-2026-12-01-1700-holstein-kiel-fc-cologne.png"
+    },
+    {
+      "event_id": "dfb-pokal-2026-12-01-1700-vfb-stuttgart-dynamo-dresden",
+      "event_name": "Dynamo Dresden at VfB Stuttgart",
+      "competition": {
+        "id": "dfb-pokal",
+        "name": "German DFB-Pokal",
+        "country": "Germany",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2061.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T17:00:00Z",
+      "start_time_pkt": "2026-12-01T22:00:00+05:00",
+      "start_timestamp": 1796144400,
+      "display_date": "2026-12-01",
+      "display_time": "10:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "VfB Stuttgart",
+        "slug": "vfb-stuttgart",
+        "espn_id": "134",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "VfB Stuttgart",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Dynamo Dresden",
+        "slug": "dynamo-dresden",
+        "espn_id": "7017",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7017.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Dynamo Dresden",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/dfb-pokal-2026-12-01-1700-vfb-stuttgart-dynamo-dresden.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-01-1800-antequera-cf-levante",
+      "event_name": "Levante at Antequera CF",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T18:00:00Z",
+      "start_time_pkt": "2026-12-01T23:00:00+05:00",
+      "start_timestamp": 1796148000,
+      "display_date": "2026-12-01",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Antequera CF",
+        "slug": "antequera-cf",
+        "espn_id": "9449",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/antequera-cf.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Levante",
+        "slug": "levante",
+        "espn_id": "1538",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Levante",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-1800-antequera-cf-levante.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-01-1800-reus-fc-reddis-racing-santander",
+      "event_name": "Racing Santander at Reus FC Reddis",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T18:00:00Z",
+      "start_time_pkt": "2026-12-01T23:00:00+05:00",
+      "start_timestamp": 1796148000,
+      "display_date": "2026-12-01",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Reus FC Reddis",
+        "slug": "reus-fc-reddis",
+        "espn_id": "131470",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/reus-fc-reddis.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Racing Santander",
+        "slug": "racing-santander",
+        "espn_id": "87",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Racing Santander",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-1800-reus-fc-reddis-racing-santander.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-01-1830-huesca-girona",
+      "event_name": "Girona at Huesca",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-01",
+      "match_date": "2026-12-01",
+      "match_date_utc": "2026-12-01",
+      "match_date_pkt": "2026-12-01",
+      "start_time_utc": "2026-12-01T18:30:00Z",
+      "start_time_pkt": "2026-12-01T23:30:00+05:00",
+      "start_timestamp": 1796149800,
+      "display_date": "2026-12-01",
+      "display_time": "11:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Huesca",
+        "slug": "huesca",
+        "espn_id": "5413",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5413.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Huesca",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Girona",
+        "slug": "girona",
+        "espn_id": "9812",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Girona",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-01-1830-huesca-girona.png"
     }
   ]
 }

@@ -7,10 +7,67 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-11-29T18:12:53.513727+00:00",
+  "generated_at": "2026-11-30T01:02:43.867121+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-11-29",
-  "target_day_name": "Sunday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-11-30",
+  "target_day_name": "Monday",
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "liga-profesional-argentina-2026-11-29-2330-boca-juniors-gimnasia-la-plata",
+      "event_name": "Gimnasia La Plata at Boca Juniors",
+      "competition": {
+        "id": "liga-profesional-argentina",
+        "name": "Liga Profesional de Fútbol",
+        "country": "Argentina",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-11-29",
+      "match_date": "2026-11-29",
+      "match_date_utc": "2026-11-29",
+      "match_date_pkt": "2026-11-30",
+      "start_time_utc": "2026-11-29T23:30:00Z",
+      "start_time_pkt": "2026-11-30T04:30:00+05:00",
+      "start_timestamp": 1795995000,
+      "display_date": "2026-11-30",
+      "display_time": "04:30 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Boca Juniors",
+        "slug": "boca-juniors",
+        "espn_id": "5",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Boca Juniors",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Gimnasia La Plata",
+        "slug": "gimnasia-la-plata",
+        "espn_id": "9",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Gimnasia La Plata",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-11-30T01:00:15.371877+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-profesional-argentina-2026-11-29-2330-boca-juniors-gimnasia-la-plata.png"
+    }
+  ]
 }

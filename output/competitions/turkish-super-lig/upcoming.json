@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-01T14:45:05.252817+00:00",
+  "generated_at": "2026-12-02T10:50:21.290869+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 4,
+  "total_events": 7,
   "events": [
     {
       "event_id": "turkish-super-lig-2026-12-04-1700-galatasaray-caykur-rizespor",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-01T14:37:53.120084+00:00",
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-04-1700-galatasaray-caykur-rizespor.png"
     },
     {
@@ -120,7 +120,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-01T14:37:53.120084+00:00",
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-05-1030-konyaspor-gaziantep-fk.png"
     },
     {
@@ -176,7 +176,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-01T14:37:53.120084+00:00",
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-05-1300-amed-sfk-alanyaspor.png"
     },
     {
@@ -232,8 +232,176 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-01T14:37:53.120084+00:00",
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-05-1600-istanbul-basaksehir-fenerbahce.png"
+    },
+    {
+      "event_id": "turkish-super-lig-2026-12-06-1030-erzurum-bb-kocaelispor",
+      "event_name": "Kocaelispor at Erzurum BB",
+      "competition": {
+        "id": "turkish-super-lig",
+        "name": "Turkish Super Lig",
+        "country": "Turkey",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-06T10:30:00Z",
+      "start_time_pkt": "2026-12-06T15:30:00+05:00",
+      "start_timestamp": 1796553000,
+      "display_date": "2026-12-06",
+      "display_time": "03:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Erzurum BB",
+        "slug": "erzurum-bb",
+        "espn_id": "19267",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Erzurum BB",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Kocaelispor",
+        "slug": "kocaelispor",
+        "espn_id": "995",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Kocaelispor",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-06-1030-erzurum-bb-kocaelispor.png"
+    },
+    {
+      "event_id": "turkish-super-lig-2026-12-06-1300-besiktas-samsunspor",
+      "event_name": "Samsunspor at Besiktas",
+      "competition": {
+        "id": "turkish-super-lig",
+        "name": "Turkish Super Lig",
+        "country": "Turkey",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-06T13:00:00Z",
+      "start_time_pkt": "2026-12-06T18:00:00+05:00",
+      "start_timestamp": 1796562000,
+      "display_date": "2026-12-06",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Besiktas",
+        "slug": "besiktas",
+        "espn_id": "1895",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Besiktas",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Samsunspor",
+        "slug": "samsunspor",
+        "espn_id": "11429",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Samsunspor",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-06-1300-besiktas-samsunspor.png"
+    },
+    {
+      "event_id": "turkish-super-lig-2026-12-06-1300-genclerbirligi-eyupspor",
+      "event_name": "Eyupspor at Genclerbirligi",
+      "competition": {
+        "id": "turkish-super-lig",
+        "name": "Turkish Super Lig",
+        "country": "Turkey",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-06T13:00:00Z",
+      "start_time_pkt": "2026-12-06T18:00:00+05:00",
+      "start_timestamp": 1796562000,
+      "display_date": "2026-12-06",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Genclerbirligi",
+        "slug": "genclerbirligi",
+        "espn_id": "996",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Genclerbirligi",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Eyupspor",
+        "slug": "eyupspor",
+        "espn_id": "20729",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Eyupspor",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-06-1300-genclerbirligi-eyupspor.png"
     }
   ]
 }

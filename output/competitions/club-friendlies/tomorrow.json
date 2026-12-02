@@ -7,10 +7,67 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-01T14:45:05.480292+00:00",
+  "generated_at": "2026-12-02T10:50:21.822755+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-02",
-  "target_day_name": "Wednesday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-03",
+  "target_day_name": "Thursday",
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "club-friendlies-2026-12-03-1200-kups-kuopio-kauno-zalgiris",
+      "event_name": "Kauno Zalgiris at KuPS Kuopio",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-03",
+      "match_date": "2026-12-03",
+      "match_date_utc": "2026-12-03",
+      "match_date_pkt": "2026-12-03",
+      "start_time_utc": "2026-12-03T12:00:00Z",
+      "start_time_pkt": "2026-12-03T17:00:00+05:00",
+      "start_timestamp": 1796299200,
+      "display_date": "2026-12-03",
+      "display_time": "05:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "KuPS Kuopio",
+        "slug": "kups-kuopio",
+        "espn_id": "8169",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "KuPS Kuopio",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Kauno Zalgiris",
+        "slug": "kauno-zalgiris",
+        "espn_id": "20028",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Kauno Zalgiris",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-03-1200-kups-kuopio-kauno-zalgiris.png"
+    }
+  ]
 }

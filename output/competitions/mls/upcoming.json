@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-01T14:45:04.864445+00:00",
+  "generated_at": "2026-12-02T10:50:20.709417+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 3,
+  "total_events": 4,
   "events": [
     {
       "event_id": "mls-2026-12-03-0000-new-england-revolution-philadelphia-union",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-01T14:37:53.120084+00:00",
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/mls-2026-12-03-0000-new-england-revolution-philadelphia-union.png"
     },
     {
@@ -120,7 +120,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-01T14:37:53.120084+00:00",
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/mls-2026-12-03-0130-st-louis-city-sc-lafc.png"
     },
     {
@@ -176,8 +176,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-01T14:37:53.120084+00:00",
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/mls-2026-12-03-0300-san-jose-earthquakes-houston-dynamo-fc.png"
+    },
+    {
+      "event_id": "mls-2026-12-06-0030-tbd-home-columbus-crew",
+      "event_name": "Columbus Crew at TBD Home",
+      "competition": {
+        "id": "mls",
+        "name": "Major League Soccer",
+        "country": "United States",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-06T00:30:00Z",
+      "start_time_pkt": "2026-12-06T05:30:00+05:00",
+      "start_timestamp": 1796517000,
+      "display_date": "2026-12-06",
+      "display_time": "05:30 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "TBD Home",
+        "slug": "tbd-home",
+        "espn_id": "131556",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/tbd-home.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Columbus Crew",
+        "slug": "columbus-crew",
+        "espn_id": "183",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Columbus Crew",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-02T10:41:23.425249+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/mls-2026-12-06-0030-tbd-home-columbus-crew.png"
     }
   ]
 }

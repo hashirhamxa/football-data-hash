@@ -7,10 +7,67 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-02T10:50:21.695582+00:00",
+  "generated_at": "2026-12-03T18:30:36.032838+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-03",
-  "target_day_name": "Thursday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-04",
+  "target_day_name": "Friday",
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "south-african-premiership-2026-12-04-1730-marumo-gallants-chippa-united",
+      "event_name": "Chippa United at Marumo Gallants",
+      "competition": {
+        "id": "south-african-premiership",
+        "name": "South African Premiership",
+        "country": "South Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2311.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T17:30:00Z",
+      "start_time_pkt": "2026-12-04T22:30:00+05:00",
+      "start_timestamp": 1796405400,
+      "display_date": "2026-12-04",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Marumo Gallants",
+        "slug": "marumo-gallants",
+        "espn_id": "13317",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/13317.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Marumo Gallants",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Chippa United",
+        "slug": "chippa-united",
+        "espn_id": "11913",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11913.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Chippa United",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-03T18:23:37.647999+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-04-1730-marumo-gallants-chippa-united.png"
+    }
+  ]
 }

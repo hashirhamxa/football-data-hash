@@ -7,8 +7,121 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-02T10:50:21.281452+00:00",
+  "generated_at": "2026-12-03T18:30:35.861782+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 0,
-  "events": []
+  "total_events": 2,
+  "events": [
+    {
+      "event_id": "liga-profesional-argentina-2026-12-06-2200-river-plate-independiente",
+      "event_name": "Independiente at River Plate",
+      "competition": {
+        "id": "liga-profesional-argentina",
+        "name": "Liga Profesional de Fútbol",
+        "country": "Argentina",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-06T22:00:00Z",
+      "start_time_pkt": "2026-12-07T03:00:00+05:00",
+      "start_timestamp": 1796594400,
+      "display_date": "2026-12-07",
+      "display_time": "03:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "River Plate",
+        "slug": "river-plate",
+        "espn_id": "16",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "River Plate",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Independiente",
+        "slug": "independiente",
+        "espn_id": "11",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Independiente",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-03T18:23:37.647999+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-profesional-argentina-2026-12-06-2200-river-plate-independiente.png"
+    },
+    {
+      "event_id": "liga-profesional-argentina-2026-12-07-0100-rosario-central-boca-juniors",
+      "event_name": "Boca Juniors at Rosario Central",
+      "competition": {
+        "id": "liga-profesional-argentina",
+        "name": "Liga Profesional de Fútbol",
+        "country": "Argentina",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T01:00:00Z",
+      "start_time_pkt": "2026-12-07T06:00:00+05:00",
+      "start_timestamp": 1796605200,
+      "display_date": "2026-12-07",
+      "display_time": "06:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Rosario Central",
+        "slug": "rosario-central",
+        "espn_id": "17",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Rosario Central",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Boca Juniors",
+        "slug": "boca-juniors",
+        "espn_id": "5",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Boca Juniors",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-03T18:23:37.647999+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-profesional-argentina-2026-12-07-0100-rosario-central-boca-juniors.png"
+    }
+  ]
 }

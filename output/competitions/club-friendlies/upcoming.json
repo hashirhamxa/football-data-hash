@@ -7,13 +7,13 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-02T10:50:21.822755+00:00",
+  "generated_at": "2026-12-03T18:30:36.156266+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 2,
+  "total_events": 3,
   "events": [
     {
-      "event_id": "club-friendlies-2026-12-03-1200-kups-kuopio-kauno-zalgiris",
-      "event_name": "Kauno Zalgiris at KuPS Kuopio",
+      "event_id": "club-friendlies-2026-12-04-1000-fc-sellier-bellot-vla-im-dukla-prague-ii",
+      "event_name": "DUKLA PRAGUE II at FC Sellier & Bellot Vla'im",
       "competition": {
         "id": "club-friendlies",
         "name": "Club Friendly Games",
@@ -23,38 +23,38 @@
         "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-03",
-      "match_date": "2026-12-03",
-      "match_date_utc": "2026-12-03",
-      "match_date_pkt": "2026-12-03",
-      "start_time_utc": "2026-12-03T12:00:00Z",
-      "start_time_pkt": "2026-12-03T17:00:00+05:00",
-      "start_timestamp": 1796299200,
-      "display_date": "2026-12-03",
-      "display_time": "05:00 PM",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T10:00:00Z",
+      "start_time_pkt": "2026-12-04T15:00:00+05:00",
+      "start_timestamp": 1796378400,
+      "display_date": "2026-12-04",
+      "display_time": "03:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "KuPS Kuopio",
-        "slug": "kups-kuopio",
-        "espn_id": "8169",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
+        "name": "FC Sellier & Bellot Vla'im",
+        "slug": "fc-sellier-bellot-vla-im",
+        "espn_id": "132496",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/fc-sellier-bellot-vla-im.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "KuPS Kuopio",
-          "is_fallback": false
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
         }
       },
       "away_team": {
-        "name": "Kauno Zalgiris",
-        "slug": "kauno-zalgiris",
-        "espn_id": "20028",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
+        "name": "DUKLA PRAGUE II",
+        "slug": "dukla-prague-ii",
+        "espn_id": "134190",
+        "logo_url": "https://raw.githubusercontent.com/luukhopman/football-logos/master/history/2024-25/Czech%20Republic%20-%20Chance%20Liga/FK%20Dukla%20Prague.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Kauno Zalgiris",
+          "source": "fuzzy",
+          "confidence": 0.89,
+          "matched_name": "FK Dukla Prague",
           "is_fallback": false
         }
       },
@@ -64,8 +64,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-03-1200-kups-kuopio-kauno-zalgiris.png"
+      "last_updated": "2026-12-03T18:23:37.647999+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-04-1000-fc-sellier-bellot-vla-im-dukla-prague-ii.png"
     },
     {
       "event_id": "club-friendlies-2026-12-05-1430-fc-haka-vantaan-jalkapalloseura",
@@ -120,8 +120,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
+      "last_updated": "2026-12-03T18:23:37.647999+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-05-1430-fc-haka-vantaan-jalkapalloseura.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-07-0200-oita-trinita-roasso-kumamoto",
+      "event_name": "Roasso Kumamoto at Oita Trinita",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T02:00:00Z",
+      "start_time_pkt": "2026-12-07T07:00:00+05:00",
+      "start_timestamp": 1796608800,
+      "display_date": "2026-12-07",
+      "display_time": "07:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Oita Trinita",
+        "slug": "oita-trinita",
+        "espn_id": "7105",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7105.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Oita Trinita",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Roasso Kumamoto",
+        "slug": "roasso-kumamoto",
+        "espn_id": "21761",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/roasso-kumamoto.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-03T18:23:37.647999+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-07-0200-oita-trinita-roasso-kumamoto.png"
     }
   ]
 }

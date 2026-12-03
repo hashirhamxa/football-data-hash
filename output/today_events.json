@@ -2,406 +2,70 @@
   "version": "1.1.0",
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "target_date_pkt": "2026-12-02",
-  "target_day_name": "Wednesday",
-  "generated_at": "2026-12-02T10:50:18.826525+00:00",
-  "total_events": 10,
+  "target_date_pkt": "2026-12-03",
+  "target_day_name": "Thursday",
+  "generated_at": "2026-12-03T18:30:35.498919+00:00",
+  "total_events": 3,
   "events": [
     {
-      "event_id": "afc-champions-league-elite-2026-12-02-1000-jeonbuk-hyundai-motors-gamba-osaka",
-      "event_name": "Gamba Osaka at Jeonbuk Hyundai Motors",
+      "event_id": "saudi-pro-league-2026-12-03-1730-al-hilal-al-diriyah",
+      "event_name": "Al Diriyah at Al Hilal",
       "competition": {
-        "id": "afc-champions-league-elite",
-        "name": "AFC Champions League Elite",
-        "country": "Asia",
+        "id": "saudi-pro-league",
+        "name": "Saudi Pro League",
+        "country": "Saudi Arabia",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-02",
-      "match_date": "2026-12-02",
-      "match_date_utc": "2026-12-02",
-      "match_date_pkt": "2026-12-02",
-      "start_time_utc": "2026-12-02T10:00:00Z",
-      "start_time_pkt": "2026-12-02T15:00:00+05:00",
-      "start_timestamp": 1796205600,
-      "display_date": "2026-12-02",
-      "display_time": "03:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Jeonbuk Hyundai Motors",
-        "slug": "jeonbuk-hyundai-motors",
-        "espn_id": "7119",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/jeonbuk-hyundai-motors.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "Gamba Osaka",
-        "slug": "gamba-osaka",
-        "espn_id": "7102",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7102.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Gamba Osaka",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-02-1000-jeonbuk-hyundai-motors-gamba-osaka.png"
-    },
-    {
-      "event_id": "afc-champions-league-two-2026-12-02-1000-fc-seoul-melbourne-victory",
-      "event_name": "Melbourne Victory at FC Seoul",
-      "competition": {
-        "id": "afc-champions-league-two",
-        "name": "AFC Champions League Two",
-        "country": "Asia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-02",
-      "match_date": "2026-12-02",
-      "match_date_utc": "2026-12-02",
-      "match_date_pkt": "2026-12-02",
-      "start_time_utc": "2026-12-02T10:00:00Z",
-      "start_time_pkt": "2026-12-02T15:00:00+05:00",
-      "start_timestamp": 1796205600,
-      "display_date": "2026-12-02",
-      "display_time": "03:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "FC Seoul",
-        "slug": "fc-seoul",
-        "espn_id": "6972",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/fc-seoul.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "Melbourne Victory",
-        "slug": "melbourne-victory",
-        "espn_id": "5328",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5328.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Melbourne Victory",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-two-2026-12-02-1000-fc-seoul-melbourne-victory.png"
-    },
-    {
-      "event_id": "afc-champions-league-two-2026-12-02-1000-the-cong-viettel-fc-persib-bandung",
-      "event_name": "Persib Bandung at The Cong-Viettel FC",
-      "competition": {
-        "id": "afc-champions-league-two",
-        "name": "AFC Champions League Two",
-        "country": "Asia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-02",
-      "match_date": "2026-12-02",
-      "match_date_utc": "2026-12-02",
-      "match_date_pkt": "2026-12-02",
-      "start_time_utc": "2026-12-02T10:00:00Z",
-      "start_time_pkt": "2026-12-02T15:00:00+05:00",
-      "start_timestamp": 1796205600,
-      "display_date": "2026-12-02",
-      "display_time": "03:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "The Cong-Viettel FC",
-        "slug": "the-cong-viettel-fc",
-        "espn_id": "20863",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/the-cong-viettel-fc.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "Persib Bandung",
-        "slug": "persib-bandung",
-        "espn_id": "8293",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8293.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Persib Bandung",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-two-2026-12-02-1000-the-cong-viettel-fc-persib-bandung.png"
-    },
-    {
-      "event_id": "afc-champions-league-elite-2026-12-02-1215-port-fc-kashima-antlers",
-      "event_name": "Kashima Antlers at Port FC",
-      "competition": {
-        "id": "afc-champions-league-elite",
-        "name": "AFC Champions League Elite",
-        "country": "Asia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-02",
-      "match_date": "2026-12-02",
-      "match_date_utc": "2026-12-02",
-      "match_date_pkt": "2026-12-02",
-      "start_time_utc": "2026-12-02T12:15:00Z",
-      "start_time_pkt": "2026-12-02T17:15:00+05:00",
-      "start_timestamp": 1796213700,
-      "display_date": "2026-12-02",
-      "display_time": "05:15 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Port FC",
-        "slug": "port-fc",
-        "espn_id": "17757",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17757.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Port FC",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Kashima Antlers",
-        "slug": "kashima-antlers",
-        "espn_id": "7115",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7115.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Kashima Antlers",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-02-1215-port-fc-kashima-antlers.png"
-    },
-    {
-      "event_id": "dfb-pokal-2026-12-02-1700-bayer-leverkusen-rb-leipzig",
-      "event_name": "RB Leipzig at Bayer Leverkusen",
-      "competition": {
-        "id": "dfb-pokal",
-        "name": "German DFB-Pokal",
-        "country": "Germany",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2061.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-02",
-      "match_date": "2026-12-02",
-      "match_date_utc": "2026-12-02",
-      "match_date_pkt": "2026-12-02",
-      "start_time_utc": "2026-12-02T17:00:00Z",
-      "start_time_pkt": "2026-12-02T22:00:00+05:00",
-      "start_timestamp": 1796230800,
-      "display_date": "2026-12-02",
-      "display_time": "10:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Bayer Leverkusen",
-        "slug": "bayer-leverkusen",
-        "espn_id": "131",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Bayer Leverkusen",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "RB Leipzig",
-        "slug": "rb-leipzig",
-        "espn_id": "11420",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "RB Leipzig",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/dfb-pokal-2026-12-02-1700-bayer-leverkusen-rb-leipzig.png"
-    },
-    {
-      "event_id": "dfb-pokal-2026-12-02-1700-kaiserslautern-sc-freiburg",
-      "event_name": "SC Freiburg at Kaiserslautern",
-      "competition": {
-        "id": "dfb-pokal",
-        "name": "German DFB-Pokal",
-        "country": "Germany",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2061.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-02",
-      "match_date": "2026-12-02",
-      "match_date_utc": "2026-12-02",
-      "match_date_pkt": "2026-12-02",
-      "start_time_utc": "2026-12-02T17:00:00Z",
-      "start_time_pkt": "2026-12-02T22:00:00+05:00",
-      "start_timestamp": 1796230800,
-      "display_date": "2026-12-02",
-      "display_time": "10:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Kaiserslautern",
-        "slug": "kaiserslautern",
-        "espn_id": "130",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/130.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Kaiserslautern",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "SC Freiburg",
-        "slug": "sc-freiburg",
-        "espn_id": "126",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "SC Freiburg",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/dfb-pokal-2026-12-02-1700-kaiserslautern-sc-freiburg.png"
-    },
-    {
-      "event_id": "copa-del-rey-2026-12-02-1730-ceuta-cadiz",
-      "event_name": "Cádiz at Ceuta",
-      "competition": {
-        "id": "copa-del-rey",
-        "name": "Spanish Copa del Rey",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-02",
-      "match_date": "2026-12-02",
-      "match_date_utc": "2026-12-02",
-      "match_date_pkt": "2026-12-02",
-      "start_time_utc": "2026-12-02T17:30:00Z",
-      "start_time_pkt": "2026-12-02T22:30:00+05:00",
-      "start_timestamp": 1796232600,
-      "display_date": "2026-12-02",
+      "source_date": "2026-12-03",
+      "match_date": "2026-12-03",
+      "match_date_utc": "2026-12-03",
+      "match_date_pkt": "2026-12-03",
+      "start_time_utc": "2026-12-03T17:30:00Z",
+      "start_time_pkt": "2026-12-03T22:30:00+05:00",
+      "start_timestamp": 1796319000,
+      "display_date": "2026-12-03",
       "display_time": "10:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Ceuta",
-        "slug": "ceuta",
-        "espn_id": "5404",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png",
+        "name": "Al Hilal",
+        "slug": "al-hilal",
+        "espn_id": "929",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Ceuta",
+          "matched_name": "Al Hilal",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Cádiz",
-        "slug": "cadiz",
-        "espn_id": "3842",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
+        "name": "Al Diriyah",
+        "slug": "al-diriyah",
+        "espn_id": "131746",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Cádiz",
+          "matched_name": "Al Diriyah",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-02-1730-ceuta-cadiz.png"
+      "last_updated": "2026-12-03T18:23:37.647999+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-03-1730-al-hilal-al-diriyah.png"
     },
     {
-      "event_id": "copa-del-rey-2026-12-02-1800-portugalete-deportivo",
-      "event_name": "Deportivo at Portugalete",
+      "event_id": "copa-del-rey-2026-12-03-1800-atletico-paso-sevilla",
+      "event_name": "Sevilla at Atlético Paso",
       "competition": {
         "id": "copa-del-rey",
         "name": "Spanish Copa del Rey",
@@ -411,22 +75,22 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-02",
-      "match_date": "2026-12-02",
-      "match_date_utc": "2026-12-02",
-      "match_date_pkt": "2026-12-02",
-      "start_time_utc": "2026-12-02T18:00:00Z",
-      "start_time_pkt": "2026-12-02T23:00:00+05:00",
-      "start_timestamp": 1796234400,
-      "display_date": "2026-12-02",
+      "source_date": "2026-12-03",
+      "match_date": "2026-12-03",
+      "match_date_utc": "2026-12-03",
+      "match_date_pkt": "2026-12-03",
+      "start_time_utc": "2026-12-03T18:00:00Z",
+      "start_time_pkt": "2026-12-03T23:00:00+05:00",
+      "start_timestamp": 1796320800,
+      "display_date": "2026-12-03",
       "display_time": "11:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Portugalete",
-        "slug": "portugalete",
-        "espn_id": "5464",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/portugalete.png",
+        "name": "Atlético Paso",
+        "slug": "atletico-paso",
+        "espn_id": "21717",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/atletico-paso.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -435,14 +99,14 @@
         }
       },
       "away_team": {
-        "name": "Deportivo",
-        "slug": "deportivo",
-        "espn_id": "90",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+        "name": "Sevilla",
+        "slug": "sevilla",
+        "espn_id": "243",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Deportivo",
+          "matched_name": "Sevilla",
           "is_fallback": false
         }
       },
@@ -452,12 +116,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-02-1800-portugalete-deportivo.png"
+      "last_updated": "2026-12-03T18:23:37.647999+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-03-1800-atletico-paso-sevilla.png"
     },
     {
-      "event_id": "copa-del-rey-2026-12-02-1800-sant-andreu-eibar",
-      "event_name": "Eibar at Sant Andreu",
+      "event_id": "copa-del-rey-2026-12-03-1800-real-avila-getafe",
+      "event_name": "Getafe at Real Ávila",
       "competition": {
         "id": "copa-del-rey",
         "name": "Spanish Copa del Rey",
@@ -467,22 +131,22 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-02",
-      "match_date": "2026-12-02",
-      "match_date_utc": "2026-12-02",
-      "match_date_pkt": "2026-12-02",
-      "start_time_utc": "2026-12-02T18:00:00Z",
-      "start_time_pkt": "2026-12-02T23:00:00+05:00",
-      "start_timestamp": 1796234400,
-      "display_date": "2026-12-02",
+      "source_date": "2026-12-03",
+      "match_date": "2026-12-03",
+      "match_date_utc": "2026-12-03",
+      "match_date_pkt": "2026-12-03",
+      "start_time_utc": "2026-12-03T18:00:00Z",
+      "start_time_pkt": "2026-12-03T23:00:00+05:00",
+      "start_timestamp": 1796320800,
+      "display_date": "2026-12-03",
       "display_time": "11:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Sant Andreu",
-        "slug": "sant-andreu",
-        "espn_id": "5424",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/sant-andreu.png",
+        "name": "Real Ávila",
+        "slug": "real-avila",
+        "espn_id": "22439",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/real-avila.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -491,14 +155,14 @@
         }
       },
       "away_team": {
-        "name": "Eibar",
-        "slug": "eibar",
-        "espn_id": "3752",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
+        "name": "Getafe",
+        "slug": "getafe",
+        "espn_id": "2922",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Eibar",
+          "matched_name": "Getafe",
           "is_fallback": false
         }
       },
@@ -508,64 +172,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-02-1800-sant-andreu-eibar.png"
-    },
-    {
-      "event_id": "la-liga-2026-12-02-1800-real-sociedad-real-madrid",
-      "event_name": "Real Madrid at Real Sociedad",
-      "competition": {
-        "id": "la-liga",
-        "name": "Spanish La Liga",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-02",
-      "match_date": "2026-12-02",
-      "match_date_utc": "2026-12-02",
-      "match_date_pkt": "2026-12-02",
-      "start_time_utc": "2026-12-02T18:00:00Z",
-      "start_time_pkt": "2026-12-02T23:00:00+05:00",
-      "start_timestamp": 1796234400,
-      "display_date": "2026-12-02",
-      "display_time": "11:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Real Sociedad",
-        "slug": "real-sociedad",
-        "espn_id": "89",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Real Sociedad",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Real Madrid",
-        "slug": "real-madrid",
-        "espn_id": "86",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Real Madrid",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-02T10:41:23.425249+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2026-12-02-1800-real-sociedad-real-madrid.png"
+      "last_updated": "2026-12-03T18:23:37.647999+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-03-1800-real-avila-getafe.png"
     }
   ]
 }

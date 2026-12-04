@@ -7,8 +7,121 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-03T18:30:35.602188+00:00",
+  "generated_at": "2026-12-04T17:07:29.501434+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 0,
-  "events": []
+  "total_events": 2,
+  "events": [
+    {
+      "event_id": "champions-league-2026-12-08-1745-viking-fk-feyenoord-rotterdam",
+      "event_name": "Feyenoord Rotterdam at Viking FK",
+      "competition": {
+        "id": "champions-league",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-08",
+      "match_date": "2026-12-08",
+      "match_date_utc": "2026-12-08",
+      "match_date_pkt": "2026-12-08",
+      "start_time_utc": "2026-12-08T17:45:00Z",
+      "start_time_pkt": "2026-12-08T22:45:00+05:00",
+      "start_timestamp": 1796751900,
+      "display_date": "2026-12-08",
+      "display_time": "10:45 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Viking FK",
+        "slug": "viking-fk",
+        "espn_id": "510",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Viking FK",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Feyenoord Rotterdam",
+        "slug": "feyenoord-rotterdam",
+        "espn_id": "142",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Feyenoord Rotterdam",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/champions-league-2026-12-08-1745-viking-fk-feyenoord-rotterdam.png"
+    },
+    {
+      "event_id": "champions-league-2026-12-08-1745-villarreal-sabah-fk",
+      "event_name": "Sabah FK at Villarreal",
+      "competition": {
+        "id": "champions-league",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-08",
+      "match_date": "2026-12-08",
+      "match_date_utc": "2026-12-08",
+      "match_date_pkt": "2026-12-08",
+      "start_time_utc": "2026-12-08T17:45:00Z",
+      "start_time_pkt": "2026-12-08T22:45:00+05:00",
+      "start_timestamp": 1796751900,
+      "display_date": "2026-12-08",
+      "display_time": "10:45 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Villarreal",
+        "slug": "villarreal",
+        "espn_id": "102",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Villarreal",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Sabah FK",
+        "slug": "sabah-fk",
+        "espn_id": "21922",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Sabah FK",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/champions-league-2026-12-08-1745-villarreal-sabah-fk.png"
+    }
+  ]
 }

@@ -2,14 +2,70 @@
   "version": "1.1.0",
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "target_date_pkt": "2026-12-03",
-  "target_day_name": "Thursday",
-  "generated_at": "2026-12-03T18:30:35.498919+00:00",
-  "total_events": 3,
+  "target_date_pkt": "2026-12-04",
+  "target_day_name": "Friday",
+  "generated_at": "2026-12-04T17:07:29.202747+00:00",
+  "total_events": 9,
   "events": [
     {
-      "event_id": "saudi-pro-league-2026-12-03-1730-al-hilal-al-diriyah",
-      "event_name": "Al Diriyah at Al Hilal",
+      "event_id": "fifa-u17-world-cup-2026-12-04-1500-serbia-u17-france-u17",
+      "event_name": "France U17 at Serbia U17",
+      "competition": {
+        "id": "fifa-u17-world-cup",
+        "name": "FIFA Under-17 World Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T15:00:00Z",
+      "start_time_pkt": "2026-12-04T20:00:00+05:00",
+      "start_timestamp": 1796396400,
+      "display_date": "2026-12-04",
+      "display_time": "08:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Serbia U17",
+        "slug": "serbia-u17",
+        "espn_id": "131741",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/srb.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Serbia U17",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "France U17",
+        "slug": "france-u17",
+        "espn_id": "8415",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "France U17",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-04-1500-serbia-u17-france-u17.png"
+    },
+    {
+      "event_id": "saudi-pro-league-2026-12-04-1515-al-ahli-al-faisaly",
+      "event_name": "Al Faisaly at Al Ahli",
       "competition": {
         "id": "saudi-pro-league",
         "name": "Saudi Pro League",
@@ -19,38 +75,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-03",
-      "match_date": "2026-12-03",
-      "match_date_utc": "2026-12-03",
-      "match_date_pkt": "2026-12-03",
-      "start_time_utc": "2026-12-03T17:30:00Z",
-      "start_time_pkt": "2026-12-03T22:30:00+05:00",
-      "start_timestamp": 1796319000,
-      "display_date": "2026-12-03",
-      "display_time": "10:30 PM",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T15:15:00Z",
+      "start_time_pkt": "2026-12-04T20:15:00+05:00",
+      "start_timestamp": 1796397300,
+      "display_date": "2026-12-04",
+      "display_time": "08:15 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Al Hilal",
-        "slug": "al-hilal",
-        "espn_id": "929",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+        "name": "Al Ahli",
+        "slug": "al-ahli",
+        "espn_id": "8346",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Hilal",
+          "matched_name": "Al Ahli",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Al Diriyah",
-        "slug": "al-diriyah",
-        "espn_id": "131746",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
+        "name": "Al Faisaly",
+        "slug": "al-faisaly",
+        "espn_id": "21446",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Diriyah",
+          "matched_name": "Al Faisaly",
           "is_fallback": false
         }
       },
@@ -60,120 +116,400 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-03T18:23:37.647999+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-03-1730-al-hilal-al-diriyah.png"
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-04-1515-al-ahli-al-faisaly.png"
     },
     {
-      "event_id": "copa-del-rey-2026-12-03-1800-atletico-paso-sevilla",
-      "event_name": "Sevilla at Atlético Paso",
+      "event_id": "fifa-u17-world-cup-2026-12-04-1600-japan-u17-colombia-u17",
+      "event_name": "Colombia U17 at Japan U17",
       "competition": {
-        "id": "copa-del-rey",
-        "name": "Spanish Copa del Rey",
-        "country": "Spain",
+        "id": "fifa-u17-world-cup",
+        "name": "FIFA Under-17 World Cup",
+        "country": "International",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-03",
-      "match_date": "2026-12-03",
-      "match_date_utc": "2026-12-03",
-      "match_date_pkt": "2026-12-03",
-      "start_time_utc": "2026-12-03T18:00:00Z",
-      "start_time_pkt": "2026-12-03T23:00:00+05:00",
-      "start_timestamp": 1796320800,
-      "display_date": "2026-12-03",
-      "display_time": "11:00 PM",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T16:00:00Z",
+      "start_time_pkt": "2026-12-04T21:00:00+05:00",
+      "start_timestamp": 1796400000,
+      "display_date": "2026-12-04",
+      "display_time": "09:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Atlético Paso",
-        "slug": "atletico-paso",
-        "espn_id": "21717",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/atletico-paso.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "Sevilla",
-        "slug": "sevilla",
-        "espn_id": "243",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+        "name": "Japan U17",
+        "slug": "japan-u17",
+        "espn_id": "8420",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Sevilla",
+          "matched_name": "Japan U17",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Colombia U17",
+        "slug": "colombia-u17",
+        "espn_id": "18768",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/col.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Colombia U17",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-03T18:23:37.647999+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-03-1800-atletico-paso-sevilla.png"
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-04-1600-japan-u17-colombia-u17.png"
     },
     {
-      "event_id": "copa-del-rey-2026-12-03-1800-real-avila-getafe",
-      "event_name": "Getafe at Real Ávila",
+      "event_id": "russian-premier-league-2026-12-04-1630-dynamo-makhachkala-krylia-sovetov",
+      "event_name": "Krylia Sovetov at Dynamo Makhachkala",
       "competition": {
-        "id": "copa-del-rey",
-        "name": "Spanish Copa del Rey",
-        "country": "Spain",
+        "id": "russian-premier-league",
+        "name": "Russian Premier League",
+        "country": "Russia",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/106.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-03",
-      "match_date": "2026-12-03",
-      "match_date_utc": "2026-12-03",
-      "match_date_pkt": "2026-12-03",
-      "start_time_utc": "2026-12-03T18:00:00Z",
-      "start_time_pkt": "2026-12-03T23:00:00+05:00",
-      "start_timestamp": 1796320800,
-      "display_date": "2026-12-03",
-      "display_time": "11:00 PM",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T16:30:00Z",
+      "start_time_pkt": "2026-12-04T21:30:00+05:00",
+      "start_timestamp": 1796401800,
+      "display_date": "2026-12-04",
+      "display_time": "09:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Real Ávila",
-        "slug": "real-avila",
-        "espn_id": "22439",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/real-avila.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "Getafe",
-        "slug": "getafe",
-        "espn_id": "2922",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+        "name": "Dynamo Makhachkala",
+        "slug": "dynamo-makhachkala",
+        "espn_id": "22300",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22300.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Getafe",
+          "matched_name": "Dynamo Makhachkala",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Krylia Sovetov",
+        "slug": "krylia-sovetov",
+        "espn_id": "3850",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3850.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Krylia Sovetov",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-03T18:23:37.647999+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-03-1800-real-avila-getafe.png"
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/russian-premier-league-2026-12-04-1630-dynamo-makhachkala-krylia-sovetov.png"
+    },
+    {
+      "event_id": "turkish-super-lig-2026-12-04-1700-galatasaray-caykur-rizespor",
+      "event_name": "Caykur Rizespor at Galatasaray",
+      "competition": {
+        "id": "turkish-super-lig",
+        "name": "Turkish Super Lig",
+        "country": "Turkey",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T17:00:00Z",
+      "start_time_pkt": "2026-12-04T22:00:00+05:00",
+      "start_timestamp": 1796403600,
+      "display_date": "2026-12-04",
+      "display_time": "10:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Galatasaray",
+        "slug": "galatasaray",
+        "espn_id": "432",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Galatasaray",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Caykur Rizespor",
+        "slug": "caykur-rizespor",
+        "espn_id": "7656",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Caykur Rizespor",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-04-1700-galatasaray-caykur-rizespor.png"
+    },
+    {
+      "event_id": "2-bundesliga-2026-12-04-1730-arminia-bielefeld-dynamo-dresden",
+      "event_name": "Dynamo Dresden at Arminia Bielefeld",
+      "competition": {
+        "id": "2-bundesliga",
+        "name": "2. Bundesliga",
+        "country": "Germany",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T17:30:00Z",
+      "start_time_pkt": "2026-12-04T22:30:00+05:00",
+      "start_timestamp": 1796405400,
+      "display_date": "2026-12-04",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Arminia Bielefeld",
+        "slug": "arminia-bielefeld",
+        "espn_id": "2506",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2506.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Arminia Bielefeld",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Dynamo Dresden",
+        "slug": "dynamo-dresden",
+        "espn_id": "7017",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7017.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Dynamo Dresden",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/2-bundesliga-2026-12-04-1730-arminia-bielefeld-dynamo-dresden.png"
+    },
+    {
+      "event_id": "2-bundesliga-2026-12-04-1730-energie-cottbus-vfl-osnabruck",
+      "event_name": "VfL Osnabruck at Energie Cottbus",
+      "competition": {
+        "id": "2-bundesliga",
+        "name": "2. Bundesliga",
+        "country": "Germany",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T17:30:00Z",
+      "start_time_pkt": "2026-12-04T22:30:00+05:00",
+      "start_timestamp": 1796405400,
+      "display_date": "2026-12-04",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Energie Cottbus",
+        "slug": "energie-cottbus",
+        "espn_id": "123",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/123.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Energie Cottbus",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "VfL Osnabruck",
+        "slug": "vfl-osnabruck",
+        "espn_id": "7013",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7013.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "VfL Osnabruck",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/2-bundesliga-2026-12-04-1730-energie-cottbus-vfl-osnabruck.png"
+    },
+    {
+      "event_id": "saudi-pro-league-2026-12-04-1730-al-nassr-al-qadsiah",
+      "event_name": "Al Qadsiah at Al Nassr",
+      "competition": {
+        "id": "saudi-pro-league",
+        "name": "Saudi Pro League",
+        "country": "Saudi Arabia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T17:30:00Z",
+      "start_time_pkt": "2026-12-04T22:30:00+05:00",
+      "start_timestamp": 1796405400,
+      "display_date": "2026-12-04",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al Nassr",
+        "slug": "al-nassr",
+        "espn_id": "817",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Nassr",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Al Qadsiah",
+        "slug": "al-qadsiah",
+        "espn_id": "22022",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Qadsiah",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-04-1730-al-nassr-al-qadsiah.png"
+    },
+    {
+      "event_id": "south-african-premiership-2026-12-04-1730-marumo-gallants-chippa-united",
+      "event_name": "Chippa United at Marumo Gallants",
+      "competition": {
+        "id": "south-african-premiership",
+        "name": "South African Premiership",
+        "country": "South Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2311.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-04",
+      "match_date": "2026-12-04",
+      "match_date_utc": "2026-12-04",
+      "match_date_pkt": "2026-12-04",
+      "start_time_utc": "2026-12-04T17:30:00Z",
+      "start_time_pkt": "2026-12-04T22:30:00+05:00",
+      "start_timestamp": 1796405400,
+      "display_date": "2026-12-04",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Marumo Gallants",
+        "slug": "marumo-gallants",
+        "espn_id": "13317",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/13317.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Marumo Gallants",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Chippa United",
+        "slug": "chippa-united",
+        "espn_id": "11913",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11913.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Chippa United",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-04T16:59:03.184373+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-04-1730-marumo-gallants-chippa-united.png"
     }
   ]
 }

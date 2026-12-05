@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-04T17:07:30.517641+00:00",
+  "generated_at": "2026-12-05T15:50:01.276400+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-05",
-  "target_day_name": "Saturday",
-  "total_events": 1,
+  "target_date_pkt": "2026-12-06",
+  "target_day_name": "Sunday",
+  "total_events": 2,
   "events": [
     {
-      "event_id": "a-league-men-2026-12-05-0840-western-sydney-wanderers-fc-perth-glory-fc",
-      "event_name": "Perth Glory FC at Western Sydney Wanderers FC",
+      "event_id": "a-league-men-2026-12-06-0200-wellington-phoenix-adelaide-united-fc",
+      "event_name": "Adelaide United FC at Wellington Phoenix",
       "competition": {
         "id": "a-league-men",
         "name": "Australian A-League Men",
@@ -25,38 +25,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-05",
-      "match_date": "2026-12-05",
-      "match_date_utc": "2026-12-05",
-      "match_date_pkt": "2026-12-05",
-      "start_time_utc": "2026-12-05T08:40:00Z",
-      "start_time_pkt": "2026-12-05T13:40:00+05:00",
-      "start_timestamp": 1796460000,
-      "display_date": "2026-12-05",
-      "display_time": "01:40 PM",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-06T02:00:00Z",
+      "start_time_pkt": "2026-12-06T07:00:00+05:00",
+      "start_timestamp": 1796522400,
+      "display_date": "2026-12-06",
+      "display_time": "07:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Western Sydney Wanderers FC",
-        "slug": "western-sydney-wanderers-fc",
-        "espn_id": "13696",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
+        "name": "Wellington Phoenix",
+        "slug": "wellington-phoenix",
+        "espn_id": "8352",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8352.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Western Sydney Wanderers FC",
+          "matched_name": "Wellington Phoenix",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Perth Glory FC",
-        "slug": "perth-glory-fc",
-        "espn_id": "5322",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5322.png",
+        "name": "Adelaide United FC",
+        "slug": "adelaide-united-fc",
+        "espn_id": "5321",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Perth Glory FC",
+          "matched_name": "Adelaide United FC",
           "is_fallback": false
         }
       },
@@ -66,8 +66,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-04T16:59:03.184373+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2026-12-05-0840-western-sydney-wanderers-fc-perth-glory-fc.png"
+      "last_updated": "2026-12-05T15:42:59.801282+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2026-12-06-0200-wellington-phoenix-adelaide-united-fc.png"
+    },
+    {
+      "event_id": "a-league-men-2026-12-06-0600-sydney-fc-melbourne-victory",
+      "event_name": "Melbourne Victory at Sydney FC",
+      "competition": {
+        "id": "a-league-men",
+        "name": "Australian A-League Men",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-06T06:00:00Z",
+      "start_time_pkt": "2026-12-06T11:00:00+05:00",
+      "start_timestamp": 1796536800,
+      "display_date": "2026-12-06",
+      "display_time": "11:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Sydney FC",
+        "slug": "sydney-fc",
+        "espn_id": "5327",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5327.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Sydney FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Melbourne Victory",
+        "slug": "melbourne-victory",
+        "espn_id": "5328",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5328.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Melbourne Victory",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-05T15:42:59.801282+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2026-12-06-0600-sydney-fc-melbourne-victory.png"
     }
   ]
 }

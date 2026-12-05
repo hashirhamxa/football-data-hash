@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-04T17:07:29.706220+00:00",
+  "generated_at": "2026-12-05T15:50:01.164732+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-04",
-  "target_day_name": "Friday",
-  "total_events": 2,
+  "target_date_pkt": "2026-12-05",
+  "target_day_name": "Saturday",
+  "total_events": 1,
   "events": [
     {
-      "event_id": "saudi-pro-league-2026-12-04-1515-al-ahli-al-faisaly",
-      "event_name": "Al Faisaly at Al Ahli",
+      "event_id": "saudi-pro-league-2026-12-05-1440-al-riyadh-al-hazem",
+      "event_name": "Al Hazem at Al Riyadh",
       "competition": {
         "id": "saudi-pro-league",
         "name": "Saudi Pro League",
@@ -25,38 +25,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-04",
-      "match_date": "2026-12-04",
-      "match_date_utc": "2026-12-04",
-      "match_date_pkt": "2026-12-04",
-      "start_time_utc": "2026-12-04T15:15:00Z",
-      "start_time_pkt": "2026-12-04T20:15:00+05:00",
-      "start_timestamp": 1796397300,
-      "display_date": "2026-12-04",
-      "display_time": "08:15 PM",
+      "source_date": "2026-12-05",
+      "match_date": "2026-12-05",
+      "match_date_utc": "2026-12-05",
+      "match_date_pkt": "2026-12-05",
+      "start_time_utc": "2026-12-05T14:40:00Z",
+      "start_time_pkt": "2026-12-05T19:40:00+05:00",
+      "start_timestamp": 1796481600,
+      "display_date": "2026-12-05",
+      "display_time": "07:40 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Al Ahli",
-        "slug": "al-ahli",
-        "espn_id": "8346",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+        "name": "Al Riyadh",
+        "slug": "al-riyadh",
+        "espn_id": "21965",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Ahli",
+          "matched_name": "Al Riyadh",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Al Faisaly",
-        "slug": "al-faisaly",
-        "espn_id": "21446",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
+        "name": "Al Hazem",
+        "slug": "al-hazem",
+        "espn_id": "21964",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Faisaly",
+          "matched_name": "Al Hazem",
           "is_fallback": false
         }
       },
@@ -66,64 +66,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-04T16:59:03.184373+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-04-1515-al-ahli-al-faisaly.png"
-    },
-    {
-      "event_id": "saudi-pro-league-2026-12-04-1730-al-nassr-al-qadsiah",
-      "event_name": "Al Qadsiah at Al Nassr",
-      "competition": {
-        "id": "saudi-pro-league",
-        "name": "Saudi Pro League",
-        "country": "Saudi Arabia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-04",
-      "match_date": "2026-12-04",
-      "match_date_utc": "2026-12-04",
-      "match_date_pkt": "2026-12-04",
-      "start_time_utc": "2026-12-04T17:30:00Z",
-      "start_time_pkt": "2026-12-04T22:30:00+05:00",
-      "start_timestamp": 1796405400,
-      "display_date": "2026-12-04",
-      "display_time": "10:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Al Nassr",
-        "slug": "al-nassr",
-        "espn_id": "817",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Al Nassr",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Al Qadsiah",
-        "slug": "al-qadsiah",
-        "espn_id": "22022",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Al Qadsiah",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-04T16:59:03.184373+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-04-1730-al-nassr-al-qadsiah.png"
+      "last_updated": "2026-12-05T15:42:59.801282+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-05-1440-al-riyadh-al-hazem.png"
     }
   ]
 }

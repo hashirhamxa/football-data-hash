@@ -7,71 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-04T17:07:29.837969+00:00",
+  "generated_at": "2026-12-05T15:50:01.227213+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-05",
-  "target_day_name": "Saturday",
-  "total_events": 3,
+  "target_date_pkt": "2026-12-06",
+  "target_day_name": "Sunday",
+  "total_events": 4,
   "events": [
     {
-      "event_id": "primeira-liga-2026-12-04-2015-sporting-cp-maritimo",
-      "event_name": "Maritimo at Sporting CP",
-      "competition": {
-        "id": "primeira-liga",
-        "name": "Portuguese Primeira Liga",
-        "country": "Portugal",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-04",
-      "match_date": "2026-12-04",
-      "match_date_utc": "2026-12-04",
-      "match_date_pkt": "2026-12-05",
-      "start_time_utc": "2026-12-04T20:15:00Z",
-      "start_time_pkt": "2026-12-05T01:15:00+05:00",
-      "start_timestamp": 1796415300,
-      "display_date": "2026-12-05",
-      "display_time": "01:15 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Sporting CP",
-        "slug": "sporting-cp",
-        "espn_id": "2250",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sporting CP",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Maritimo",
-        "slug": "maritimo",
-        "espn_id": "552",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Maritimo",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-04T16:59:03.184373+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-04-2015-sporting-cp-maritimo.png"
-    },
-    {
-      "event_id": "primeira-liga-2026-12-05-1530-c-d-nacional-benfica",
-      "event_name": "Benfica at C.D. Nacional",
+      "event_id": "primeira-liga-2026-12-05-2030-braga-arouca",
+      "event_name": "Arouca at Braga",
       "competition": {
         "id": "primeira-liga",
         "name": "Portuguese Primeira Liga",
@@ -84,35 +28,91 @@
       "source_date": "2026-12-05",
       "match_date": "2026-12-05",
       "match_date_utc": "2026-12-05",
-      "match_date_pkt": "2026-12-05",
-      "start_time_utc": "2026-12-05T15:30:00Z",
-      "start_time_pkt": "2026-12-05T20:30:00+05:00",
-      "start_timestamp": 1796484600,
-      "display_date": "2026-12-05",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-05T20:30:00Z",
+      "start_time_pkt": "2026-12-06T01:30:00+05:00",
+      "start_timestamp": 1796502600,
+      "display_date": "2026-12-06",
+      "display_time": "01:30 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Braga",
+        "slug": "braga",
+        "espn_id": "2994",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Braga",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Arouca",
+        "slug": "arouca",
+        "espn_id": "15784",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Arouca",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-05T15:42:59.801282+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-05-2030-braga-arouca.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-12-06-1530-estrela-gil-vicente",
+      "event_name": "Gil Vicente at Estrela",
+      "competition": {
+        "id": "primeira-liga",
+        "name": "Portuguese Primeira Liga",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-06T15:30:00Z",
+      "start_time_pkt": "2026-12-06T20:30:00+05:00",
+      "start_timestamp": 1796571000,
+      "display_date": "2026-12-06",
       "display_time": "08:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "C.D. Nacional",
-        "slug": "c-d-nacional",
-        "espn_id": "3472",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
+        "name": "Estrela",
+        "slug": "estrela",
+        "espn_id": "21610",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "C.D. Nacional",
+          "matched_name": "Estrela",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Benfica",
-        "slug": "benfica",
-        "espn_id": "1929",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+        "name": "Gil Vicente",
+        "slug": "gil-vicente",
+        "espn_id": "3699",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Benfica",
+          "matched_name": "Gil Vicente",
           "is_fallback": false
         }
       },
@@ -122,12 +122,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-04T16:59:03.184373+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-05-1530-c-d-nacional-benfica.png"
+      "last_updated": "2026-12-05T15:42:59.801282+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-06-1530-estrela-gil-vicente.png"
     },
     {
-      "event_id": "primeira-liga-2026-12-05-1800-santa-clara-fc-porto",
-      "event_name": "FC Porto at Santa Clara",
+      "event_id": "primeira-liga-2026-12-06-1530-rio-ave-casa-pia",
+      "event_name": "Casa Pia at Rio Ave",
       "competition": {
         "id": "primeira-liga",
         "name": "Portuguese Primeira Liga",
@@ -137,38 +137,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-05",
-      "match_date": "2026-12-05",
-      "match_date_utc": "2026-12-05",
-      "match_date_pkt": "2026-12-05",
-      "start_time_utc": "2026-12-05T18:00:00Z",
-      "start_time_pkt": "2026-12-05T23:00:00+05:00",
-      "start_timestamp": 1796493600,
-      "display_date": "2026-12-05",
-      "display_time": "11:00 PM",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-06T15:30:00Z",
+      "start_time_pkt": "2026-12-06T20:30:00+05:00",
+      "start_timestamp": 1796571000,
+      "display_date": "2026-12-06",
+      "display_time": "08:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Santa Clara",
-        "slug": "santa-clara",
-        "espn_id": "12215",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
+        "name": "Rio Ave",
+        "slug": "rio-ave",
+        "espn_id": "3822",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Santa Clara",
+          "matched_name": "Rio Ave",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "FC Porto",
-        "slug": "fc-porto",
-        "espn_id": "437",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+        "name": "Casa Pia",
+        "slug": "casa-pia",
+        "espn_id": "21581",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "FC Porto",
+          "matched_name": "Casa Pia",
           "is_fallback": false
         }
       },
@@ -178,8 +178,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-04T16:59:03.184373+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-05-1800-santa-clara-fc-porto.png"
+      "last_updated": "2026-12-05T15:42:59.801282+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-06-1530-rio-ave-casa-pia.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-12-06-1800-estoril-vitoria-de-guimaraes",
+      "event_name": "Vitória de Guimaraes at Estoril",
+      "competition": {
+        "id": "primeira-liga",
+        "name": "Portuguese Primeira Liga",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-06T18:00:00Z",
+      "start_time_pkt": "2026-12-06T23:00:00+05:00",
+      "start_timestamp": 1796580000,
+      "display_date": "2026-12-06",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Estoril",
+        "slug": "estoril",
+        "espn_id": "12216",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Estoril",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Vitória de Guimaraes",
+        "slug": "vitoria-de-guimaraes",
+        "espn_id": "5309",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Vitória de Guimaraes",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-05T15:42:59.801282+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-06-1800-estoril-vitoria-de-guimaraes.png"
     }
   ]
 }

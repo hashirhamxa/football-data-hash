@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-04T17:07:31.782522+00:00",
+  "generated_at": "2026-12-05T15:50:01.351495+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-05",
-  "target_day_name": "Saturday",
-  "total_events": 4,
+  "target_date_pkt": "2026-12-06",
+  "target_day_name": "Sunday",
+  "total_events": 1,
   "events": [
     {
-      "event_id": "south-african-premiership-2026-12-05-1330-golden-arrows-kruger-united",
-      "event_name": "Kruger United at Golden Arrows",
+      "event_id": "south-african-premiership-2026-12-06-1330-ts-galaxy-fc-richards-bay-fc",
+      "event_name": "Richards Bay FC at TS Galaxy FC",
       "competition": {
         "id": "south-african-premiership",
         "name": "South African Premiership",
@@ -25,38 +25,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2311.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-05",
-      "match_date": "2026-12-05",
-      "match_date_utc": "2026-12-05",
-      "match_date_pkt": "2026-12-05",
-      "start_time_utc": "2026-12-05T13:30:00Z",
-      "start_time_pkt": "2026-12-05T18:30:00+05:00",
-      "start_timestamp": 1796477400,
-      "display_date": "2026-12-05",
+      "source_date": "2026-12-06",
+      "match_date": "2026-12-06",
+      "match_date_utc": "2026-12-06",
+      "match_date_pkt": "2026-12-06",
+      "start_time_utc": "2026-12-06T13:30:00Z",
+      "start_time_pkt": "2026-12-06T18:30:00+05:00",
+      "start_timestamp": 1796563800,
+      "display_date": "2026-12-06",
       "display_time": "06:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Golden Arrows",
-        "slug": "golden-arrows",
-        "espn_id": "7077",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7077.png",
+        "name": "TS Galaxy FC",
+        "slug": "ts-galaxy-fc",
+        "espn_id": "19298",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19298.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Golden Arrows",
+          "matched_name": "TS Galaxy FC",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Kruger United",
-        "slug": "kruger-united",
-        "espn_id": "22350",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22350.png",
+        "name": "Richards Bay FC",
+        "slug": "richards-bay-fc",
+        "espn_id": "18825",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18825.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Kruger United",
+          "matched_name": "Richards Bay FC",
           "is_fallback": false
         }
       },
@@ -66,176 +66,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-04T16:59:03.184373+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-05-1330-golden-arrows-kruger-united.png"
-    },
-    {
-      "event_id": "south-african-premiership-2026-12-05-1330-milford-fc-kaizer-chiefs",
-      "event_name": "Kaizer Chiefs at Milford FC",
-      "competition": {
-        "id": "south-african-premiership",
-        "name": "South African Premiership",
-        "country": "South Africa",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2311.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-05",
-      "match_date": "2026-12-05",
-      "match_date_utc": "2026-12-05",
-      "match_date_pkt": "2026-12-05",
-      "start_time_utc": "2026-12-05T13:30:00Z",
-      "start_time_pkt": "2026-12-05T18:30:00+05:00",
-      "start_timestamp": 1796477400,
-      "display_date": "2026-12-05",
-      "display_time": "06:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Milford FC",
-        "slug": "milford-fc",
-        "espn_id": "21990",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21990.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Milford FC",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Kaizer Chiefs",
-        "slug": "kaizer-chiefs",
-        "espn_id": "7081",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7081.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Kaizer Chiefs",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-04T16:59:03.184373+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-05-1330-milford-fc-kaizer-chiefs.png"
-    },
-    {
-      "event_id": "south-african-premiership-2026-12-05-1600-mamelodi-sundowns-polokwane-city-fc",
-      "event_name": "Polokwane City FC at Mamelodi Sundowns",
-      "competition": {
-        "id": "south-african-premiership",
-        "name": "South African Premiership",
-        "country": "South Africa",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2311.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-05",
-      "match_date": "2026-12-05",
-      "match_date_utc": "2026-12-05",
-      "match_date_pkt": "2026-12-05",
-      "start_time_utc": "2026-12-05T16:00:00Z",
-      "start_time_pkt": "2026-12-05T21:00:00+05:00",
-      "start_timestamp": 1796486400,
-      "display_date": "2026-12-05",
-      "display_time": "09:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Mamelodi Sundowns",
-        "slug": "mamelodi-sundowns",
-        "espn_id": "7084",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Mamelodi Sundowns",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Polokwane City FC",
-        "slug": "polokwane-city-fc",
-        "espn_id": "7099",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7099.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Polokwane City FC",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-04T16:59:03.184373+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-05-1600-mamelodi-sundowns-polokwane-city-fc.png"
-    },
-    {
-      "event_id": "south-african-premiership-2026-12-05-1600-sekhukhune-united-fc-amazulu",
-      "event_name": "AmaZulu at Sekhukhune United FC",
-      "competition": {
-        "id": "south-african-premiership",
-        "name": "South African Premiership",
-        "country": "South Africa",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2311.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-05",
-      "match_date": "2026-12-05",
-      "match_date_utc": "2026-12-05",
-      "match_date_pkt": "2026-12-05",
-      "start_time_utc": "2026-12-05T16:00:00Z",
-      "start_time_pkt": "2026-12-05T21:00:00+05:00",
-      "start_timestamp": 1796486400,
-      "display_date": "2026-12-05",
-      "display_time": "09:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Sekhukhune United FC",
-        "slug": "sekhukhune-united-fc",
-        "espn_id": "20814",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20814.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sekhukhune United FC",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "AmaZulu",
-        "slug": "amazulu",
-        "espn_id": "7079",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7079.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "AmaZulu",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-04T16:59:03.184373+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-05-1600-sekhukhune-united-fc-amazulu.png"
+      "last_updated": "2026-12-05T15:42:59.801282+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2026-12-06-1330-ts-galaxy-fc-richards-bay-fc.png"
     }
   ]
 }

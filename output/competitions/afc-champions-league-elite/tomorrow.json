@@ -7,10 +7,347 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-05T15:50:01.196694+00:00",
+  "generated_at": "2026-12-05T20:07:05.631505+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-06",
-  "target_day_name": "Sunday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-07",
+  "target_day_name": "Monday",
+  "total_events": 6,
+  "events": [
+    {
+      "event_id": "afc-champions-league-elite-2026-12-07-1345-pakhtakor-tractor",
+      "event_name": "Pakhtakor vs Tractor",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T13:45:00Z",
+      "start_time_pkt": "2026-12-07T18:45:00+05:00",
+      "start_timestamp": 1796651100,
+      "display_date": "2026-12-07",
+      "display_time": "06:45 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Pakhtakor",
+        "slug": "pakhtakor",
+        "espn_id": "7123",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/pakhtakor.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Tractor",
+        "slug": "tractor",
+        "espn_id": "15107",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/tractor.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-05T20:01:06.886741+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-07-1345-pakhtakor-tractor.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-07-1600-al-qadsiah-al-shamal",
+      "event_name": "Al Qadsiah vs Al-Shamal",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T16:00:00Z",
+      "start_time_pkt": "2026-12-07T21:00:00+05:00",
+      "start_timestamp": 1796659200,
+      "display_date": "2026-12-07",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al Qadsiah",
+        "slug": "al-qadsiah",
+        "espn_id": "22022",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Qadsiah",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Al-Shamal",
+        "slug": "al-shamal",
+        "espn_id": "21575",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-shamal.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-05T20:01:06.886741+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-07-1600-al-qadsiah-al-shamal.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-07-1600-al-wasl-al-ittihad",
+      "event_name": "Al Wasl vs Al Ittihad",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T16:00:00Z",
+      "start_time_pkt": "2026-12-07T21:00:00+05:00",
+      "start_timestamp": 1796659200,
+      "display_date": "2026-12-07",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al Wasl",
+        "slug": "al-wasl",
+        "espn_id": "8365",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8365.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Wasl",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Al Ittihad",
+        "slug": "al-ittihad",
+        "espn_id": "2276",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Ittihad",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-05T20:01:06.886741+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-07-1600-al-wasl-al-ittihad.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-07-1815-al-hilal-al-ain",
+      "event_name": "Al Hilal vs Al Ain",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T18:15:00Z",
+      "start_time_pkt": "2026-12-07T23:15:00+05:00",
+      "start_timestamp": 1796667300,
+      "display_date": "2026-12-07",
+      "display_time": "11:15 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al Hilal",
+        "slug": "al-hilal",
+        "espn_id": "929",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Hilal",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Al Ain",
+        "slug": "al-ain",
+        "espn_id": "7128",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7128.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Ain",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-05T20:01:06.886741+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-07-1815-al-hilal-al-ain.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-07-1815-al-sadd-al-quwa-al-jawiya",
+      "event_name": "Al Sadd vs Al-Quwa Al-Jawiya",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T18:15:00Z",
+      "start_time_pkt": "2026-12-07T23:15:00+05:00",
+      "start_timestamp": 1796667300,
+      "display_date": "2026-12-07",
+      "display_time": "11:15 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al Sadd",
+        "slug": "al-sadd",
+        "espn_id": "7135",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7135.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Sadd",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Al-Quwa Al-Jawiya",
+        "slug": "al-quwa-al-jawiya",
+        "espn_id": "20912",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-quwa-al-jawiya.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-05T20:01:06.886741+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-07-1815-al-sadd-al-quwa-al-jawiya.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-07-1815-esteghlal-fc-neftchi-fergana",
+      "event_name": "Esteghlal FC vs Neftchi Fergana",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T18:15:00Z",
+      "start_time_pkt": "2026-12-07T23:15:00+05:00",
+      "start_timestamp": 1796667300,
+      "display_date": "2026-12-07",
+      "display_time": "11:15 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Esteghlal FC",
+        "slug": "esteghlal-fc",
+        "espn_id": "7525",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/esteghlal-fc.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Neftchi Fergana",
+        "slug": "neftchi-fergana",
+        "espn_id": "7530",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/neftchi-fergana.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-05T20:01:06.886741+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-07-1815-esteghlal-fc-neftchi-fergana.png"
+    }
+  ]
 }

@@ -136,7 +136,7 @@ class ESPNFixtureAdapter(BaseFixtureAdapter):
         return {
             "source_provider": "ESPN",
             "espn_id": event.get("id"),
-            "event_name": event.get("name"),
+            "event_name": f"{home_name} vs {away_name}",
             "iso_utc": iso_date,
             "time_status": time_status,
             "round": round_name,
@@ -232,7 +232,9 @@ class ESPNFixtureAdapter(BaseFixtureAdapter):
         if curr_data and "leagues" in curr_data and curr_data["leagues"]:
             logos = curr_data["leagues"][0].get("logos", [])
             if logos and isinstance(logos, list) and len(logos) > 0:
-                league_logo_url = logos[0].get("href")
+                href = logos[0].get("href")
+                if href and "default-team-logo" not in href:
+                    league_logo_url = href
 
         logger.info(f"ESPN Adapter fetched {len(all_matches)} upcoming matches for {comp_name} ({slug}).")
 

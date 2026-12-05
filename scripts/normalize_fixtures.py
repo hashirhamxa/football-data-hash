@@ -204,8 +204,12 @@ def normalize_event(
     comp_id = comp_config["id"]
     # Priority 1: Live broadcast feed tournament name over ESPN/competitions config
     comp_name = match.get("custom_tournament_name") or match.get("priority_tournament_name") or comp_config["name"]
-    # Priority 1: Live broadcast feed event name over default
-    event_name = match.get("event_name") or f"{home_name} vs {away_name}"
+    # Priority 1: Live broadcast feed event name over default; normalize ESPN "Away at Home" to "Home vs Away"
+    raw_event_name = match.get("event_name")
+    if not raw_event_name or raw_event_name.strip().lower() == f"{away_name} at {home_name}".lower():
+        event_name = f"{home_name} vs {away_name}"
+    else:
+        event_name = raw_event_name
     round_name = match.get("round", "Regular Fixture")
     group_name = match.get("group")
 

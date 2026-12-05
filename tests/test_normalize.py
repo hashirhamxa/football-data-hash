@@ -153,6 +153,26 @@ class TestNormalizeFixtures(unittest.TestCase):
         self.assertEqual(events[1]["event_id"], "gulf-cup-2026-10-06-1700-finalist-1-finalist-2")
         self.assertEqual(events[2]["event_id"], "gulf-cup-2026-10-06-tbd-tbd-tbd")
 
+    def test_espn_at_event_name_converted_to_vs(self):
+        ref_now = datetime(2026, 9, 16, 12, 0, tzinfo=timezone.utc)
+        comp_config = {
+            "id": "la-liga",
+            "name": "Spanish La Liga",
+            "country": "Spain",
+            "source_timezone": "Europe/Madrid"
+        }
+        comp_status = {"season": "2026-27", "provider": "ESPN"}
+        match = {
+            "source_provider": "ESPN",
+            "event_name": "Barcelona at Real Madrid",
+            "iso_utc": "2026-09-20T19:00:00Z",
+            "home_team": {"name": "Real Madrid"},
+            "away_team": {"name": "Barcelona"}
+        }
+        ev = normalize_event(comp_config, comp_status, match, ref_now, date_range_days=30)
+        self.assertIsNotNone(ev)
+        self.assertEqual(ev["event_name"], "Real Madrid vs Barcelona")
+
 
 if __name__ == "__main__":
     unittest.main()

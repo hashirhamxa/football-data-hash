@@ -73,6 +73,7 @@ class TestAdapters(unittest.TestCase):
         self.assertIsNotNone(parsed)
         self.assertEqual(parsed["espn_id"], "700100")
         self.assertEqual(parsed["source_provider"], "ESPN")
+        self.assertEqual(parsed["event_name"], "Ararat-Armenia vs Sparta Prague")
         self.assertEqual(parsed["iso_utc"], "2026-09-16T16:45Z")
         self.assertEqual(parsed["time_status"], "confirmed")
         self.assertEqual(parsed["round"], "UEFA Europa League Qualifying")

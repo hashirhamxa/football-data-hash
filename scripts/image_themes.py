@@ -2330,6 +2330,234 @@ THEMES_REGISTRY: Dict[str, CompetitionTheme] = {
         crest_container_style="modern_frame"
     ),
 
+    # CAF Champions League: Deep continental emerald & gold, majestic African club football styling
+    "caf-champions-league": CompetitionTheme(
+        competition_id="caf-champions-league",
+        name="CAF Champions League",
+        background_top=(10, 24, 16),
+        background_bottom=(18, 16, 8),
+        primary=(240, 175, 40),
+        secondary=(0, 145, 85),
+        highlight=(255, 230, 140),
+        text_primary=(255, 255, 255),
+        text_secondary=(235, 225, 195),
+        panel_color=(18, 28, 20, 225),
+        panel_border=(240, 175, 40, 185),
+        pattern="champions_stars",
+        center_style="champions_divider",
+        font_family="montserrat",
+        crest_container_style="halo"
+    ),
+
+    # CAF Confederation Cup: Rich copper/amber & deep forest green
+    "caf-confederation-cup": CompetitionTheme(
+        competition_id="caf-confederation-cup",
+        name="CAF Confederation Cup",
+        background_top=(16, 22, 14),
+        background_bottom=(24, 14, 10),
+        primary=(235, 120, 25),
+        secondary=(0, 140, 75),
+        highlight=(255, 210, 120),
+        text_primary=(255, 255, 255),
+        text_secondary=(240, 220, 190),
+        panel_color=(24, 24, 18, 225),
+        panel_border=(235, 120, 25, 180),
+        pattern="europa_energy_ribbons",
+        center_style="europa_energy_divider",
+        font_family="archivo",
+        crest_container_style="metallic"
+    ),
+
+    # African Nations Championship (CHAN): Warm savannah gold & emerald national styling
+    "african-nations-championship": CompetitionTheme(
+        competition_id="african-nations-championship",
+        name="African Nations Championship",
+        background_top=(14, 26, 18),
+        background_bottom=(22, 18, 10),
+        primary=(245, 175, 35),
+        secondary=(0, 150, 80),
+        highlight=(255, 240, 180),
+        text_primary=(255, 255, 255),
+        text_secondary=(235, 230, 200),
+        panel_color=(20, 30, 22, 225),
+        panel_border=(245, 175, 35, 180),
+        pattern="worldcup_global_arcs",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="flag_rounded_card"
+    ),
+
+    # Women's Africa Cup of Nations (WAFCON): Vibrant gold, emerald & magenta highlights
+    "womens-afcon": CompetitionTheme(
+        competition_id="womens-afcon",
+        name="Women's Africa Cup of Nations",
+        background_top=(18, 14, 30),
+        background_bottom=(12, 24, 18),
+        primary=(245, 166, 35),
+        secondary=(225, 45, 125),
+        highlight=(255, 230, 180),
+        text_primary=(255, 255, 255),
+        text_secondary=(240, 225, 210),
+        panel_color=(24, 22, 34, 225),
+        panel_border=(245, 166, 35, 180),
+        pattern="worldcup_global_arcs",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="flag_rounded_card"
+    ),
+
+    # FIFA World Cup Qualifying - CAF: Deep forest & FIFA gold
+    "fifa-wcq-caf": CompetitionTheme(
+        competition_id="fifa-wcq-caf",
+        name="FIFA World Cup Qualifying - CAF",
+        background_top=(12, 22, 18),
+        background_bottom=(10, 14, 24),
+        primary=(235, 180, 50),
+        secondary=(0, 145, 85),
+        highlight=(255, 230, 140),
+        text_primary=(255, 255, 255),
+        text_secondary=(230, 235, 215),
+        panel_color=(18, 26, 24, 225),
+        panel_border=(235, 180, 50, 185),
+        pattern="worldcup_global_arcs",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="flag_rounded_card"
+    ),
+
+    # FIFA Women's World Cup Qualifying - UEFA: Midnight indigo, electric cyan & crimson-magenta
+    "fifa-wwcq-uefa": CompetitionTheme(
+        competition_id="fifa-wwcq-uefa",
+        name="FIFA Women's World Cup Qualifying - UEFA",
+        background_top=(14, 14, 38),
+        background_bottom=(24, 10, 32),
+        primary=(0, 200, 245),
+        secondary=(230, 40, 125),
+        highlight=(255, 230, 245),
+        text_primary=(255, 255, 255),
+        text_secondary=(220, 225, 245),
+        panel_color=(22, 18, 44, 225),
+        panel_border=(0, 200, 245, 180),
+        pattern="worldcup_global_arcs",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="flag_rounded_card"
+    ),
+
+    # FIFA Women's World Cup Qualifying - Playoff Tournament: Global gold, teal & magenta
+    "fifa-wwcq-playoff": CompetitionTheme(
+        competition_id="fifa-wwcq-playoff",
+        name="FIFA Women's World Cup Qualifying - Playoff Tournament",
+        background_top=(28, 10, 32),
+        background_bottom=(10, 18, 36),
+        primary=(240, 185, 55),
+        secondary=(220, 40, 120),
+        highlight=(255, 235, 175),
+        text_primary=(255, 255, 255),
+        text_secondary=(235, 220, 240),
+        panel_color=(28, 16, 36, 225),
+        panel_border=(240, 185, 55, 185),
+        pattern="worldcup_global_arcs",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="flag_rounded_card"
+    ),
+
+    # Concacaf W Championship: Deep ocean navy, vibrant coral & gold
+    "concacaf-w-championship": CompetitionTheme(
+        competition_id="concacaf-w-championship",
+        name="Concacaf W Championship",
+        background_top=(10, 18, 36),
+        background_bottom=(22, 12, 30),
+        primary=(245, 180, 45),
+        secondary=(0, 195, 215),
+        highlight=(255, 235, 180),
+        text_primary=(255, 255, 255),
+        text_secondary=(220, 230, 245),
+        panel_color=(16, 22, 42, 225),
+        panel_border=(245, 180, 45, 180),
+        pattern="worldcup_global_arcs",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="flag_rounded_card"
+    ),
+
+    # Women's International Friendlies: Sleek twilight violet, cyan & silver
+    "womens-international-friendlies": CompetitionTheme(
+        competition_id="womens-international-friendlies",
+        name="Women's International Friendlies",
+        background_top=(18, 14, 34),
+        background_bottom=(10, 14, 26),
+        primary=(0, 200, 240),
+        secondary=(220, 50, 140),
+        highlight=(240, 245, 255),
+        text_primary=(255, 255, 255),
+        text_secondary=(215, 220, 240),
+        panel_color=(24, 20, 42, 225),
+        panel_border=(0, 200, 240, 175),
+        pattern="worldcup_global_arcs",
+        center_style="nations_league_vs",
+        font_family="inter",
+        crest_container_style="flag_rounded_card"
+    ),
+
+    # FIFA Women's World Cup: Deep royal plum, celestial gold & vibrant cyan
+    "fifa-womens-world-cup": CompetitionTheme(
+        competition_id="fifa-womens-world-cup",
+        name="FIFA Women's World Cup",
+        background_top=(34, 10, 36),
+        background_bottom=(12, 16, 36),
+        primary=(240, 185, 50),
+        secondary=(0, 205, 215),
+        highlight=(255, 235, 160),
+        text_primary=(255, 255, 255),
+        text_secondary=(240, 225, 240),
+        panel_color=(32, 16, 38, 225),
+        panel_border=(240, 185, 50, 185),
+        pattern="worldcup_global_arcs",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="flag_rounded_card"
+    ),
+
+    # FIFA Intercontinental Cup: Prestigious onyx & FIFA gold
+    "fifa-intercontinental-cup": CompetitionTheme(
+        competition_id="fifa-intercontinental-cup",
+        name="FIFA Intercontinental Cup",
+        background_top=(16, 14, 22),
+        background_bottom=(8, 10, 18),
+        primary=(235, 185, 55),
+        secondary=(0, 140, 230),
+        highlight=(255, 235, 150),
+        text_primary=(255, 255, 255),
+        text_secondary=(230, 225, 210),
+        panel_color=(22, 20, 30, 225),
+        panel_border=(235, 185, 55, 185),
+        pattern="champions_stars",
+        center_style="champions_divider",
+        font_family="montserrat",
+        crest_container_style="halo"
+    ),
+
+    # FIFA Women's Champions Cup: Midnight blue, radiant gold & magenta
+    "fifa-womens-champions-cup": CompetitionTheme(
+        competition_id="fifa-womens-champions-cup",
+        name="FIFA Women's Champions Cup",
+        background_top=(14, 12, 34),
+        background_bottom=(24, 10, 28),
+        primary=(235, 180, 50),
+        secondary=(225, 40, 130),
+        highlight=(255, 230, 175),
+        text_primary=(255, 255, 255),
+        text_secondary=(235, 220, 240),
+        panel_color=(22, 18, 40, 225),
+        panel_border=(235, 180, 50, 180),
+        pattern="champions_stars",
+        center_style="champions_divider",
+        font_family="montserrat",
+        crest_container_style="halo"
+    ),
+
     # 56. Neutral / Unknown Fallback: Sleek graphite/slate, ice-blue/platinum accents
     "neutral-fallback": CompetitionTheme(
         competition_id="neutral-fallback",

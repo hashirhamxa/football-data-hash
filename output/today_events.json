@@ -2,182 +2,70 @@
   "version": "1.1.0",
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "target_date_pkt": "2026-12-06",
-  "target_day_name": "Sunday",
-  "generated_at": "2026-12-06T18:29:11.868394+00:00",
-  "total_events": 11,
+  "target_date_pkt": "2026-12-07",
+  "target_day_name": "Monday",
+  "generated_at": "2026-12-07T18:37:38.599076+00:00",
+  "total_events": 6,
   "events": [
     {
-      "event_id": "bundesliga-2026-12-06-1630-sv-elversberg-vfb-stuttgart",
-      "event_name": "SV Elversberg vs VfB Stuttgart",
+      "event_id": "turkish-super-lig-2026-12-07-1700-kasimpasa-goztepe",
+      "event_name": "Kasimpasa vs Goztepe",
       "competition": {
-        "id": "bundesliga",
-        "name": "German Bundesliga",
-        "country": "Germany",
+        "id": "turkish-super-lig",
+        "name": "Turkish Super Lig",
+        "country": "Turkey",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T16:30:00Z",
-      "start_time_pkt": "2026-12-06T21:30:00+05:00",
-      "start_timestamp": 1796574600,
-      "display_date": "2026-12-06",
-      "display_time": "09:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "SV Elversberg",
-        "slug": "sv-elversberg",
-        "espn_id": "10388",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "SV Elversberg",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "VfB Stuttgart",
-        "slug": "vfb-stuttgart",
-        "espn_id": "134",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "VfB Stuttgart",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-12-06-1630-sv-elversberg-vfb-stuttgart.png"
-    },
-    {
-      "event_id": "russian-premier-league-2026-12-06-1630-krasnodar-rubin-kazan",
-      "event_name": "Krasnodar vs Rubin Kazan",
-      "competition": {
-        "id": "russian-premier-league",
-        "name": "Russian Premier League",
-        "country": "Russia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/106.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T16:30:00Z",
-      "start_time_pkt": "2026-12-06T21:30:00+05:00",
-      "start_timestamp": 1796574600,
-      "display_date": "2026-12-06",
-      "display_time": "09:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Krasnodar",
-        "slug": "krasnodar",
-        "espn_id": "11336",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11336.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Krasnodar",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Rubin Kazan",
-        "slug": "rubin-kazan",
-        "espn_id": "3851",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Rubin Kazan",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/russian-premier-league-2026-12-06-1630-krasnodar-rubin-kazan.png"
-    },
-    {
-      "event_id": "guatemalan-liga-nacional-2026-12-06-1700-deportivo-mixco-deportivo-san-pedro",
-      "event_name": "Deportivo Mixco vs Deportivo San Pedro",
-      "competition": {
-        "id": "guatemalan-liga-nacional",
-        "name": "Guatemalan Liga Nacional",
-        "country": "Guatemala",
-        "round": "2nd Leg - Deportivo Mixco lead 3-2 on aggregate",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2248.png"
-      },
-      "round": "2nd Leg - Deportivo Mixco lead 3-2 on aggregate",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T17:00:00Z",
-      "start_time_pkt": "2026-12-06T22:00:00+05:00",
-      "start_timestamp": 1796576400,
-      "display_date": "2026-12-06",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T17:00:00Z",
+      "start_time_pkt": "2026-12-07T22:00:00+05:00",
+      "start_timestamp": 1796662800,
+      "display_date": "2026-12-07",
       "display_time": "10:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Deportivo Mixco",
-        "slug": "deportivo-mixco",
-        "espn_id": "20036",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20036.png",
+        "name": "Kasimpasa",
+        "slug": "kasimpasa",
+        "espn_id": "6870",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Deportivo Mixco",
+          "matched_name": "Kasimpasa",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Deportivo San Pedro",
-        "slug": "deportivo-san-pedro",
-        "espn_id": "131835",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131835.png",
+        "name": "Goztepe",
+        "slug": "goztepe",
+        "espn_id": "789",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Deportivo San Pedro",
+          "matched_name": "Goztepe",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/gua.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/guatemalan-liga-nacional-2026-12-06-1700-deportivo-mixco-deportivo-san-pedro.png"
+      "last_updated": "2026-12-07T18:29:58.949971+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-07-1700-kasimpasa-goztepe.png"
     },
     {
-      "event_id": "serie-a-2026-12-06-1700-juventus-udinese",
-      "event_name": "Juventus vs Udinese",
+      "event_id": "serie-a-2026-12-07-1730-venezia-sassuolo",
+      "event_name": "Venezia vs Sassuolo",
       "competition": {
         "id": "serie-a",
         "name": "Italian Serie A",
@@ -187,38 +75,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T17:00:00Z",
-      "start_time_pkt": "2026-12-06T22:00:00+05:00",
-      "start_timestamp": 1796576400,
-      "display_date": "2026-12-06",
-      "display_time": "10:00 PM",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T17:30:00Z",
+      "start_time_pkt": "2026-12-07T22:30:00+05:00",
+      "start_timestamp": 1796664600,
+      "display_date": "2026-12-07",
+      "display_time": "10:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Juventus",
-        "slug": "juventus",
-        "espn_id": "111",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+        "name": "Venezia",
+        "slug": "venezia",
+        "espn_id": "17530",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Juventus",
+          "matched_name": "Venezia",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Udinese",
-        "slug": "udinese",
-        "espn_id": "118",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+        "name": "Sassuolo",
+        "slug": "sassuolo",
+        "espn_id": "3997",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Udinese",
+          "matched_name": "Sassuolo",
           "is_fallback": false
         }
       },
@@ -228,93 +116,205 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2026-12-06-1700-juventus-udinese.png"
+      "last_updated": "2026-12-07T18:29:58.949971+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2026-12-07-1730-venezia-sassuolo.png"
     },
     {
-      "event_id": "mls-2026-12-06-1700-charlotte-fc-fc-cincinnati",
-      "event_name": "Charlotte FC vs FC Cincinnati",
+      "event_id": "la-liga-2-2026-12-07-1730-cordoba-las-palmas",
+      "event_name": "Córdoba vs Las Palmas",
       "competition": {
-        "id": "mls",
-        "name": "Major League Soccer",
-        "country": "United States",
+        "id": "la-liga-2",
+        "name": "Spanish La Liga 2",
+        "country": "Spain",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/107.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T17:00:00Z",
-      "start_time_pkt": "2026-12-06T22:00:00+05:00",
-      "start_timestamp": 1796576400,
-      "display_date": "2026-12-06",
-      "display_time": "10:00 PM",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T17:30:00Z",
+      "start_time_pkt": "2026-12-07T22:30:00+05:00",
+      "start_timestamp": 1796664600,
+      "display_date": "2026-12-07",
+      "display_time": "10:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Charlotte FC",
-        "slug": "charlotte-fc",
-        "espn_id": "21300",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
+        "name": "Córdoba",
+        "slug": "cordoba",
+        "espn_id": "8447",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8447.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Charlotte FC",
+          "matched_name": "Córdoba",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "FC Cincinnati",
-        "slug": "fc-cincinnati",
-        "espn_id": "18267",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18267.png",
+        "name": "Las Palmas",
+        "slug": "las-palmas",
+        "espn_id": "98",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "FC Cincinnati",
+          "matched_name": "Las Palmas",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/mls-2026-12-06-1700-charlotte-fc-fc-cincinnati.png"
+      "last_updated": "2026-12-07T18:29:58.949971+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-12-07-1730-cordoba-las-palmas.png"
     },
     {
-      "event_id": "fa-cup-2026-12-06-1730-plymouth-parkway-barnet",
-      "event_name": "Plymouth Parkway vs Barnet",
+      "event_id": "afc-champions-league-elite-2026-12-07-1815-al-hilal-al-ain",
+      "event_name": "Al Hilal vs Al Ain",
       "competition": {
-        "id": "fa-cup",
-        "name": "English FA Cup",
-        "country": "England",
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/40.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T17:30:00Z",
-      "start_time_pkt": "2026-12-06T22:30:00+05:00",
-      "start_timestamp": 1796578200,
-      "display_date": "2026-12-06",
-      "display_time": "10:30 PM",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T18:15:00Z",
+      "start_time_pkt": "2026-12-07T23:15:00+05:00",
+      "start_timestamp": 1796667300,
+      "display_date": "2026-12-07",
+      "display_time": "11:15 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Plymouth Parkway",
-        "slug": "plymouth-parkway",
-        "espn_id": "132948",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/plymouth-parkway.png",
+        "name": "Al Hilal",
+        "slug": "al-hilal",
+        "espn_id": "929",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Hilal",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Al Ain",
+        "slug": "al-ain",
+        "espn_id": "7128",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7128.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Ain",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-07T18:29:58.949971+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-07-1815-al-hilal-al-ain.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-07-1815-al-sadd-al-quwa-al-jawiya",
+      "event_name": "Al Sadd vs Al-Quwa Al-Jawiya",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T18:15:00Z",
+      "start_time_pkt": "2026-12-07T23:15:00+05:00",
+      "start_timestamp": 1796667300,
+      "display_date": "2026-12-07",
+      "display_time": "11:15 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al Sadd",
+        "slug": "al-sadd",
+        "espn_id": "7135",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7135.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Sadd",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Al-Quwa Al-Jawiya",
+        "slug": "al-quwa-al-jawiya",
+        "espn_id": "20912",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-quwa-al-jawiya.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-07T18:29:58.949971+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-07-1815-al-sadd-al-quwa-al-jawiya.png"
+    },
+    {
+      "event_id": "afc-champions-league-elite-2026-12-07-1815-esteghlal-fc-neftchi-fergana",
+      "event_name": "Esteghlal FC vs Neftchi Fergana",
+      "competition": {
+        "id": "afc-champions-league-elite",
+        "name": "AFC Champions League Elite",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2304.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T18:15:00Z",
+      "start_time_pkt": "2026-12-07T23:15:00+05:00",
+      "start_timestamp": 1796667300,
+      "display_date": "2026-12-07",
+      "display_time": "11:15 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Esteghlal FC",
+        "slug": "esteghlal-fc",
+        "espn_id": "7525",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/esteghlal-fc.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -323,305 +323,25 @@
         }
       },
       "away_team": {
-        "name": "Barnet",
-        "slug": "barnet",
-        "espn_id": "280",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
+        "name": "Neftchi Fergana",
+        "slug": "neftchi-fergana",
+        "espn_id": "7530",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/neftchi-fergana.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Barnet",
-          "is_fallback": false
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fa-cup-2026-12-06-1730-plymouth-parkway-barnet.png"
-    },
-    {
-      "event_id": "la-liga-2026-12-06-1730-getafe-valencia",
-      "event_name": "Getafe vs Valencia",
-      "competition": {
-        "id": "la-liga",
-        "name": "Spanish La Liga",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T17:30:00Z",
-      "start_time_pkt": "2026-12-06T22:30:00+05:00",
-      "start_timestamp": 1796578200,
-      "display_date": "2026-12-06",
-      "display_time": "10:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Getafe",
-        "slug": "getafe",
-        "espn_id": "2922",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Getafe",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Valencia",
-        "slug": "valencia",
-        "espn_id": "94",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Valencia",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2026-12-06-1730-getafe-valencia.png"
-    },
-    {
-      "event_id": "la-liga-2-2026-12-06-1730-ceuta-albacete",
-      "event_name": "Ceuta vs Albacete",
-      "competition": {
-        "id": "la-liga-2",
-        "name": "Spanish La Liga 2",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/107.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T17:30:00Z",
-      "start_time_pkt": "2026-12-06T22:30:00+05:00",
-      "start_timestamp": 1796578200,
-      "display_date": "2026-12-06",
-      "display_time": "10:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Ceuta",
-        "slug": "ceuta",
-        "espn_id": "5404",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Ceuta",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Albacete",
-        "slug": "albacete",
-        "espn_id": "2737",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Albacete",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-12-06-1730-ceuta-albacete.png"
-    },
-    {
-      "event_id": "la-liga-2-2026-12-06-1730-sporting-gijon-granada",
-      "event_name": "Sporting Gijón vs Granada",
-      "competition": {
-        "id": "la-liga-2",
-        "name": "Spanish La Liga 2",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/107.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T17:30:00Z",
-      "start_time_pkt": "2026-12-06T22:30:00+05:00",
-      "start_timestamp": 1796578200,
-      "display_date": "2026-12-06",
-      "display_time": "10:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Sporting Gijón",
-        "slug": "sporting-gijon",
-        "espn_id": "3788",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sporting Gijón",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Granada",
-        "slug": "granada",
-        "espn_id": "3747",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Granada",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-12-06-1730-sporting-gijon-granada.png"
-    },
-    {
-      "event_id": "primeira-liga-2026-12-06-1800-estoril-vitoria-de-guimaraes",
-      "event_name": "Estoril vs Vitória de Guimaraes",
-      "competition": {
-        "id": "primeira-liga",
-        "name": "Portuguese Primeira Liga",
-        "country": "Portugal",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T18:00:00Z",
-      "start_time_pkt": "2026-12-06T23:00:00+05:00",
-      "start_timestamp": 1796580000,
-      "display_date": "2026-12-06",
-      "display_time": "11:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Estoril",
-        "slug": "estoril",
-        "espn_id": "12216",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Estoril",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Vitória de Guimaraes",
-        "slug": "vitoria-de-guimaraes",
-        "espn_id": "5309",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Vitória de Guimaraes",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-06-1800-estoril-vitoria-de-guimaraes.png"
-    },
-    {
-      "event_id": "serie-b-2026-12-06-1830-virtus-entella-empoli",
-      "event_name": "Virtus Entella vs Empoli",
-      "competition": {
-        "id": "serie-b",
-        "name": "Italian Serie B",
-        "country": "Italy",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T18:30:00Z",
-      "start_time_pkt": "2026-12-06T23:30:00+05:00",
-      "start_timestamp": 1796581800,
-      "display_date": "2026-12-06",
-      "display_time": "11:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Virtus Entella",
-        "slug": "virtus-entella",
-        "espn_id": "11137",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Virtus Entella",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Empoli",
-        "slug": "empoli",
-        "espn_id": "2574",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Empoli",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-b-2026-12-06-1830-virtus-entella-empoli.png"
+      "last_updated": "2026-12-07T18:29:58.949971+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-elite-2026-12-07-1815-esteghlal-fc-neftchi-fergana.png"
     }
   ]
 }

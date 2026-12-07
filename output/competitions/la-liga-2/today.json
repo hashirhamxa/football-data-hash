@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-06T18:29:11.936150+00:00",
+  "generated_at": "2026-12-07T18:37:38.686468+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-06",
-  "target_day_name": "Sunday",
-  "total_events": 2,
+  "target_date_pkt": "2026-12-07",
+  "target_day_name": "Monday",
+  "total_events": 1,
   "events": [
     {
-      "event_id": "la-liga-2-2026-12-06-1730-ceuta-albacete",
-      "event_name": "Ceuta vs Albacete",
+      "event_id": "la-liga-2-2026-12-07-1730-cordoba-las-palmas",
+      "event_name": "Córdoba vs Las Palmas",
       "competition": {
         "id": "la-liga-2",
         "name": "Spanish La Liga 2",
@@ -25,38 +25,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/107.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T17:30:00Z",
-      "start_time_pkt": "2026-12-06T22:30:00+05:00",
-      "start_timestamp": 1796578200,
-      "display_date": "2026-12-06",
+      "source_date": "2026-12-07",
+      "match_date": "2026-12-07",
+      "match_date_utc": "2026-12-07",
+      "match_date_pkt": "2026-12-07",
+      "start_time_utc": "2026-12-07T17:30:00Z",
+      "start_time_pkt": "2026-12-07T22:30:00+05:00",
+      "start_timestamp": 1796664600,
+      "display_date": "2026-12-07",
       "display_time": "10:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Ceuta",
-        "slug": "ceuta",
-        "espn_id": "5404",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png",
+        "name": "Córdoba",
+        "slug": "cordoba",
+        "espn_id": "8447",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8447.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Ceuta",
+          "matched_name": "Córdoba",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Albacete",
-        "slug": "albacete",
-        "espn_id": "2737",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+        "name": "Las Palmas",
+        "slug": "las-palmas",
+        "espn_id": "98",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Albacete",
+          "matched_name": "Las Palmas",
           "is_fallback": false
         }
       },
@@ -66,64 +66,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-12-06-1730-ceuta-albacete.png"
-    },
-    {
-      "event_id": "la-liga-2-2026-12-06-1730-sporting-gijon-granada",
-      "event_name": "Sporting Gijón vs Granada",
-      "competition": {
-        "id": "la-liga-2",
-        "name": "Spanish La Liga 2",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/107.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-06",
-      "match_date": "2026-12-06",
-      "match_date_utc": "2026-12-06",
-      "match_date_pkt": "2026-12-06",
-      "start_time_utc": "2026-12-06T17:30:00Z",
-      "start_time_pkt": "2026-12-06T22:30:00+05:00",
-      "start_timestamp": 1796578200,
-      "display_date": "2026-12-06",
-      "display_time": "10:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Sporting Gijón",
-        "slug": "sporting-gijon",
-        "espn_id": "3788",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sporting Gijón",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Granada",
-        "slug": "granada",
-        "espn_id": "3747",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Granada",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-06T18:22:36.339394+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-12-06-1730-sporting-gijon-granada.png"
+      "last_updated": "2026-12-07T18:29:58.949971+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-12-07-1730-cordoba-las-palmas.png"
     }
   ]
 }

@@ -19,10 +19,12 @@ try:
     from adapters.live_feed_adapter import LiveFeedAdapter, TOURNAMENT_NAME_MAP, normalize_str
     from adapters.espn_adapter import ESPNFixtureAdapter
     from adapters.openfootball_adapter import OpenFootballFixtureAdapter
+    from adapters.uefa_adapter import UEFAFixtureAdapter
 except ImportError:
     from scripts.adapters.live_feed_adapter import LiveFeedAdapter, TOURNAMENT_NAME_MAP, normalize_str
     from scripts.adapters.espn_adapter import ESPNFixtureAdapter
     from scripts.adapters.openfootball_adapter import OpenFootballFixtureAdapter
+    from scripts.adapters.uefa_adapter import UEFAFixtureAdapter
 
 logging.basicConfig(level=logging.INFO, format="[%(asctime)s] %(levelname)s: %(message)s")
 logger = logging.getLogger("fetch_fixtures")
@@ -178,6 +180,7 @@ def fetch_all_fixtures(
     # Initialize Adapters
     live_adapter = LiveFeedAdapter(timeout=10, api_host=api_url)
     espn_adapter = ESPNFixtureAdapter(timeout=12, max_workers=20)
+    uefa_adapter = UEFAFixtureAdapter(timeout=12)
 
     raw_fixtures: Dict[str, Any] = {}
     statuses: List[Dict[str, Any]] = []
@@ -247,34 +250,48 @@ def fetch_all_fixtures(
             }
             statuses.append(status)
         else:
-            # Tier 2 Fallback: Fetch directly from ESPN when LiveBroadcast is unreachable or has no fixtures
-            try:
-                espn_result = espn_adapter.fetch_fixtures_for_competition(
-                    competition=comp,
-                    start_date=start_date,
-                    days_ahead=days_ahead
-                )
-                espn_matches = espn_result.get("matches", [])
-            except Exception as e:
-                logger.debug(f"ESPN fallback fetch failed for {comp_name}: {e}")
-                espn_matches = []
+            # Tier 2 Fallback: Try ESPN first, then UEFA API if configured
+            fallback_matches: List[Dict[str, Any]] = []
+            fallback_provider = "None"
+            fallback_source_url = None
+            tier2_candidates = [(espn_adapter, "ESPN")]
+            if comp.get("uefa_competition_id"):
+                tier2_candidates.append((uefa_adapter, "UEFA"))
 
-            if espn_matches:
-                logger.info(f"[Tier 2 - ESPN Fallback] Ingested {len(espn_matches)} upcoming matches for '{comp_name}'.")
+            for adapter, provider_label in tier2_candidates:
+                try:
+                    res = adapter.fetch_fixtures_for_competition(
+                        competition=comp,
+                        start_date=start_date,
+                        days_ahead=days_ahead
+                    )
+                    matches = res.get("matches", [])
+                    if matches:
+                        fallback_matches = matches
+                        fallback_provider = provider_label
+                        fallback_source_url = (res.get("status") or {}).get("source_url")
+                        break
+                except Exception as e:
+                    logger.debug(f"{provider_label} fallback fetch failed for {comp_name}: {e}")
+
+            if fallback_matches:
+                logger.info(f"[Tier 2 - {fallback_provider} Fallback] Ingested {len(fallback_matches)} upcoming matches for '{comp_name}'.")
                 status = {
                     "id": comp_id,
                     "name": comp_name,
-                    "provider": "ESPN",
-                    "priority_source": "ESPN",
+                    "provider": fallback_provider,
+                    "priority_source": fallback_provider,
                     "status": "available",
-                    "matches_count": len(espn_matches),
+                    "matches_count": len(fallback_matches),
                     "last_fetched": datetime.now(timezone.utc).isoformat()
                 }
+                if fallback_source_url:
+                    status["source_url"] = fallback_source_url
                 raw_fixtures[comp_id] = {
                     "config": comp,
                     "status": status,
-                    "source": "ESPN",
-                    "matches": espn_matches
+                    "source": fallback_provider,
+                    "matches": fallback_matches
                 }
                 statuses.append(status)
             else:

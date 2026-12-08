@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-07T18:37:38.826966+00:00",
+  "generated_at": "2026-12-08T12:16:18.369117+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-08",
-  "target_day_name": "Tuesday",
-  "total_events": 2,
+  "target_date_pkt": "2026-12-09",
+  "target_day_name": "Wednesday",
+  "total_events": 6,
   "events": [
     {
-      "event_id": "afc-champions-league-two-2026-12-08-1600-al-hussein-sc-al-seeb-club",
-      "event_name": "Al-Hussein SC vs Al-Seeb Club",
+      "event_id": "afc-champions-league-two-2026-12-09-1345-arkadag-fk-al-jazira-club",
+      "event_name": "Arkadag FK vs Al Jazira Club",
       "competition": {
         "id": "afc-champions-league-two",
         "name": "AFC Champions League Two",
@@ -25,22 +25,22 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-08",
-      "match_date": "2026-12-08",
-      "match_date_utc": "2026-12-08",
-      "match_date_pkt": "2026-12-08",
-      "start_time_utc": "2026-12-08T16:00:00Z",
-      "start_time_pkt": "2026-12-08T21:00:00+05:00",
-      "start_timestamp": 1796745600,
-      "display_date": "2026-12-08",
-      "display_time": "09:00 PM",
+      "source_date": "2026-12-09",
+      "match_date": "2026-12-09",
+      "match_date_utc": "2026-12-09",
+      "match_date_pkt": "2026-12-09",
+      "start_time_utc": "2026-12-09T13:45:00Z",
+      "start_time_pkt": "2026-12-09T18:45:00+05:00",
+      "start_timestamp": 1796823900,
+      "display_date": "2026-12-09",
+      "display_time": "06:45 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Al-Hussein SC",
-        "slug": "al-hussein-sc",
-        "espn_id": "22355",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-hussein-sc.png",
+        "name": "Arkadag FK",
+        "slug": "arkadag-fk",
+        "espn_id": "131374",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/arkadag-fk.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -49,70 +49,14 @@
         }
       },
       "away_team": {
-        "name": "Al-Seeb Club",
-        "slug": "al-seeb-club",
-        "espn_id": "21438",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-seeb-club.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-07T18:29:58.949971+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-two-2026-12-08-1600-al-hussein-sc-al-seeb-club.png"
-    },
-    {
-      "event_id": "afc-champions-league-two-2026-12-08-1600-al-shorta-sc-east-bengal-fc",
-      "event_name": "Al-Shorta SC vs East Bengal FC",
-      "competition": {
-        "id": "afc-champions-league-two",
-        "name": "AFC Champions League Two",
-        "country": "Asia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-08",
-      "match_date": "2026-12-08",
-      "match_date_utc": "2026-12-08",
-      "match_date_pkt": "2026-12-08",
-      "start_time_utc": "2026-12-08T16:00:00Z",
-      "start_time_pkt": "2026-12-08T21:00:00+05:00",
-      "start_timestamp": 1796745600,
-      "display_date": "2026-12-08",
-      "display_time": "09:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Al-Shorta SC",
-        "slug": "al-shorta-sc",
-        "espn_id": "9655",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-shorta-sc.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "East Bengal FC",
-        "slug": "east-bengal-fc",
-        "espn_id": "8897",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8897.png",
+        "name": "Al Jazira Club",
+        "slug": "al-jazira-club",
+        "espn_id": "8364",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8364.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "East Bengal FC",
+          "matched_name": "Al Jazira Club",
           "is_fallback": false
         }
       },
@@ -122,8 +66,288 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-07T18:29:58.949971+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-two-2026-12-08-1600-al-shorta-sc-east-bengal-fc.png"
+      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-two-2026-12-09-1345-arkadag-fk-al-jazira-club.png"
+    },
+    {
+      "event_id": "afc-champions-league-two-2026-12-09-1345-gol-gohar-sirjan-fc-al-muharraq-sc",
+      "event_name": "Gol Gohar Sirjan FC vs Al-Muharraq SC",
+      "competition": {
+        "id": "afc-champions-league-two",
+        "name": "AFC Champions League Two",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-09",
+      "match_date": "2026-12-09",
+      "match_date_utc": "2026-12-09",
+      "match_date_pkt": "2026-12-09",
+      "start_time_utc": "2026-12-09T13:45:00Z",
+      "start_time_pkt": "2026-12-09T18:45:00+05:00",
+      "start_timestamp": 1796823900,
+      "display_date": "2026-12-09",
+      "display_time": "06:45 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Gol Gohar Sirjan FC",
+        "slug": "gol-gohar-sirjan-fc",
+        "espn_id": "132926",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/gol-gohar-sirjan-fc.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Al-Muharraq SC",
+        "slug": "al-muharraq-sc",
+        "espn_id": "21006",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-muharraq-sc.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-two-2026-12-09-1345-gol-gohar-sirjan-fc-al-muharraq-sc.png"
+    },
+    {
+      "event_id": "afc-champions-league-two-2026-12-09-1600-al-wahda-fc-fc-nasaf",
+      "event_name": "Al Wahda FC vs FC Nasaf",
+      "competition": {
+        "id": "afc-champions-league-two",
+        "name": "AFC Champions League Two",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-09",
+      "match_date": "2026-12-09",
+      "match_date_utc": "2026-12-09",
+      "match_date_pkt": "2026-12-09",
+      "start_time_utc": "2026-12-09T16:00:00Z",
+      "start_time_pkt": "2026-12-09T21:00:00+05:00",
+      "start_timestamp": 1796832000,
+      "display_date": "2026-12-09",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al Wahda FC",
+        "slug": "al-wahda-fc",
+        "espn_id": "7134",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-wahda-fc.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "FC Nasaf",
+        "slug": "fc-nasaf",
+        "espn_id": "8217",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/fc-nasaf.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-two-2026-12-09-1600-al-wahda-fc-fc-nasaf.png"
+    },
+    {
+      "event_id": "afc-champions-league-two-2026-12-09-1600-al-khaldiya-sc-kuwait-sc",
+      "event_name": "Al-Khaldiya SC vs Kuwait SC",
+      "competition": {
+        "id": "afc-champions-league-two",
+        "name": "AFC Champions League Two",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-09",
+      "match_date": "2026-12-09",
+      "match_date_utc": "2026-12-09",
+      "match_date_pkt": "2026-12-09",
+      "start_time_utc": "2026-12-09T16:00:00Z",
+      "start_time_pkt": "2026-12-09T21:00:00+05:00",
+      "start_timestamp": 1796832000,
+      "display_date": "2026-12-09",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al-Khaldiya SC",
+        "slug": "al-khaldiya-sc",
+        "espn_id": "22354",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-khaldiya-sc.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Kuwait SC",
+        "slug": "kuwait-sc",
+        "espn_id": "21008",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/kuw.png",
+        "logo_resolution": {
+          "source": "exact",
+          "confidence": 0.98,
+          "matched_name": "Kuwait",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-two-2026-12-09-1600-al-khaldiya-sc-kuwait-sc.png"
+    },
+    {
+      "event_id": "afc-champions-league-two-2026-12-09-1600-al-nahda-club-al-faisaly-sc",
+      "event_name": "Al-Nahda Club vs Al-Faisaly SC",
+      "competition": {
+        "id": "afc-champions-league-two",
+        "name": "AFC Champions League Two",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-09",
+      "match_date": "2026-12-09",
+      "match_date_utc": "2026-12-09",
+      "match_date_pkt": "2026-12-09",
+      "start_time_utc": "2026-12-09T16:00:00Z",
+      "start_time_pkt": "2026-12-09T21:00:00+05:00",
+      "start_timestamp": 1796832000,
+      "display_date": "2026-12-09",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al-Nahda Club",
+        "slug": "al-nahda-club",
+        "espn_id": "21994",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-nahda-club.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Al-Faisaly SC",
+        "slug": "al-faisaly-sc",
+        "espn_id": "21024",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-faisaly-sc.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-two-2026-12-09-1600-al-nahda-club-al-faisaly-sc.png"
+    },
+    {
+      "event_id": "afc-champions-league-two-2026-12-09-1600-al-rayyan-sc-al-taawoun",
+      "event_name": "Al-Rayyan SC vs Al Taawoun",
+      "competition": {
+        "id": "afc-champions-league-two",
+        "name": "AFC Champions League Two",
+        "country": "Asia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-09",
+      "match_date": "2026-12-09",
+      "match_date_utc": "2026-12-09",
+      "match_date_pkt": "2026-12-09",
+      "start_time_utc": "2026-12-09T16:00:00Z",
+      "start_time_pkt": "2026-12-09T21:00:00+05:00",
+      "start_timestamp": 1796832000,
+      "display_date": "2026-12-09",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al-Rayyan SC",
+        "slug": "al-rayyan-sc",
+        "espn_id": "7527",
+        "logo_url": "https://a.espncdn.com/guid/3537b0de-4d7e-d529-f36e-58888e65e902/logos/default.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al-Rayyan SC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Al Taawoun",
+        "slug": "al-taawoun",
+        "espn_id": "18459",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Taawoun",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/afc-champions-league-two-2026-12-09-1600-al-rayyan-sc-al-taawoun.png"
     }
   ]
 }

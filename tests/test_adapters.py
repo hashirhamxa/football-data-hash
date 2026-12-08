@@ -15,6 +15,7 @@ sys.path.insert(0, os.path.abspath("scripts"))
 from adapters.base_adapter import BaseFixtureAdapter
 from adapters.espn_adapter import ESPNFixtureAdapter
 from adapters.openfootball_adapter import OpenFootballFixtureAdapter
+from adapters.uefa_adapter import UEFAFixtureAdapter
 
 
 class TestAdapters(unittest.TestCase):
@@ -105,6 +106,34 @@ class TestAdapters(unittest.TestCase):
         seasons = adapter.discover_candidate_seasons()
         self.assertIn("2026-27", seasons)
         self.assertIn("2025-26", seasons)
+
+    def test_uefa_youth_league_parser(self):
+        adapter = UEFAFixtureAdapter()
+        mock_match = {
+            "id": "2049906",
+            "status": "UPCOMING",
+            "kickOffTime": {"dateTime": "2026-12-09T13:00:00Z"},
+            "round": {"metaData": {"name": "League Phase"}},
+            "homeTeam": {
+                "internationalName": "B. Dortmund",
+                "translations": {"displayOfficialName": {"EN": "Borussia Dortmund"}},
+            },
+            "awayTeam": {
+                "internationalName": "Inter",
+                "translations": {"displayOfficialName": {"EN": "FC Internazionale Milano"}},
+            },
+        }
+        parsed = adapter.parse_uefa_match(mock_match)
+        self.assertIsNotNone(parsed)
+        self.assertEqual(parsed["source_provider"], "UEFA")
+        self.assertEqual(parsed["event_name"], "Borussia Dortmund vs FC Internazionale Milano")
+        self.assertEqual(parsed["home_team"]["name"], "Borussia Dortmund")
+        self.assertEqual(parsed["away_team"]["name"], "FC Internazionale Milano")
+        self.assertEqual(parsed["round"], "League Phase")
+        self.assertEqual(parsed["iso_utc"], "2026-12-09T13:00:00Z")
+
+        finished_match = dict(mock_match, status="FINISHED")
+        self.assertIsNone(adapter.parse_uefa_match(finished_match))
 
 
 if __name__ == "__main__":

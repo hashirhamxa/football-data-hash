@@ -6,5 +6,6 @@ from .base_adapter import BaseFixtureAdapter
 from .espn_adapter import ESPNFixtureAdapter
 from .openfootball_adapter import OpenFootballFixtureAdapter
 from .live_feed_adapter import LiveFeedAdapter
+from .uefa_adapter import UEFAFixtureAdapter
 
-__all__ = ["BaseFixtureAdapter", "ESPNFixtureAdapter", "OpenFootballFixtureAdapter", "LiveFeedAdapter"]
+__all__ = ["BaseFixtureAdapter", "ESPNFixtureAdapter", "OpenFootballFixtureAdapter", "LiveFeedAdapter", "UEFAFixtureAdapter"]

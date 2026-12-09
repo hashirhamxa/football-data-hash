@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-08T12:16:18.219158+00:00",
+  "generated_at": "2026-12-09T12:02:24.992963+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 5,
+  "total_events": 6,
   "events": [
     {
       "event_id": "bundesliga-2026-12-11-1930-hamburg-sv-schalke-04",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-12-11-1930-hamburg-sv-schalke-04.png"
     },
     {
@@ -120,7 +120,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-12-12-1430-borussia-dortmund-fc-augsburg.png"
     },
     {
@@ -176,7 +176,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-12-12-1430-fc-cologne-rb-leipzig.png"
     },
     {
@@ -232,7 +232,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-12-12-1430-sc-paderborn-07-sv-elversberg.png"
     },
     {
@@ -288,8 +288,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-12-12-1430-vfb-stuttgart-1-fc-union-berlin.png"
+    },
+    {
+      "event_id": "bundesliga-2026-12-12-1730-borussia-monchengladbach-eintracht-frankfurt",
+      "event_name": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+      "competition": {
+        "id": "bundesliga",
+        "name": "German Bundesliga",
+        "country": "Germany",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T17:30:00Z",
+      "start_time_pkt": "2026-12-12T22:30:00+05:00",
+      "start_timestamp": 1797096600,
+      "display_date": "2026-12-12",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Borussia Mönchengladbach",
+        "slug": "borussia-monchengladbach",
+        "espn_id": "268",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Borussia Mönchengladbach",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Eintracht Frankfurt",
+        "slug": "eintracht-frankfurt",
+        "espn_id": "125",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Eintracht Frankfurt",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2026-12-12-1730-borussia-monchengladbach-eintracht-frankfurt.png"
     }
   ]
 }

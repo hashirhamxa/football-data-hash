@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-08T12:16:18.417405+00:00",
+  "generated_at": "2026-12-09T12:02:25.158287+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 1,
+  "total_events": 4,
   "events": [
     {
       "event_id": "primeira-liga-2026-12-11-2015-academico-de-viseu-arouca",
@@ -64,8 +64,176 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-11-2015-academico-de-viseu-arouca.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-12-12-1530-estoril-santa-clara",
+      "event_name": "Estoril vs Santa Clara",
+      "competition": {
+        "id": "primeira-liga",
+        "name": "Portuguese Primeira Liga",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T15:30:00Z",
+      "start_time_pkt": "2026-12-12T20:30:00+05:00",
+      "start_timestamp": 1797089400,
+      "display_date": "2026-12-12",
+      "display_time": "08:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Estoril",
+        "slug": "estoril",
+        "espn_id": "12216",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Estoril",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Santa Clara",
+        "slug": "santa-clara",
+        "espn_id": "12215",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Santa Clara",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-12-1530-estoril-santa-clara.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-12-12-1800-maritimo-rio-ave",
+      "event_name": "Maritimo vs Rio Ave",
+      "competition": {
+        "id": "primeira-liga",
+        "name": "Portuguese Primeira Liga",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T18:00:00Z",
+      "start_time_pkt": "2026-12-12T23:00:00+05:00",
+      "start_timestamp": 1797098400,
+      "display_date": "2026-12-12",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Maritimo",
+        "slug": "maritimo",
+        "espn_id": "552",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Maritimo",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Rio Ave",
+        "slug": "rio-ave",
+        "espn_id": "3822",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Rio Ave",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-12-1800-maritimo-rio-ave.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-12-12-2030-gil-vicente-sporting-cp",
+      "event_name": "Gil Vicente vs Sporting CP",
+      "competition": {
+        "id": "primeira-liga",
+        "name": "Portuguese Primeira Liga",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-13",
+      "start_time_utc": "2026-12-12T20:30:00Z",
+      "start_time_pkt": "2026-12-13T01:30:00+05:00",
+      "start_timestamp": 1797107400,
+      "display_date": "2026-12-13",
+      "display_time": "01:30 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Gil Vicente",
+        "slug": "gil-vicente",
+        "espn_id": "3699",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Gil Vicente",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Sporting CP",
+        "slug": "sporting-cp",
+        "espn_id": "2250",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Sporting CP",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-12-2030-gil-vicente-sporting-cp.png"
     }
   ]
 }

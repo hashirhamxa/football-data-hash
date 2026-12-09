@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-08T12:16:18.732579+00:00",
+  "generated_at": "2026-12-09T12:02:25.410993+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 1,
+  "total_events": 2,
   "events": [
     {
       "event_id": "fifa-intercontinental-cup-2026-12-09-1700-palmeiras-toluca",
@@ -64,8 +64,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.intercontinental_cup/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-intercontinental-cup-2026-12-09-1700-palmeiras-toluca.png"
+    },
+    {
+      "event_id": "fifa-intercontinental-cup-2026-12-12-1700-tbd-home-mamelodi-sundowns",
+      "event_name": "TBD Home vs Mamelodi Sundowns",
+      "competition": {
+        "id": "fifa-intercontinental-cup",
+        "name": "FIFA Intercontinental Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/4.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T17:00:00Z",
+      "start_time_pkt": "2026-12-12T22:00:00+05:00",
+      "start_timestamp": 1797094800,
+      "display_date": "2026-12-12",
+      "display_time": "10:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "TBD Home",
+        "slug": "tbd-home",
+        "espn_id": "131556",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/tbd-home.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Mamelodi Sundowns",
+        "slug": "mamelodi-sundowns",
+        "espn_id": "7084",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Mamelodi Sundowns",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.intercontinental_cup/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-intercontinental-cup-2026-12-12-1700-tbd-home-mamelodi-sundowns.png"
     }
   ]
 }

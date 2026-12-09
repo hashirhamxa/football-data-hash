@@ -7,8 +7,65 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-08T12:16:18.693321+00:00",
+  "generated_at": "2026-12-09T12:02:25.381938+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 0,
-  "events": []
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "caf-confederation-cup-2026-12-12-1900-cr-belouizdad-red-arrows",
+      "event_name": "CR Belouizdad vs Red Arrows",
+      "competition": {
+        "id": "caf-confederation-cup",
+        "name": "CAF Confederation Cup",
+        "country": "Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-13",
+      "start_time_utc": "2026-12-12T19:00:00Z",
+      "start_time_pkt": "2026-12-13T00:00:00+05:00",
+      "start_timestamp": 1797102000,
+      "display_date": "2026-12-13",
+      "display_time": "12:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "CR Belouizdad",
+        "slug": "cr-belouizdad",
+        "espn_id": "20853",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/cr-belouizdad.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Red Arrows",
+        "slug": "red-arrows",
+        "espn_id": "8062",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/red-arrows.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2026-12-12-1900-cr-belouizdad-red-arrows.png"
+    }
+  ]
 }

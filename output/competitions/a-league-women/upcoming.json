@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-08T12:16:18.512887+00:00",
+  "generated_at": "2026-12-09T12:02:25.239090+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 4,
+  "total_events": 5,
   "events": [
     {
       "event_id": "a-league-women-2026-12-11-0550-adelaide-united-sydney-fc",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-11-0550-adelaide-united-sydney-fc.png"
     },
     {
@@ -120,7 +120,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-11-0800-western-sydney-newcastle-jets.png"
     },
     {
@@ -176,7 +176,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-12-0600-canberra-united-wellington-phoenix.png"
     },
     {
@@ -232,8 +232,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-12-0900-perth-glory-melbourne-city.png"
+    },
+    {
+      "event_id": "a-league-women-2026-12-13-0600-central-coast-mariners-brisbane-roar",
+      "event_name": "Central Coast Mariners vs Brisbane Roar",
+      "competition": {
+        "id": "a-league-women",
+        "name": "Australian A-League Women",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-13",
+      "match_date": "2026-12-13",
+      "match_date_utc": "2026-12-13",
+      "match_date_pkt": "2026-12-13",
+      "start_time_utc": "2026-12-13T06:00:00Z",
+      "start_time_pkt": "2026-12-13T11:00:00+05:00",
+      "start_timestamp": 1797141600,
+      "display_date": "2026-12-13",
+      "display_time": "11:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Central Coast Mariners",
+        "slug": "central-coast-mariners",
+        "espn_id": "21991",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/central-coast-mariners.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Brisbane Roar",
+        "slug": "brisbane-roar",
+        "espn_id": "20281",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20281.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Brisbane Roar",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-13-0600-central-coast-mariners-brisbane-roar.png"
     }
   ]
 }

@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-08T12:16:18.215592+00:00",
+  "generated_at": "2026-12-09T12:02:24.987979+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 2,
+  "total_events": 4,
   "events": [
     {
       "event_id": "serie-a-2026-12-11-1945-udinese-frosinone",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2026-12-11-1945-udinese-frosinone.png"
     },
     {
@@ -120,8 +120,120 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2026-12-12-1400-cagliari-venezia.png"
+    },
+    {
+      "event_id": "serie-a-2026-12-12-1700-lecce-sassuolo",
+      "event_name": "Lecce vs Sassuolo",
+      "competition": {
+        "id": "serie-a",
+        "name": "Italian Serie A",
+        "country": "Italy",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T17:00:00Z",
+      "start_time_pkt": "2026-12-12T22:00:00+05:00",
+      "start_timestamp": 1797094800,
+      "display_date": "2026-12-12",
+      "display_time": "10:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Lecce",
+        "slug": "lecce",
+        "espn_id": "113",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Lecce",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Sassuolo",
+        "slug": "sassuolo",
+        "espn_id": "3997",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Sassuolo",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2026-12-12-1700-lecce-sassuolo.png"
+    },
+    {
+      "event_id": "serie-a-2026-12-12-1945-como-bologna",
+      "event_name": "Como vs Bologna",
+      "competition": {
+        "id": "serie-a",
+        "name": "Italian Serie A",
+        "country": "Italy",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-13",
+      "start_time_utc": "2026-12-12T19:45:00Z",
+      "start_time_pkt": "2026-12-13T00:45:00+05:00",
+      "start_timestamp": 1797104700,
+      "display_date": "2026-12-13",
+      "display_time": "12:45 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Como",
+        "slug": "como",
+        "espn_id": "2572",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Como",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Bologna",
+        "slug": "bologna",
+        "espn_id": "107",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Bologna",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2026-12-12-1945-como-bologna.png"
     }
   ]
 }

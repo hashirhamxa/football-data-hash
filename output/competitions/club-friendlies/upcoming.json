@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-08T12:16:18.627764+00:00",
+  "generated_at": "2026-12-09T12:02:25.323236+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 3,
+  "total_events": 5,
   "events": [
     {
       "event_id": "club-friendlies-2026-12-11-1000-fc-sellier-bellot-vla-im-dukla-prague",
@@ -64,8 +64,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-11-1000-fc-sellier-bellot-vla-im-dukla-prague.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-11-1800-asa-falcon",
+      "event_name": "ASA vs Falcon",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T18:00:00Z",
+      "start_time_pkt": "2026-12-11T23:00:00+05:00",
+      "start_timestamp": 1797012000,
+      "display_date": "2026-12-11",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "ASA",
+        "slug": "asa",
+        "espn_id": "6196",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6196.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "ASA",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Falcon",
+        "slug": "falcon",
+        "espn_id": "21867",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/falcon.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-11-1800-asa-falcon.png"
     },
     {
       "event_id": "club-friendlies-2026-12-12-1100-fc-lahti-fc-reipas-lahti",
@@ -120,7 +176,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-12-1100-fc-lahti-fc-reipas-lahti.png"
     },
     {
@@ -176,8 +232,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-08T12:08:55.120456+00:00",
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-12-1300-jippo-kups-akatemia.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-12-1800-se-gama-tbd-away",
+      "event_name": "SE Gama vs TBD Away",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T18:00:00Z",
+      "start_time_pkt": "2026-12-12T23:00:00+05:00",
+      "start_timestamp": 1797098400,
+      "display_date": "2026-12-12",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "SE Gama",
+        "slug": "se-gama",
+        "espn_id": "6277",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/se-gama.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "TBD Away",
+        "slug": "tbd-away",
+        "espn_id": "131554",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/tbd-away.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-09T11:51:20.195810+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-12-1800-se-gama-tbd-away.png"
     }
   ]
 }

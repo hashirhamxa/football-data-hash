@@ -8,6 +8,7 @@ Endpoints:
 
 import json
 import logging
+import time
 import urllib.request
 import urllib.error
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -56,9 +57,11 @@ class ESPNFixtureAdapter(BaseFixtureAdapter):
             except urllib.error.HTTPError as e:
                 if e.code == 404:
                     return None
-                logger.debug(f"HTTP {e.code} fetching {url} with {ua[:20]} (attempt {attempt + 1}/{max_retries})")
+                logger.warning(f"HTTP {e.code} fetching {url} (attempt {attempt + 1}/{max_retries})")
             except Exception as e:
-                logger.debug(f"Error fetching {url}: {e} (attempt {attempt + 1}/{max_retries})")
+                logger.warning(f"Error fetching {url}: {e} (attempt {attempt + 1}/{max_retries})")
+            if attempt < max_retries - 1:
+                time.sleep(0.5 * (2 ** attempt))
         return None
 
     def fetch_date_scoreboard(self, slug: str, date_str: str) -> Optional[Dict[str, Any]]:

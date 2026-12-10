@@ -2,1439 +2,1115 @@
   "version": "1.1.0",
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "target_date_pkt": "2026-12-10",
-  "target_day_name": "Thursday",
-  "generated_at": "2026-12-09T12:02:24.925833+00:00",
-  "total_events": 52,
+  "target_date_pkt": "2026-12-11",
+  "target_day_name": "Friday",
+  "generated_at": "2026-12-10T17:51:26.366887+00:00",
+  "total_events": 32,
   "events": [
     {
-      "event_id": "efl-trophy-2026-12-09-1900-plymouth-argyle-peterborough-united",
-      "event_name": "Plymouth Argyle vs Peterborough United",
+      "event_id": "league-one-2026-12-10-2000-leicester-city-sheffield-wednesday",
+      "event_name": "Leicester City vs Sheffield Wednesday",
       "competition": {
-        "id": "efl-trophy",
-        "name": "English EFL Trophy",
+        "id": "league-one",
+        "name": "English League One",
         "country": "England",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2308.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/25.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:00:00Z",
-      "start_time_pkt": "2026-12-10T00:00:00+05:00",
-      "start_timestamp": 1796842800,
-      "display_date": "2026-12-10",
-      "display_time": "12:00 AM",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Plymouth Argyle",
-        "slug": "plymouth-argyle",
-        "espn_id": "307",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/307.png",
+        "name": "Leicester City",
+        "slug": "leicester-city",
+        "espn_id": "375",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Plymouth Argyle",
+          "matched_name": "Leicester City",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Peterborough United",
-        "slug": "peterborough-united",
-        "espn_id": "342",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png",
+        "name": "Sheffield Wednesday",
+        "slug": "sheffield-wednesday",
+        "espn_id": "399",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/399.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Peterborough United",
+          "matched_name": "Sheffield Wednesday",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.trophy/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/efl-trophy-2026-12-09-1900-plymouth-argyle-peterborough-united.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2026-12-10-2000-leicester-city-sheffield-wednesday.png"
     },
     {
-      "event_id": "serie-b-2026-12-09-1900-arezzo-cesena",
-      "event_name": "Arezzo vs Cesena",
+      "event_id": "conference-league-2026-12-10-2000-agf-fc-twente",
+      "event_name": "AGF vs FC Twente",
       "competition": {
-        "id": "serie-b",
-        "name": "Italian Serie B",
-        "country": "Italy",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:00:00Z",
-      "start_time_pkt": "2026-12-10T00:00:00+05:00",
-      "start_timestamp": 1796842800,
-      "display_date": "2026-12-10",
-      "display_time": "12:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Arezzo",
-        "slug": "arezzo",
-        "espn_id": "3345",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Arezzo",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Cesena",
-        "slug": "cesena",
-        "espn_id": "3337",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Cesena",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-b-2026-12-09-1900-arezzo-cesena.png"
-    },
-    {
-      "event_id": "serie-b-2026-12-09-1900-catanzaro-virtus-entella",
-      "event_name": "Catanzaro vs Virtus Entella",
-      "competition": {
-        "id": "serie-b",
-        "name": "Italian Serie B",
-        "country": "Italy",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:00:00Z",
-      "start_time_pkt": "2026-12-10T00:00:00+05:00",
-      "start_timestamp": 1796842800,
-      "display_date": "2026-12-10",
-      "display_time": "12:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Catanzaro",
-        "slug": "catanzaro",
-        "espn_id": "3257",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Catanzaro",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Virtus Entella",
-        "slug": "virtus-entella",
-        "espn_id": "11137",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Virtus Entella",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-b-2026-12-09-1900-catanzaro-virtus-entella.png"
-    },
-    {
-      "event_id": "serie-b-2026-12-09-1900-empoli-sudtirol",
-      "event_name": "Empoli vs Sudtirol",
-      "competition": {
-        "id": "serie-b",
-        "name": "Italian Serie B",
-        "country": "Italy",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:00:00Z",
-      "start_time_pkt": "2026-12-10T00:00:00+05:00",
-      "start_timestamp": 1796842800,
-      "display_date": "2026-12-10",
-      "display_time": "12:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Empoli",
-        "slug": "empoli",
-        "espn_id": "2574",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Empoli",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Sudtirol",
-        "slug": "sudtirol",
-        "espn_id": "11139",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sudtirol",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-b-2026-12-09-1900-empoli-sudtirol.png"
-    },
-    {
-      "event_id": "serie-b-2026-12-09-1900-palermo-cremonese",
-      "event_name": "Palermo vs Cremonese",
-      "competition": {
-        "id": "serie-b",
-        "name": "Italian Serie B",
-        "country": "Italy",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:00:00Z",
-      "start_time_pkt": "2026-12-10T00:00:00+05:00",
-      "start_timestamp": 1796842800,
-      "display_date": "2026-12-10",
-      "display_time": "12:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Palermo",
-        "slug": "palermo",
-        "espn_id": "2923",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Palermo",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Cremonese",
-        "slug": "cremonese",
-        "espn_id": "4050",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Cremonese",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-b-2026-12-09-1900-palermo-cremonese.png"
-    },
-    {
-      "event_id": "la-liga-2026-12-09-1900-rayo-vallecano-athletic-club",
-      "event_name": "Rayo Vallecano vs Athletic Club",
-      "competition": {
-        "id": "la-liga",
-        "name": "Spanish La Liga",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:00:00Z",
-      "start_time_pkt": "2026-12-10T00:00:00+05:00",
-      "start_timestamp": 1796842800,
-      "display_date": "2026-12-10",
-      "display_time": "12:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Rayo Vallecano",
-        "slug": "rayo-vallecano",
-        "espn_id": "101",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Rayo Vallecano",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Athletic Club",
-        "slug": "athletic-club",
-        "espn_id": "93",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Athletic Club",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2026-12-09-1900-rayo-vallecano-athletic-club.png"
-    },
-    {
-      "event_id": "liga-f-2026-12-09-1900-sevilla-granada",
-      "event_name": "Sevilla vs Granada",
-      "competition": {
-        "id": "liga-f",
-        "name": "Spanish Liga F",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:00:00Z",
-      "start_time_pkt": "2026-12-10T00:00:00+05:00",
-      "start_timestamp": 1796842800,
-      "display_date": "2026-12-10",
-      "display_time": "12:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Sevilla",
-        "slug": "sevilla",
-        "espn_id": "21424",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21424.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sevilla",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Granada",
-        "slug": "granada",
-        "espn_id": "21140",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21140.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Granada",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-f-2026-12-09-1900-sevilla-granada.png"
-    },
-    {
-      "event_id": "uefa-youth-league-2026-12-09-1930-st-patrick-s-athletic-fc-flora-tallinn",
-      "event_name": "St. Patrick's Athletic vs FC Flora Tallinn",
-      "competition": {
-        "id": "uefa-youth-league",
-        "name": "UEFA Youth League",
+        "id": "conference-league",
+        "name": "UEFA Conference League",
         "country": "Europe",
-        "round": "Domestic Champions Path Round Three",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "AGF",
+        "slug": "agf",
+        "espn_id": "7853",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "AGF",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "FC Twente",
+        "slug": "fc-twente",
+        "espn_id": "152",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC Twente",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-2000-agf-fc-twente.png"
+    },
+    {
+      "event_id": "conference-league-2026-12-10-2000-brighton-hove-albion-as-monaco",
+      "event_name": "Brighton & Hove Albion vs AS Monaco",
+      "competition": {
+        "id": "conference-league",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Brighton & Hove Albion",
+        "slug": "brighton-hove-albion",
+        "espn_id": "331",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Brighton & Hove Albion",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "AS Monaco",
+        "slug": "as-monaco",
+        "espn_id": "174",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "AS Monaco",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-2000-brighton-hove-albion-as-monaco.png"
+    },
+    {
+      "event_id": "conference-league-2026-12-10-2000-egnatia-kauno-zalgiris",
+      "event_name": "Egnatia vs Kauno Zalgiris",
+      "competition": {
+        "id": "conference-league",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Egnatia",
+        "slug": "egnatia",
+        "espn_id": "21943",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Egnatia",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Kauno Zalgiris",
+        "slug": "kauno-zalgiris",
+        "espn_id": "20028",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Kauno Zalgiris",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-2000-egnatia-kauno-zalgiris.png"
+    },
+    {
+      "event_id": "conference-league-2026-12-10-2000-fc-thun-kaa-gent",
+      "event_name": "FC Thun vs KAA Gent",
+      "competition": {
+        "id": "conference-league",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "FC Thun",
+        "slug": "fc-thun",
+        "espn_id": "3024",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC Thun",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "KAA Gent",
+        "slug": "kaa-gent",
+        "espn_id": "3611",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "KAA Gent",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-2000-fc-thun-kaa-gent.png"
+    },
+    {
+      "event_id": "conference-league-2026-12-10-2000-hajduk-split-fc-nordsjlland",
+      "event_name": "Hajduk Split vs FC Nordsjælland",
+      "competition": {
+        "id": "conference-league",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Hajduk Split",
+        "slug": "hajduk-split",
+        "espn_id": "489",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Hajduk Split",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "FC Nordsjælland",
+        "slug": "fc-nordsjlland",
+        "espn_id": "3101",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC Nordsjælland",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-2000-hajduk-split-fc-nordsjlland.png"
+    },
+    {
+      "event_id": "conference-league-2026-12-10-2000-heart-of-midlothian-borac-banja-luka",
+      "event_name": "Heart of Midlothian vs Borac Banja Luka",
+      "competition": {
+        "id": "conference-league",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Heart of Midlothian",
+        "slug": "heart-of-midlothian",
+        "espn_id": "262",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Heart of Midlothian",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Borac Banja Luka",
+        "slug": "borac-banja-luka",
+        "espn_id": "20710",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Borac Banja Luka",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-2000-heart-of-midlothian-borac-banja-luka.png"
+    },
+    {
+      "event_id": "conference-league-2026-12-10-2000-mjallby-aif-pafos",
+      "event_name": "Mjällby AIF vs Pafos",
+      "competition": {
+        "id": "conference-league",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Mjällby AIF",
+        "slug": "mjallby-aif",
+        "espn_id": "20301",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Mjällby AIF",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Pafos",
+        "slug": "pafos",
+        "espn_id": "22281",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Pafos",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-2000-mjallby-aif-pafos.png"
+    },
+    {
+      "event_id": "conference-league-2026-12-10-2000-sint-truidense-ajax-amsterdam",
+      "event_name": "Sint-Truidense vs Ajax Amsterdam",
+      "competition": {
+        "id": "conference-league",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Sint-Truidense",
+        "slug": "sint-truidense",
+        "espn_id": "936",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Sint-Truidense",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Ajax Amsterdam",
+        "slug": "ajax-amsterdam",
+        "espn_id": "139",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Ajax Amsterdam",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-2000-sint-truidense-ajax-amsterdam.png"
+    },
+    {
+      "event_id": "europa-league-2026-12-10-2000-ac-milan-sunderland",
+      "event_name": "AC Milan vs Sunderland",
+      "competition": {
+        "id": "europa-league",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "round": "Regular Fixture",
         "group": null,
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
-      "round": "Domestic Champions Path Round Three",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:30:00Z",
-      "start_time_pkt": "2026-12-10T00:30:00+05:00",
-      "start_timestamp": 1796844600,
-      "display_date": "2026-12-10",
-      "display_time": "12:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "St. Patrick's Athletic",
-        "slug": "st-patrick-s-athletic",
-        "espn_id": null,
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/st-patrick-s-athletic.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "FC Flora Tallinn",
-        "slug": "fc-flora-tallinn",
-        "espn_id": null,
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/fc-flora-tallinn.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "data_source": {
-        "provider": "UEFA",
-        "season": "2026-27",
-        "source_url": "https://match.uefa.com/v5/matches?competitionId=2008",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/uefa-youth-league-2026-12-09-1930-st-patrick-s-athletic-fc-flora-tallinn.png"
-    },
-    {
-      "event_id": "championship-2026-12-09-1945-derby-county-bristol-city",
-      "event_name": "Derby County vs Bristol City",
-      "competition": {
-        "id": "championship",
-        "name": "English Championship",
-        "country": "England",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-      },
       "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:45:00Z",
-      "start_time_pkt": "2026-12-10T00:45:00+05:00",
-      "start_timestamp": 1796845500,
-      "display_date": "2026-12-10",
-      "display_time": "12:45 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Derby County",
-        "slug": "derby-county",
-        "espn_id": "374",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Derby County",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Bristol City",
-        "slug": "bristol-city",
-        "espn_id": "333",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Bristol City",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2026-12-09-1945-derby-county-bristol-city.png"
-    },
-    {
-      "event_id": "championship-2026-12-09-1945-lincoln-city-stoke-city",
-      "event_name": "Lincoln City vs Stoke City",
-      "competition": {
-        "id": "championship",
-        "name": "English Championship",
-        "country": "England",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:45:00Z",
-      "start_time_pkt": "2026-12-10T00:45:00+05:00",
-      "start_timestamp": 1796845500,
-      "display_date": "2026-12-10",
-      "display_time": "12:45 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Lincoln City",
-        "slug": "lincoln-city",
-        "espn_id": "314",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Lincoln City",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Stoke City",
-        "slug": "stoke-city",
-        "espn_id": "336",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Stoke City",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2026-12-09-1945-lincoln-city-stoke-city.png"
-    },
-    {
-      "event_id": "championship-2026-12-09-1945-preston-north-end-portsmouth",
-      "event_name": "Preston North End vs Portsmouth",
-      "competition": {
-        "id": "championship",
-        "name": "English Championship",
-        "country": "England",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T19:45:00Z",
-      "start_time_pkt": "2026-12-10T00:45:00+05:00",
-      "start_timestamp": 1796845500,
-      "display_date": "2026-12-10",
-      "display_time": "12:45 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Preston North End",
-        "slug": "preston-north-end",
-        "espn_id": "394",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Preston North End",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Portsmouth",
-        "slug": "portsmouth",
-        "espn_id": "385",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Portsmouth",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2026-12-09-1945-preston-north-end-portsmouth.png"
-    },
-    {
-      "event_id": "championship-2026-12-09-2000-southampton-burnley",
-      "event_name": "Southampton vs Burnley",
-      "competition": {
-        "id": "championship",
-        "name": "English Championship",
-        "country": "England",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
       "display_time": "01:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Southampton",
-        "slug": "southampton",
-        "espn_id": "376",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+        "name": "AC Milan",
+        "slug": "ac-milan",
+        "espn_id": "103",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Southampton",
+          "matched_name": "AC Milan",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Burnley",
-        "slug": "burnley",
-        "espn_id": "379",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+        "name": "Sunderland",
+        "slug": "sunderland",
+        "espn_id": "366",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Burnley",
+          "matched_name": "Sunderland",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2026-12-09-2000-southampton-burnley.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-2000-ac-milan-sunderland.png"
     },
     {
-      "event_id": "la-liga-2-2026-12-09-2000-castellon-eibar",
-      "event_name": "Castellón vs Eibar",
+      "event_id": "europa-league-2026-12-10-2000-afc-bournemouth-viktoria-plzen",
+      "event_name": "AFC Bournemouth vs Viktoria Plzen",
       "competition": {
-        "id": "la-liga-2",
-        "name": "Spanish La Liga 2",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/107.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Castellón",
-        "slug": "castellon",
-        "espn_id": "4438",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Castellón",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Eibar",
-        "slug": "eibar",
-        "espn_id": "3752",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Eibar",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-12-09-2000-castellon-eibar.png"
-    },
-    {
-      "event_id": "la-liga-2-2026-12-09-2000-fc-andorra-mallorca",
-      "event_name": "FC Andorra vs Mallorca",
-      "competition": {
-        "id": "la-liga-2",
-        "name": "Spanish La Liga 2",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/107.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "FC Andorra",
-        "slug": "fc-andorra",
-        "espn_id": "20179",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "FC Andorra",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Mallorca",
-        "slug": "mallorca",
-        "espn_id": "84",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/84.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Mallorca",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-12-09-2000-fc-andorra-mallorca.png"
-    },
-    {
-      "event_id": "la-liga-2-2026-12-09-2000-granada-tenerife",
-      "event_name": "Granada vs Tenerife",
-      "competition": {
-        "id": "la-liga-2",
-        "name": "Spanish La Liga 2",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/107.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Granada",
-        "slug": "granada",
-        "espn_id": "3747",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Granada",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Tenerife",
-        "slug": "tenerife",
-        "espn_id": "245",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Tenerife",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-12-09-2000-granada-tenerife.png"
-    },
-    {
-      "event_id": "champions-league-2026-12-09-2000-arsenal-real-madrid",
-      "event_name": "Arsenal vs Real Madrid",
-      "competition": {
-        "id": "champions-league",
-        "name": "UEFA Champions League",
+        "id": "europa-league",
+        "name": "UEFA Europa League",
         "country": "Europe",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Arsenal",
-        "slug": "arsenal",
-        "espn_id": "359",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Arsenal",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Real Madrid",
-        "slug": "real-madrid",
-        "espn_id": "86",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Real Madrid",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/champions-league-2026-12-09-2000-arsenal-real-madrid.png"
-    },
-    {
-      "event_id": "champions-league-2026-12-09-2000-borussia-dortmund-internazionale",
-      "event_name": "Borussia Dortmund vs Internazionale",
-      "competition": {
-        "id": "champions-league",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Borussia Dortmund",
-        "slug": "borussia-dortmund",
-        "espn_id": "124",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Borussia Dortmund",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Internazionale",
-        "slug": "internazionale",
-        "espn_id": "110",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Internazionale",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/champions-league-2026-12-09-2000-borussia-dortmund-internazionale.png"
-    },
-    {
-      "event_id": "champions-league-2026-12-09-2000-lask-linz-fenerbahce",
-      "event_name": "LASK Linz vs Fenerbahce",
-      "competition": {
-        "id": "champions-league",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "LASK Linz",
-        "slug": "lask-linz",
-        "espn_id": "4411",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "LASK Linz",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Fenerbahce",
-        "slug": "fenerbahce",
-        "espn_id": "436",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Fenerbahce",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/champions-league-2026-12-09-2000-lask-linz-fenerbahce.png"
-    },
-    {
-      "event_id": "champions-league-2026-12-09-2000-lens-bodo-glimt",
-      "event_name": "Lens vs Bodo/Glimt",
-      "competition": {
-        "id": "champions-league",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Lens",
-        "slug": "lens",
-        "espn_id": "175",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Lens",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Bodo/Glimt",
-        "slug": "bodo-glimt",
-        "espn_id": "2980",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Bodo/Glimt",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/champions-league-2026-12-09-2000-lens-bodo-glimt.png"
-    },
-    {
-      "event_id": "champions-league-2026-12-09-2000-liverpool-fc-porto",
-      "event_name": "Liverpool vs FC Porto",
-      "competition": {
-        "id": "champions-league",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Liverpool",
-        "slug": "liverpool",
-        "espn_id": "364",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Liverpool",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "FC Porto",
-        "slug": "fc-porto",
-        "espn_id": "437",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "FC Porto",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/champions-league-2026-12-09-2000-liverpool-fc-porto.png"
-    },
-    {
-      "event_id": "champions-league-2026-12-09-2000-psv-eindhoven-atletico-madrid",
-      "event_name": "PSV Eindhoven vs Atlético Madrid",
-      "competition": {
-        "id": "champions-league",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "PSV Eindhoven",
-        "slug": "psv-eindhoven",
-        "espn_id": "148",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "PSV Eindhoven",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Atlético Madrid",
-        "slug": "atletico-madrid",
-        "espn_id": "1068",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Atlético Madrid",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/champions-league-2026-12-09-2000-psv-eindhoven-atletico-madrid.png"
-    },
-    {
-      "event_id": "champions-league-2026-12-09-2000-vfb-stuttgart-lille",
-      "event_name": "VfB Stuttgart vs Lille",
-      "competition": {
-        "id": "champions-league",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T20:00:00Z",
-      "start_time_pkt": "2026-12-10T01:00:00+05:00",
-      "start_timestamp": 1796846400,
-      "display_date": "2026-12-10",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "VfB Stuttgart",
-        "slug": "vfb-stuttgart",
-        "espn_id": "134",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "VfB Stuttgart",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Lille",
-        "slug": "lille",
-        "espn_id": "166",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Lille",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/champions-league-2026-12-09-2000-vfb-stuttgart-lille.png"
-    },
-    {
-      "event_id": "international-friendlies-2026-12-09-2300-peru-panama",
-      "event_name": "Peru vs Panama",
-      "competition": {
-        "id": "international-friendlies",
-        "name": "International Friendlies",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/53.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-09",
-      "match_date": "2026-12-09",
-      "match_date_utc": "2026-12-09",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-09T23:00:00Z",
-      "start_time_pkt": "2026-12-10T04:00:00+05:00",
-      "start_timestamp": 1796857200,
-      "display_date": "2026-12-10",
-      "display_time": "04:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Peru",
-        "slug": "peru",
-        "espn_id": "211",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/per.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Peru",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Panama",
-        "slug": "panama",
-        "espn_id": "2659",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/pan.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Panama",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/international-friendlies-2026-12-09-2300-peru-panama.png"
-    },
-    {
-      "event_id": "colombian-primera-a-2026-12-10-0030-atletico-nacional-once-caldas",
-      "event_name": "Atlético Nacional vs Once Caldas",
-      "competition": {
-        "id": "colombian-primera-a",
-        "name": "Colombian Primera A",
-        "country": "Colombia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1543.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "round": "Regular Fixture",
       "source_date": "2026-12-10",
       "match_date": "2026-12-10",
       "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T00:30:00Z",
-      "start_time_pkt": "2026-12-10T05:30:00+05:00",
-      "start_timestamp": 1796862600,
-      "display_date": "2026-12-10",
-      "display_time": "05:30 AM",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Atlético Nacional",
-        "slug": "atletico-nacional",
-        "espn_id": "5264",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5264.png",
+        "name": "AFC Bournemouth",
+        "slug": "afc-bournemouth",
+        "espn_id": "349",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Atlético Nacional",
+          "matched_name": "AFC Bournemouth",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Once Caldas",
-        "slug": "once-caldas",
-        "espn_id": "2919",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
+        "name": "Viktoria Plzen",
+        "slug": "viktoria-plzen",
+        "espn_id": "11706",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Once Caldas",
+          "matched_name": "Viktoria Plzen",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/colombian-primera-a-2026-12-10-0030-atletico-nacional-once-caldas.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-2000-afc-bournemouth-viktoria-plzen.png"
     },
     {
-      "event_id": "colombian-primera-a-2026-12-10-0030-independiente-santa-fe-independiente-medellin",
-      "event_name": "Independiente Santa Fe vs Independiente Medellín",
+      "event_id": "europa-league-2026-12-10-2000-bayer-leverkusen-besiktas",
+      "event_name": "Bayer Leverkusen vs Besiktas",
       "competition": {
-        "id": "colombian-primera-a",
-        "name": "Colombian Primera A",
-        "country": "Colombia",
+        "id": "europa-league",
+        "name": "UEFA Europa League",
+        "country": "Europe",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1543.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "round": "Regular Fixture",
       "source_date": "2026-12-10",
       "match_date": "2026-12-10",
       "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T00:30:00Z",
-      "start_time_pkt": "2026-12-10T05:30:00+05:00",
-      "start_timestamp": 1796862600,
-      "display_date": "2026-12-10",
-      "display_time": "05:30 AM",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Independiente Santa Fe",
-        "slug": "independiente-santa-fe",
-        "espn_id": "5488",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
+        "name": "Bayer Leverkusen",
+        "slug": "bayer-leverkusen",
+        "espn_id": "131",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Independiente Santa Fe",
+          "matched_name": "Bayer Leverkusen",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Independiente Medellín",
-        "slug": "independiente-medellin",
-        "espn_id": "2690",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png",
+        "name": "Besiktas",
+        "slug": "besiktas",
+        "espn_id": "1895",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Independiente Medellín",
+          "matched_name": "Besiktas",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/colombian-primera-a-2026-12-10-0030-independiente-santa-fe-independiente-medellin.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-2000-bayer-leverkusen-besiktas.png"
     },
     {
-      "event_id": "liga-mx-women-2026-12-10-0207-guadalajara-monterrey",
-      "event_name": "Guadalajara vs Monterrey",
+      "event_id": "europa-league-2026-12-10-2000-benfica-ofi-crete",
+      "event_name": "Benfica vs OFI Crete",
       "competition": {
-        "id": "liga-mx-women",
-        "name": "Liga MX Femenil",
-        "country": "Mexico",
+        "id": "europa-league",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Benfica",
+        "slug": "benfica",
+        "espn_id": "1929",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Benfica",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "OFI Crete",
+        "slug": "ofi-crete",
+        "espn_id": "1010",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "OFI Crete",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-2000-benfica-ofi-crete.png"
+    },
+    {
+      "event_id": "europa-league-2026-12-10-2000-lech-poznan-ferencvaros",
+      "event_name": "Lech Poznan vs Ferencvaros",
+      "competition": {
+        "id": "europa-league",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Lech Poznan",
+        "slug": "lech-poznan",
+        "espn_id": "2990",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Lech Poznan",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Ferencvaros",
+        "slug": "ferencvaros",
+        "espn_id": "622",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Ferencvaros",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-2000-lech-poznan-ferencvaros.png"
+    },
+    {
+      "event_id": "europa-league-2026-12-10-2000-levski-sofia-lillestrom",
+      "event_name": "Levski Sofia vs Lillestrom",
+      "competition": {
+        "id": "europa-league",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Levski Sofia",
+        "slug": "levski-sofia",
+        "espn_id": "490",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Levski Sofia",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Lillestrom",
+        "slug": "lillestrom",
+        "espn_id": "987",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Lillestrom",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-2000-levski-sofia-lillestrom.png"
+    },
+    {
+      "event_id": "europa-league-2026-12-10-2000-lyon-union-st-gilloise",
+      "event_name": "Lyon vs Union St.-Gilloise",
+      "competition": {
+        "id": "europa-league",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Lyon",
+        "slug": "lyon",
+        "espn_id": "167",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Lyon",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Union St.-Gilloise",
+        "slug": "union-st-gilloise",
+        "espn_id": "5807",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Union St.-Gilloise",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-2000-lyon-union-st-gilloise.png"
+    },
+    {
+      "event_id": "europa-league-2026-12-10-2000-rb-salzburg-sparta-prague",
+      "event_name": "RB Salzburg vs Sparta Prague",
+      "competition": {
+        "id": "europa-league",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "RB Salzburg",
+        "slug": "rb-salzburg",
+        "espn_id": "2790",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "RB Salzburg",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Sparta Prague",
+        "slug": "sparta-prague",
+        "espn_id": "433",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Sparta Prague",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-2000-rb-salzburg-sparta-prague.png"
+    },
+    {
+      "event_id": "europa-league-2026-12-10-2000-real-sociedad-torreense",
+      "event_name": "Real Sociedad vs Torreense",
+      "competition": {
+        "id": "europa-league",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-10",
+      "match_date": "2026-12-10",
+      "match_date_utc": "2026-12-10",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T20:00:00Z",
+      "start_time_pkt": "2026-12-11T01:00:00+05:00",
+      "start_timestamp": 1796932800,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Real Sociedad",
+        "slug": "real-sociedad",
+        "espn_id": "89",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Real Sociedad",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Torreense",
+        "slug": "torreense",
+        "espn_id": "21615",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Torreense",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-2000-real-sociedad-torreense.png"
+    },
+    {
+      "event_id": "guatemalan-liga-nacional-2026-12-10-2100-xelaju-mc-antigua-gfc",
+      "event_name": "Xelajú MC vs Antigua GFC",
+      "competition": {
+        "id": "guatemalan-liga-nacional",
+        "name": "Guatemalan Liga Nacional",
+        "country": "Guatemala",
         "round": "1st Leg",
         "group": null,
-        "logo_url": null
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2248.png"
       },
       "round": "1st Leg",
       "source_date": "2026-12-10",
       "match_date": "2026-12-10",
       "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T02:07:00Z",
-      "start_time_pkt": "2026-12-10T07:07:00+05:00",
-      "start_timestamp": 1796868420,
-      "display_date": "2026-12-10",
-      "display_time": "07:07 AM",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-10T21:00:00Z",
+      "start_time_pkt": "2026-12-11T02:00:00+05:00",
+      "start_timestamp": 1796936400,
+      "display_date": "2026-12-11",
+      "display_time": "02:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
+        "name": "Xelajú MC",
+        "slug": "xelaju-mc",
+        "espn_id": "7259",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7259.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Xelajú MC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Antigua GFC",
+        "slug": "antigua-gfc",
+        "espn_id": "7253",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7253.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Antigua GFC",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/gua.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/guatemalan-liga-nacional-2026-12-10-2100-xelaju-mc-antigua-gfc.png"
+    },
+    {
+      "event_id": "liga-mx-2026-12-11-0200-cruz-azul-guadalajara",
+      "event_name": "Cruz Azul vs Guadalajara",
+      "competition": {
+        "id": "liga-mx",
+        "name": "Mexican Liga BBVA MX",
+        "country": "Mexico",
+        "round": "1st Leg",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/22.png"
+      },
+      "round": "1st Leg",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T02:00:00Z",
+      "start_time_pkt": "2026-12-11T07:00:00+05:00",
+      "start_timestamp": 1796954400,
+      "display_date": "2026-12-11",
+      "display_time": "07:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Cruz Azul",
+        "slug": "cruz-azul",
+        "espn_id": "218",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Cruz Azul",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
         "name": "Guadalajara",
         "slug": "guadalajara",
-        "espn_id": "22416",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22416.png",
+        "espn_id": "219",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
@@ -1442,67 +1118,211 @@
           "is_fallback": false
         }
       },
-      "away_team": {
-        "name": "Monterrey",
-        "slug": "monterrey",
-        "espn_id": "21537",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21537.png",
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-mx-2026-12-11-0200-cruz-azul-guadalajara.png"
+    },
+    {
+      "event_id": "a-league-women-2026-12-11-0550-adelaide-united-sydney-fc",
+      "event_name": "Adelaide United  vs Sydney FC ",
+      "competition": {
+        "id": "a-league-women",
+        "name": "Australian A-League Women",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T05:50:00Z",
+      "start_time_pkt": "2026-12-11T10:50:00+05:00",
+      "start_timestamp": 1796968200,
+      "display_date": "2026-12-11",
+      "display_time": "10:50 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Adelaide United ",
+        "slug": "adelaide-united",
+        "espn_id": "20286",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20286.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Monterrey",
+          "matched_name": "Adelaide United ",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Sydney FC ",
+        "slug": "sydney-fc",
+        "espn_id": "20285",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20285.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Sydney FC ",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.w.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-mx-women-2026-12-10-0207-guadalajara-monterrey.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-11-0550-adelaide-united-sydney-fc.png"
     },
     {
-      "event_id": "indian-super-league-2026-12-10-1130-kerala-blasters-fc-sporting-club-delhi",
-      "event_name": "Kerala Blasters FC vs Sporting Club Delhi",
+      "event_id": "a-league-women-2026-12-11-0800-western-sydney-newcastle-jets",
+      "event_name": "Western Sydney  vs Newcastle Jets ",
       "competition": {
-        "id": "indian-super-league",
-        "name": "Indian Super League",
-        "country": "India",
+        "id": "a-league-women",
+        "name": "Australian A-League Women",
+        "country": "Australia",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
+        "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T11:30:00Z",
-      "start_time_pkt": "2026-12-10T16:30:00+05:00",
-      "start_timestamp": 1796902200,
-      "display_date": "2026-12-10",
-      "display_time": "04:30 PM",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T08:00:00Z",
+      "start_time_pkt": "2026-12-11T13:00:00+05:00",
+      "start_timestamp": 1796976000,
+      "display_date": "2026-12-11",
+      "display_time": "01:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Kerala Blasters FC",
-        "slug": "kerala-blasters-fc",
-        "espn_id": "17997",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17997.png",
+        "name": "Western Sydney ",
+        "slug": "western-sydney",
+        "espn_id": "20283",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20283.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Kerala Blasters FC",
+          "matched_name": "Western Sydney ",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Sporting Club Delhi",
-        "slug": "sporting-club-delhi",
-        "espn_id": "131703",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/sporting-club-delhi.png",
+        "name": "Newcastle Jets ",
+        "slug": "newcastle-jets",
+        "espn_id": "20287",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20287.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Newcastle Jets ",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-11-0800-western-sydney-newcastle-jets.png"
+    },
+    {
+      "event_id": "a-league-men-2026-12-11-0840-adelaide-united-fc-macarthur-fc",
+      "event_name": "Adelaide United FC vs Macarthur FC",
+      "competition": {
+        "id": "a-league-men",
+        "name": "Australian A-League Men",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T08:40:00Z",
+      "start_time_pkt": "2026-12-11T13:40:00+05:00",
+      "start_timestamp": 1796978400,
+      "display_date": "2026-12-11",
+      "display_time": "01:40 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Adelaide United FC",
+        "slug": "adelaide-united-fc",
+        "espn_id": "5321",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Adelaide United FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Macarthur FC",
+        "slug": "macarthur-fc",
+        "espn_id": "19340",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Macarthur FC",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2026-12-11-0840-adelaide-united-fc-macarthur-fc.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-11-1000-fc-sellier-bellot-vla-im-dukla-prague",
+      "event_name": "FC Sellier & Bellot Vla'im vs Dukla Prague",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T10:00:00Z",
+      "start_time_pkt": "2026-12-11T15:00:00+05:00",
+      "start_timestamp": 1796983200,
+      "display_date": "2026-12-11",
+      "display_time": "03:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "FC Sellier & Bellot Vla'im",
+        "slug": "fc-sellier-bellot-vla-im",
+        "espn_id": "132496",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/fc-sellier-bellot-vla-im.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -1510,18 +1330,86 @@
           "is_fallback": true
         }
       },
+      "away_team": {
+        "name": "Dukla Prague",
+        "slug": "dukla-prague",
+        "espn_id": "22172",
+        "logo_url": "https://raw.githubusercontent.com/luukhopman/football-logos/master/history/2024-25/Czech%20Republic%20-%20Chance%20Liga/FK%20Dukla%20Prague.png",
+        "logo_resolution": {
+          "source": "exact",
+          "confidence": 0.98,
+          "matched_name": "FK Dukla Prague",
+          "is_fallback": false
+        }
+      },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-10-1130-kerala-blasters-fc-sporting-club-delhi.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-11-1000-fc-sellier-bellot-vla-im-dukla-prague.png"
     },
     {
-      "event_id": "saudi-pro-league-2026-12-10-1230-abha-al-riyadh",
-      "event_name": "Abha vs Al Riyadh",
+      "event_id": "a-league-men-2026-12-11-1045-perth-glory-fc-melbourne-city-fc",
+      "event_name": "Perth Glory FC vs Melbourne City FC",
+      "competition": {
+        "id": "a-league-men",
+        "name": "Australian A-League Men",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T10:45:00Z",
+      "start_time_pkt": "2026-12-11T15:45:00+05:00",
+      "start_timestamp": 1796985900,
+      "display_date": "2026-12-11",
+      "display_time": "03:45 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Perth Glory FC",
+        "slug": "perth-glory-fc",
+        "espn_id": "5322",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5322.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Perth Glory FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Melbourne City FC",
+        "slug": "melbourne-city-fc",
+        "espn_id": "11143",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11143.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Melbourne City FC",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2026-12-11-1045-perth-glory-fc-melbourne-city-fc.png"
+    },
+    {
+      "event_id": "saudi-pro-league-2026-12-11-1140-al-qadsiah-al-fateh",
+      "event_name": "Al Qadsiah vs Al Fateh",
       "competition": {
         "id": "saudi-pro-league",
         "name": "Saudi Pro League",
@@ -1531,38 +1419,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T12:30:00Z",
-      "start_time_pkt": "2026-12-10T17:30:00+05:00",
-      "start_timestamp": 1796905800,
-      "display_date": "2026-12-10",
-      "display_time": "05:30 PM",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T11:40:00Z",
+      "start_time_pkt": "2026-12-11T16:40:00+05:00",
+      "start_timestamp": 1796989200,
+      "display_date": "2026-12-11",
+      "display_time": "04:40 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Abha",
-        "slug": "abha",
-        "espn_id": "21833",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+        "name": "Al Qadsiah",
+        "slug": "al-qadsiah",
+        "espn_id": "22022",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Abha",
+          "matched_name": "Al Qadsiah",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Al Riyadh",
-        "slug": "al-riyadh",
-        "espn_id": "21965",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
+        "name": "Al Fateh",
+        "slug": "al-fateh",
+        "espn_id": "13033",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Riyadh",
+          "matched_name": "Al Fateh",
           "is_fallback": false
         }
       },
@@ -1572,124 +1460,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-10-1230-abha-al-riyadh.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-11-1140-al-qadsiah-al-fateh.png"
     },
     {
-      "event_id": "fifa-u17-world-cup-2026-12-10-1300-spain-u17-senegal-u17",
-      "event_name": "Spain U17 vs Senegal U17",
-      "competition": {
-        "id": "fifa-u17-world-cup",
-        "name": "FIFA Under-17 World Cup",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T13:00:00Z",
-      "start_time_pkt": "2026-12-10T18:00:00+05:00",
-      "start_timestamp": 1796907600,
-      "display_date": "2026-12-10",
-      "display_time": "06:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Spain U17",
-        "slug": "spain-u17",
-        "espn_id": "18767",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Spain U17",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Senegal U17",
-        "slug": "senegal-u17",
-        "espn_id": "20064",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/sen.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Senegal U17",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-10-1300-spain-u17-senegal-u17.png"
-    },
-    {
-      "event_id": "indian-super-league-2026-12-10-1400-chennaiyin-fc-churchill-brothers",
-      "event_name": "Chennaiyin FC vs Churchill Brothers",
-      "competition": {
-        "id": "indian-super-league",
-        "name": "Indian Super League",
-        "country": "India",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T14:00:00Z",
-      "start_time_pkt": "2026-12-10T19:00:00+05:00",
-      "start_timestamp": 1796911200,
-      "display_date": "2026-12-10",
-      "display_time": "07:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Chennaiyin FC",
-        "slug": "chennaiyin-fc",
-        "espn_id": "18000",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18000.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Chennaiyin FC",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Churchill Brothers",
-        "slug": "churchill-brothers",
-        "espn_id": "8896",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/churchill-brothers.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-10-1400-chennaiyin-fc-churchill-brothers.png"
-    },
-    {
-      "event_id": "saudi-pro-league-2026-12-10-1445-al-faisaly-al-khaleej",
-      "event_name": "Al Faisaly vs Al Khaleej",
+      "event_id": "saudi-pro-league-2026-12-11-1450-al-kholood-al-hilal",
+      "event_name": "Al Kholood vs Al Hilal",
       "competition": {
         "id": "saudi-pro-league",
         "name": "Saudi Pro League",
@@ -1699,38 +1475,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T14:45:00Z",
-      "start_time_pkt": "2026-12-10T19:45:00+05:00",
-      "start_timestamp": 1796913900,
-      "display_date": "2026-12-10",
-      "display_time": "07:45 PM",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T14:50:00Z",
+      "start_time_pkt": "2026-12-11T19:50:00+05:00",
+      "start_timestamp": 1797000600,
+      "display_date": "2026-12-11",
+      "display_time": "07:50 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Al Faisaly",
-        "slug": "al-faisaly",
-        "espn_id": "21446",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
+        "name": "Al Kholood",
+        "slug": "al-kholood",
+        "espn_id": "22028",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Faisaly",
+          "matched_name": "Al Kholood",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Al Khaleej",
-        "slug": "al-khaleej",
-        "espn_id": "21829",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
+        "name": "Al Hilal",
+        "slug": "al-hilal",
+        "espn_id": "929",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Khaleej",
+          "matched_name": "Al Hilal",
           "is_fallback": false
         }
       },
@@ -1740,165 +1516,221 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-10-1445-al-faisaly-al-khaleej.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-11-1450-al-kholood-al-hilal.png"
     },
     {
-      "event_id": "fifa-u17-world-cup-2026-12-10-1500-france-u17-italy-u17",
-      "event_name": "France U17 vs Italy U17",
+      "event_id": "turkish-super-lig-2026-12-11-1700-corum-fk-amed-sfk",
+      "event_name": "Çorum FK vs Amed SFK",
       "competition": {
-        "id": "fifa-u17-world-cup",
-        "name": "FIFA Under-17 World Cup",
-        "country": "International",
+        "id": "turkish-super-lig",
+        "name": "Turkish Super Lig",
+        "country": "Turkey",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T15:00:00Z",
-      "start_time_pkt": "2026-12-10T20:00:00+05:00",
-      "start_timestamp": 1796914800,
-      "display_date": "2026-12-10",
-      "display_time": "08:00 PM",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T17:00:00Z",
+      "start_time_pkt": "2026-12-11T22:00:00+05:00",
+      "start_timestamp": 1797008400,
+      "display_date": "2026-12-11",
+      "display_time": "10:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "France U17",
-        "slug": "france-u17",
-        "espn_id": "8415",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+        "name": "Çorum FK",
+        "slug": "corum-fk",
+        "espn_id": "132334",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "France U17",
+          "matched_name": "Çorum FK",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Italy U17",
-        "slug": "italy-u17",
-        "espn_id": "16218",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
+        "name": "Amed SFK",
+        "slug": "amed-sfk",
+        "espn_id": "132335",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Italy U17",
+          "matched_name": "Amed SFK",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.u17/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-u17-world-cup-2026-12-10-1500-france-u17-italy-u17.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-11-1700-corum-fk-amed-sfk.png"
     },
     {
-      "event_id": "conference-league-2026-12-10-1530-kairat-almaty-universitatea-craiova",
-      "event_name": "Kairat Almaty vs Universitatea Craiova",
+      "event_id": "2-bundesliga-2026-12-11-1730-1-fc-magdeburg-1-fc-nurnberg",
+      "event_name": "1. FC Magdeburg vs 1. FC Nürnberg",
       "competition": {
-        "id": "conference-league",
-        "name": "UEFA Conference League",
-        "country": "Europe",
+        "id": "2-bundesliga",
+        "name": "2. Bundesliga",
+        "country": "Germany",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T15:30:00Z",
-      "start_time_pkt": "2026-12-10T20:30:00+05:00",
-      "start_timestamp": 1796916600,
-      "display_date": "2026-12-10",
-      "display_time": "08:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Kairat Almaty",
-        "slug": "kairat-almaty",
-        "espn_id": "2528",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Kairat Almaty",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Universitatea Craiova",
-        "slug": "universitatea-craiova",
-        "espn_id": "8089",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Universitatea Craiova",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-1530-kairat-almaty-universitatea-craiova.png"
-    },
-    {
-      "event_id": "saudi-pro-league-2026-12-10-1730-al-diriyah-al-fayha",
-      "event_name": "Al Diriyah vs Al Fayha",
-      "competition": {
-        "id": "saudi-pro-league",
-        "name": "Saudi Pro League",
-        "country": "Saudi Arabia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:30:00Z",
-      "start_time_pkt": "2026-12-10T22:30:00+05:00",
-      "start_timestamp": 1796923800,
-      "display_date": "2026-12-10",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T17:30:00Z",
+      "start_time_pkt": "2026-12-11T22:30:00+05:00",
+      "start_timestamp": 1797010200,
+      "display_date": "2026-12-11",
       "display_time": "10:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Al Diriyah",
-        "slug": "al-diriyah",
-        "espn_id": "131746",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
+        "name": "1. FC Magdeburg",
+        "slug": "1-fc-magdeburg",
+        "espn_id": "10382",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/10382.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Diriyah",
+          "matched_name": "1. FC Magdeburg",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Al Fayha",
-        "slug": "al-fayha",
-        "espn_id": "21827",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+        "name": "1. FC Nürnberg",
+        "slug": "1-fc-nurnberg",
+        "espn_id": "269",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/269.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Fayha",
+          "matched_name": "1. FC Nürnberg",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/2-bundesliga-2026-12-11-1730-1-fc-magdeburg-1-fc-nurnberg.png"
+    },
+    {
+      "event_id": "2-bundesliga-2026-12-11-1730-arminia-bielefeld-kaiserslautern",
+      "event_name": "Arminia Bielefeld vs Kaiserslautern",
+      "competition": {
+        "id": "2-bundesliga",
+        "name": "2. Bundesliga",
+        "country": "Germany",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T17:30:00Z",
+      "start_time_pkt": "2026-12-11T22:30:00+05:00",
+      "start_timestamp": 1797010200,
+      "display_date": "2026-12-11",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Arminia Bielefeld",
+        "slug": "arminia-bielefeld",
+        "espn_id": "2506",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2506.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Arminia Bielefeld",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Kaiserslautern",
+        "slug": "kaiserslautern",
+        "espn_id": "130",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/130.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Kaiserslautern",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/2-bundesliga-2026-12-11-1730-arminia-bielefeld-kaiserslautern.png"
+    },
+    {
+      "event_id": "saudi-pro-league-2026-12-11-1730-al-ittihad-al-ahli",
+      "event_name": "Al Ittihad vs Al Ahli",
+      "competition": {
+        "id": "saudi-pro-league",
+        "name": "Saudi Pro League",
+        "country": "Saudi Arabia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T17:30:00Z",
+      "start_time_pkt": "2026-12-11T22:30:00+05:00",
+      "start_timestamp": 1797010200,
+      "display_date": "2026-12-11",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al Ittihad",
+        "slug": "al-ittihad",
+        "espn_id": "2276",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Ittihad",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Al Ahli",
+        "slug": "al-ahli",
+        "espn_id": "8346",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Ahli",
           "is_fallback": false
         }
       },
@@ -1908,1016 +1740,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-10-1730-al-diriyah-al-fayha.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-11-1730-al-ittihad-al-ahli.png"
     },
     {
-      "event_id": "conference-league-2026-12-10-1745-f-c-kbenhavn-fc-lugano",
-      "event_name": "F.C. København vs FC Lugano",
+      "event_id": "club-friendlies-2026-12-11-1800-asa-falcon",
+      "event_name": "ASA vs Falcon",
       "competition": {
-        "id": "conference-league",
-        "name": "UEFA Conference League",
-        "country": "Europe",
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
+      "source_date": "2026-12-11",
+      "match_date": "2026-12-11",
+      "match_date_utc": "2026-12-11",
+      "match_date_pkt": "2026-12-11",
+      "start_time_utc": "2026-12-11T18:00:00Z",
+      "start_time_pkt": "2026-12-11T23:00:00+05:00",
+      "start_timestamp": 1797012000,
+      "display_date": "2026-12-11",
+      "display_time": "11:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "F.C. København",
-        "slug": "f-c-kbenhavn",
-        "espn_id": "909",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
+        "name": "ASA",
+        "slug": "asa",
+        "espn_id": "6196",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6196.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "F.C. København",
+          "matched_name": "ASA",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "FC Lugano",
-        "slug": "fc-lugano",
-        "espn_id": "7672",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
+        "name": "Falcon",
+        "slug": "falcon",
+        "espn_id": "21867",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/falcon.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "FC Lugano",
-          "is_fallback": false
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-1745-f-c-kbenhavn-fc-lugano.png"
-    },
-    {
-      "event_id": "conference-league-2026-12-10-1745-getafe-inter-d-escaldes",
-      "event_name": "Getafe vs Inter D'Escaldes",
-      "competition": {
-        "id": "conference-league",
-        "name": "UEFA Conference League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Getafe",
-        "slug": "getafe",
-        "espn_id": "2922",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Getafe",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Inter D'Escaldes",
-        "slug": "inter-d-escaldes",
-        "espn_id": "20703",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Inter D'Escaldes",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-1745-getafe-inter-d-escaldes.png"
-    },
-    {
-      "event_id": "conference-league-2026-12-10-1745-iberia-1999-red-star-belgrade",
-      "event_name": "Iberia 1999 vs Red Star Belgrade",
-      "competition": {
-        "id": "conference-league",
-        "name": "UEFA Conference League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Iberia 1999",
-        "slug": "iberia-1999",
-        "espn_id": "20025",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Iberia 1999",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Red Star Belgrade",
-        "slug": "red-star-belgrade",
-        "espn_id": "2290",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Red Star Belgrade",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-1745-iberia-1999-red-star-belgrade.png"
-    },
-    {
-      "event_id": "conference-league-2026-12-10-1745-kups-kuopio-cska-sofia",
-      "event_name": "KuPS Kuopio vs CSKA Sofia",
-      "competition": {
-        "id": "conference-league",
-        "name": "UEFA Conference League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "KuPS Kuopio",
-        "slug": "kups-kuopio",
-        "espn_id": "8169",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "KuPS Kuopio",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "CSKA Sofia",
-        "slug": "cska-sofia",
-        "espn_id": "10834",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "CSKA Sofia",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-1745-kups-kuopio-cska-sofia.png"
-    },
-    {
-      "event_id": "conference-league-2026-12-10-1745-lincoln-red-imps-fc-midtjylland",
-      "event_name": "Lincoln Red Imps vs FC Midtjylland",
-      "competition": {
-        "id": "conference-league",
-        "name": "UEFA Conference League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Lincoln Red Imps",
-        "slug": "lincoln-red-imps",
-        "espn_id": "17856",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Lincoln Red Imps",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "FC Midtjylland",
-        "slug": "fc-midtjylland",
-        "espn_id": "572",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "FC Midtjylland",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-1745-lincoln-red-imps-fc-midtjylland.png"
-    },
-    {
-      "event_id": "conference-league-2026-12-10-1745-riga-fc-atalanta",
-      "event_name": "Riga FC vs Atalanta",
-      "competition": {
-        "id": "conference-league",
-        "name": "UEFA Conference League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Riga FC",
-        "slug": "riga-fc",
-        "espn_id": "19246",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Riga FC",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Atalanta",
-        "slug": "atalanta",
-        "espn_id": "105",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Atalanta",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-1745-riga-fc-atalanta.png"
-    },
-    {
-      "event_id": "conference-league-2026-12-10-1745-sc-freiburg-panathinaikos",
-      "event_name": "SC Freiburg vs Panathinaikos",
-      "competition": {
-        "id": "conference-league",
-        "name": "UEFA Conference League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "SC Freiburg",
-        "slug": "sc-freiburg",
-        "espn_id": "126",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "SC Freiburg",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Panathinaikos",
-        "slug": "panathinaikos",
-        "espn_id": "443",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Panathinaikos",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-1745-sc-freiburg-panathinaikos.png"
-    },
-    {
-      "event_id": "conference-league-2026-12-10-1745-sk-brann-braga",
-      "event_name": "SK Brann vs Braga",
-      "competition": {
-        "id": "conference-league",
-        "name": "UEFA Conference League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "SK Brann",
-        "slug": "sk-brann",
-        "espn_id": "620",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "SK Brann",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Braga",
-        "slug": "braga",
-        "espn_id": "2994",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Braga",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-1745-sk-brann-braga.png"
-    },
-    {
-      "event_id": "conference-league-2026-12-10-1745-trabzonspor-jablonec",
-      "event_name": "Trabzonspor vs Jablonec",
-      "competition": {
-        "id": "conference-league",
-        "name": "UEFA Conference League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Trabzonspor",
-        "slug": "trabzonspor",
-        "espn_id": "997",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Trabzonspor",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Jablonec",
-        "slug": "jablonec",
-        "espn_id": "7922",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Jablonec",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-10-1745-trabzonspor-jablonec.png"
-    },
-    {
-      "event_id": "europa-league-2026-12-10-1745-az-alkmaar-sk-sturm-graz",
-      "event_name": "AZ Alkmaar vs SK Sturm Graz",
-      "competition": {
-        "id": "europa-league",
-        "name": "UEFA Europa League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "AZ Alkmaar",
-        "slug": "az-alkmaar",
-        "espn_id": "140",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "AZ Alkmaar",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "SK Sturm Graz",
-        "slug": "sk-sturm-graz",
-        "espn_id": "3746",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "SK Sturm Graz",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-1745-az-alkmaar-sk-sturm-graz.png"
-    },
-    {
-      "event_id": "europa-league-2026-12-10-1745-anderlecht-tsg-hoffenheim",
-      "event_name": "Anderlecht vs TSG Hoffenheim",
-      "competition": {
-        "id": "europa-league",
-        "name": "UEFA Europa League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Anderlecht",
-        "slug": "anderlecht",
-        "espn_id": "441",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Anderlecht",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "TSG Hoffenheim",
-        "slug": "tsg-hoffenheim",
-        "espn_id": "7911",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "TSG Hoffenheim",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-1745-anderlecht-tsg-hoffenheim.png"
-    },
-    {
-      "event_id": "europa-league-2026-12-10-1745-ararat-armenia-nec-nijmegen",
-      "event_name": "Ararat-Armenia vs NEC Nijmegen",
-      "competition": {
-        "id": "europa-league",
-        "name": "UEFA Europa League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Ararat-Armenia",
-        "slug": "ararat-armenia",
-        "espn_id": "20024",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Ararat-Armenia",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "NEC Nijmegen",
-        "slug": "nec-nijmegen",
-        "espn_id": "147",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "NEC Nijmegen",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-1745-ararat-armenia-nec-nijmegen.png"
-    },
-    {
-      "event_id": "europa-league-2026-12-10-1745-hapoel-be-er-juventus",
-      "event_name": "Hapoel Be'er vs Juventus",
-      "competition": {
-        "id": "europa-league",
-        "name": "UEFA Europa League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Hapoel Be'er",
-        "slug": "hapoel-be-er",
-        "espn_id": "13083",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Hapoel Be'er",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Juventus",
-        "slug": "juventus",
-        "espn_id": "111",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Juventus",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-1745-hapoel-be-er-juventus.png"
-    },
-    {
-      "event_id": "europa-league-2026-12-10-1745-jagiellonia-bialystok-crystal-palace",
-      "event_name": "Jagiellonia Bialystok vs Crystal Palace",
-      "competition": {
-        "id": "europa-league",
-        "name": "UEFA Europa League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Jagiellonia Bialystok",
-        "slug": "jagiellonia-bialystok",
-        "espn_id": "11505",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Jagiellonia Bialystok",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Crystal Palace",
-        "slug": "crystal-palace",
-        "espn_id": "384",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Crystal Palace",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-1745-jagiellonia-bialystok-crystal-palace.png"
-    },
-    {
-      "event_id": "europa-league-2026-12-10-1745-marseille-celta-vigo",
-      "event_name": "Marseille vs Celta Vigo",
-      "competition": {
-        "id": "europa-league",
-        "name": "UEFA Europa League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Marseille",
-        "slug": "marseille",
-        "espn_id": "176",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Marseille",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Celta Vigo",
-        "slug": "celta-vigo",
-        "espn_id": "85",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Celta Vigo",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-1745-marseille-celta-vigo.png"
-    },
-    {
-      "event_id": "europa-league-2026-12-10-1745-nk-celje-olympiacos",
-      "event_name": "NK Celje vs Olympiacos",
-      "competition": {
-        "id": "europa-league",
-        "name": "UEFA Europa League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "NK Celje",
-        "slug": "nk-celje",
-        "espn_id": "3362",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "NK Celje",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Olympiacos",
-        "slug": "olympiacos",
-        "espn_id": "435",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Olympiacos",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-1745-nk-celje-olympiacos.png"
-    },
-    {
-      "event_id": "europa-league-2026-12-10-1745-omonia-nicosia-celtic",
-      "event_name": "Omonia Nicosia vs Celtic",
-      "competition": {
-        "id": "europa-league",
-        "name": "UEFA Europa League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Omonia Nicosia",
-        "slug": "omonia-nicosia",
-        "espn_id": "617",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Omonia Nicosia",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Celtic",
-        "slug": "celtic",
-        "espn_id": "256",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Celtic",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-1745-omonia-nicosia-celtic.png"
-    },
-    {
-      "event_id": "europa-league-2026-12-10-1745-stade-rennais-dinamo-zagreb",
-      "event_name": "Stade Rennais vs Dinamo Zagreb",
-      "competition": {
-        "id": "europa-league",
-        "name": "UEFA Europa League",
-        "country": "Europe",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-10",
-      "match_date": "2026-12-10",
-      "match_date_utc": "2026-12-10",
-      "match_date_pkt": "2026-12-10",
-      "start_time_utc": "2026-12-10T17:45:00Z",
-      "start_time_pkt": "2026-12-10T22:45:00+05:00",
-      "start_timestamp": 1796924700,
-      "display_date": "2026-12-10",
-      "display_time": "10:45 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Stade Rennais",
-        "slug": "stade-rennais",
-        "espn_id": "169",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Stade Rennais",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Dinamo Zagreb",
-        "slug": "dinamo-zagreb",
-        "espn_id": "597",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Dinamo Zagreb",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-09T11:51:20.195810+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/europa-league-2026-12-10-1745-stade-rennais-dinamo-zagreb.png"
+      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-11-1800-asa-falcon.png"
     }
   ]
 }

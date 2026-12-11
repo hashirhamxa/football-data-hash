@@ -7,10 +7,179 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-10T17:51:26.583292+00:00",
+  "generated_at": "2026-12-11T21:16:41.526061+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-10",
-  "target_day_name": "Thursday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-12",
+  "target_day_name": "Saturday",
+  "total_events": 3,
+  "events": [
+    {
+      "event_id": "club-friendlies-2026-12-12-1100-fc-lahti-fc-reipas-lahti",
+      "event_name": "FC Lahti vs FC Reipas Lahti",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T11:00:00Z",
+      "start_time_pkt": "2026-12-12T16:00:00+05:00",
+      "start_timestamp": 1797073200,
+      "display_date": "2026-12-12",
+      "display_time": "04:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "FC Lahti",
+        "slug": "fc-lahti",
+        "espn_id": "3885",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3885.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC Lahti",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "FC Reipas Lahti",
+        "slug": "fc-reipas-lahti",
+        "espn_id": "132616",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/fc-reipas-lahti.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-12-1100-fc-lahti-fc-reipas-lahti.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-12-1300-jippo-kups-akatemia",
+      "event_name": "Jippo vs KuPS Akatemia",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T13:00:00Z",
+      "start_time_pkt": "2026-12-12T18:00:00+05:00",
+      "start_timestamp": 1797080400,
+      "display_date": "2026-12-12",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Jippo",
+        "slug": "jippo",
+        "espn_id": "134014",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/jippo.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "KuPS Akatemia",
+        "slug": "kups-akatemia",
+        "espn_id": "133334",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/kups-akatemia.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-12-1300-jippo-kups-akatemia.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-12-1800-se-gama-rio-verde-ec",
+      "event_name": "SE Gama vs Rio Verde EC",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T18:00:00Z",
+      "start_time_pkt": "2026-12-12T23:00:00+05:00",
+      "start_timestamp": 1797098400,
+      "display_date": "2026-12-12",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "SE Gama",
+        "slug": "se-gama",
+        "espn_id": "6277",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/se-gama.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Rio Verde EC",
+        "slug": "rio-verde-ec",
+        "espn_id": "134213",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/rio-verde-ec.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-12-1800-se-gama-rio-verde-ec.png"
+    }
+  ]
 }

@@ -7,10 +7,123 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-10T17:51:26.504986+00:00",
+  "generated_at": "2026-12-11T21:16:41.406737+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-10",
-  "target_day_name": "Thursday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-12",
+  "target_day_name": "Saturday",
+  "total_events": 2,
+  "events": [
+    {
+      "event_id": "ligue-2-2026-12-12-1300-pau-saint-etienne",
+      "event_name": "Pau vs Saint-Étienne",
+      "competition": {
+        "id": "ligue-2",
+        "name": "French Ligue 2",
+        "country": "France",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/96.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T13:00:00Z",
+      "start_time_pkt": "2026-12-12T18:00:00+05:00",
+      "start_timestamp": 1797080400,
+      "display_date": "2026-12-12",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Pau",
+        "slug": "pau",
+        "espn_id": "10678",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/10678.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Pau",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Saint-Étienne",
+        "slug": "saint-etienne",
+        "espn_id": "178",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Saint-Étienne",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2026-12-12-1300-pau-saint-etienne.png"
+    },
+    {
+      "event_id": "ligue-2-2026-12-12-1300-red-star-fc-93-grenoble",
+      "event_name": "Red Star FC 93 vs Grenoble",
+      "competition": {
+        "id": "ligue-2",
+        "name": "French Ligue 2",
+        "country": "France",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/96.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T13:00:00Z",
+      "start_time_pkt": "2026-12-12T18:00:00+05:00",
+      "start_timestamp": 1797080400,
+      "display_date": "2026-12-12",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Red Star FC 93",
+        "slug": "red-star-fc-93",
+        "espn_id": "11884",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Red Star FC 93",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Grenoble",
+        "slug": "grenoble",
+        "espn_id": "6994",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6994.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Grenoble",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2026-12-12-1300-red-star-fc-93-grenoble.png"
+    }
+  ]
 }

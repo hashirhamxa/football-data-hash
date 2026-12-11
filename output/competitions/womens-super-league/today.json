@@ -7,10 +7,67 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-10T17:51:26.451385+00:00",
+  "generated_at": "2026-12-11T21:16:41.317687+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-10",
-  "target_day_name": "Thursday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-12",
+  "target_day_name": "Saturday",
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "womens-super-league-2026-12-12-1245-chelsea-london-city-lionesses",
+      "event_name": "Chelsea vs London City Lionesses",
+      "competition": {
+        "id": "womens-super-league",
+        "name": "English Women's Super League",
+        "country": "England",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2314.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T12:45:00Z",
+      "start_time_pkt": "2026-12-12T17:45:00+05:00",
+      "start_timestamp": 1797079500,
+      "display_date": "2026-12-12",
+      "display_time": "05:45 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Chelsea",
+        "slug": "chelsea",
+        "espn_id": "19970",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Chelsea",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "London City Lionesses",
+        "slug": "london-city-lionesses",
+        "espn_id": "21053",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21053.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "London City Lionesses",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/womens-super-league-2026-12-12-1245-chelsea-london-city-lionesses.png"
+    }
+  ]
 }

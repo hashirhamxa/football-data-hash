@@ -7,10 +7,179 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-10T17:51:26.490085+00:00",
+  "generated_at": "2026-12-11T21:16:41.380461+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-10",
-  "target_day_name": "Thursday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-12",
+  "target_day_name": "Saturday",
+  "total_events": 3,
+  "events": [
+    {
+      "event_id": "turkish-super-lig-2026-12-12-1030-erzurum-bb-kasimpasa",
+      "event_name": "Erzurum BB vs Kasimpasa",
+      "competition": {
+        "id": "turkish-super-lig",
+        "name": "Turkish Super Lig",
+        "country": "Turkey",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T10:30:00Z",
+      "start_time_pkt": "2026-12-12T15:30:00+05:00",
+      "start_timestamp": 1797071400,
+      "display_date": "2026-12-12",
+      "display_time": "03:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Erzurum BB",
+        "slug": "erzurum-bb",
+        "espn_id": "19267",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Erzurum BB",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Kasimpasa",
+        "slug": "kasimpasa",
+        "espn_id": "6870",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Kasimpasa",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-12-1030-erzurum-bb-kasimpasa.png"
+    },
+    {
+      "event_id": "turkish-super-lig-2026-12-12-1300-alanyaspor-samsunspor",
+      "event_name": "Alanyaspor vs Samsunspor",
+      "competition": {
+        "id": "turkish-super-lig",
+        "name": "Turkish Super Lig",
+        "country": "Turkey",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T13:00:00Z",
+      "start_time_pkt": "2026-12-12T18:00:00+05:00",
+      "start_timestamp": 1797080400,
+      "display_date": "2026-12-12",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Alanyaspor",
+        "slug": "alanyaspor",
+        "espn_id": "9078",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Alanyaspor",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Samsunspor",
+        "slug": "samsunspor",
+        "espn_id": "11429",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Samsunspor",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-12-1300-alanyaspor-samsunspor.png"
+    },
+    {
+      "event_id": "turkish-super-lig-2026-12-12-1600-eyupspor-galatasaray",
+      "event_name": "Eyupspor vs Galatasaray",
+      "competition": {
+        "id": "turkish-super-lig",
+        "name": "Turkish Super Lig",
+        "country": "Turkey",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T16:00:00Z",
+      "start_time_pkt": "2026-12-12T21:00:00+05:00",
+      "start_timestamp": 1797091200,
+      "display_date": "2026-12-12",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Eyupspor",
+        "slug": "eyupspor",
+        "espn_id": "20729",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Eyupspor",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Galatasaray",
+        "slug": "galatasaray",
+        "espn_id": "432",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Galatasaray",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-12-1600-eyupspor-galatasaray.png"
+    }
+  ]
 }

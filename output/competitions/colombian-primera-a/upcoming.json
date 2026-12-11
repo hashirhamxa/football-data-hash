@@ -7,8 +7,65 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-10T17:51:26.497721+00:00",
+  "generated_at": "2026-12-11T21:16:41.394476+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 0,
-  "events": []
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "colombian-primera-a-2026-12-13-2330-independiente-santa-fe-atletico-bucaramanga",
+      "event_name": "Independiente Santa Fe vs Atlético Bucaramanga",
+      "competition": {
+        "id": "colombian-primera-a",
+        "name": "Colombian Primera A",
+        "country": "Colombia",
+        "round": "1st Leg",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1543.png"
+      },
+      "round": "1st Leg",
+      "source_date": "2026-12-13",
+      "match_date": "2026-12-13",
+      "match_date_utc": "2026-12-13",
+      "match_date_pkt": "2026-12-14",
+      "start_time_utc": "2026-12-13T23:30:00Z",
+      "start_time_pkt": "2026-12-14T04:30:00+05:00",
+      "start_timestamp": 1797204600,
+      "display_date": "2026-12-14",
+      "display_time": "04:30 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Independiente Santa Fe",
+        "slug": "independiente-santa-fe",
+        "espn_id": "5488",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Independiente Santa Fe",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Atlético Bucaramanga",
+        "slug": "atletico-bucaramanga",
+        "espn_id": "6137",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Atlético Bucaramanga",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/colombian-primera-a-2026-12-13-2330-independiente-santa-fe-atletico-bucaramanga.png"
+    }
+  ]
 }

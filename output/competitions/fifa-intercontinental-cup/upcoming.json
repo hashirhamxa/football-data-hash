@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-10T17:51:26.638610+00:00",
+  "generated_at": "2026-12-11T21:16:41.606497+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 1,
+  "total_events": 2,
   "events": [
     {
       "event_id": "fifa-intercontinental-cup-2026-12-12-1700-palmeiras-mamelodi-sundowns",
@@ -64,8 +64,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.intercontinental_cup/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-10T17:45:03.189305+00:00",
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-intercontinental-cup-2026-12-12-1700-palmeiras-mamelodi-sundowns.png"
+    },
+    {
+      "event_id": "fifa-intercontinental-cup-2026-12-16-1600-paris-saint-germain-tbd-away",
+      "event_name": "Paris Saint-Germain vs TBD Away",
+      "competition": {
+        "id": "fifa-intercontinental-cup",
+        "name": "FIFA Intercontinental Cup",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/4.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-16",
+      "match_date": "2026-12-16",
+      "match_date_utc": "2026-12-16",
+      "match_date_pkt": "2026-12-16",
+      "start_time_utc": "2026-12-16T16:00:00Z",
+      "start_time_pkt": "2026-12-16T21:00:00+05:00",
+      "start_timestamp": 1797436800,
+      "display_date": "2026-12-16",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Paris Saint-Germain",
+        "slug": "paris-saint-germain",
+        "espn_id": "160",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Paris Saint-Germain",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "TBD Away",
+        "slug": "tbd-away",
+        "espn_id": "131554",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/tbd-away.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.intercontinental_cup/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fifa-intercontinental-cup-2026-12-16-1600-paris-saint-germain-tbd-away.png"
     }
   ]
 }

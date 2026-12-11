@@ -7,10 +7,67 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-10T17:51:26.591749+00:00",
+  "generated_at": "2026-12-11T21:16:41.539251+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-10",
-  "target_day_name": "Thursday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-12",
+  "target_day_name": "Saturday",
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "liga-mx-women-2026-12-12-0100-pumas-unam-america",
+      "event_name": "Pumas UNAM vs América",
+      "competition": {
+        "id": "liga-mx-women",
+        "name": "Liga MX Femenil",
+        "country": "Mexico",
+        "round": "1st Leg",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "1st Leg",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-12",
+      "start_time_utc": "2026-12-12T01:00:00Z",
+      "start_time_pkt": "2026-12-12T06:00:00+05:00",
+      "start_timestamp": 1797037200,
+      "display_date": "2026-12-12",
+      "display_time": "06:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Pumas UNAM",
+        "slug": "pumas-unam",
+        "espn_id": "133981",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/133981.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Pumas UNAM",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "América",
+        "slug": "america",
+        "espn_id": "22415",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22415.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "América",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.w.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-mx-women-2026-12-12-0100-pumas-unam-america.png"
+    }
+  ]
 }

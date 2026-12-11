@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-10T17:51:26.533830+00:00",
+  "generated_at": "2026-12-11T21:16:41.453833+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-11",
-  "target_day_name": "Friday",
-  "total_events": 2,
+  "target_date_pkt": "2026-12-13",
+  "target_day_name": "Sunday",
+  "total_events": 1,
   "events": [
     {
-      "event_id": "a-league-women-2026-12-11-0550-adelaide-united-sydney-fc",
-      "event_name": "Adelaide United  vs Sydney FC ",
+      "event_id": "a-league-women-2026-12-13-0600-central-coast-mariners-brisbane-roar",
+      "event_name": "Central Coast Mariners vs Brisbane Roar",
       "competition": {
         "id": "a-league-women",
         "name": "Australian A-League Women",
@@ -25,38 +25,38 @@
         "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-11",
-      "match_date": "2026-12-11",
-      "match_date_utc": "2026-12-11",
-      "match_date_pkt": "2026-12-11",
-      "start_time_utc": "2026-12-11T05:50:00Z",
-      "start_time_pkt": "2026-12-11T10:50:00+05:00",
-      "start_timestamp": 1796968200,
-      "display_date": "2026-12-11",
-      "display_time": "10:50 AM",
+      "source_date": "2026-12-13",
+      "match_date": "2026-12-13",
+      "match_date_utc": "2026-12-13",
+      "match_date_pkt": "2026-12-13",
+      "start_time_utc": "2026-12-13T06:00:00Z",
+      "start_time_pkt": "2026-12-13T11:00:00+05:00",
+      "start_timestamp": 1797141600,
+      "display_date": "2026-12-13",
+      "display_time": "11:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Adelaide United ",
-        "slug": "adelaide-united",
-        "espn_id": "20286",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20286.png",
+        "name": "Central Coast Mariners",
+        "slug": "central-coast-mariners",
+        "espn_id": "21991",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/central-coast-mariners.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Adelaide United ",
-          "is_fallback": false
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
         }
       },
       "away_team": {
-        "name": "Sydney FC ",
-        "slug": "sydney-fc",
-        "espn_id": "20285",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20285.png",
+        "name": "Brisbane Roar",
+        "slug": "brisbane-roar",
+        "espn_id": "20281",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20281.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Sydney FC ",
+          "matched_name": "Brisbane Roar",
           "is_fallback": false
         }
       },
@@ -66,64 +66,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-10T17:45:03.189305+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-11-0550-adelaide-united-sydney-fc.png"
-    },
-    {
-      "event_id": "a-league-women-2026-12-11-0800-western-sydney-newcastle-jets",
-      "event_name": "Western Sydney  vs Newcastle Jets ",
-      "competition": {
-        "id": "a-league-women",
-        "name": "Australian A-League Women",
-        "country": "Australia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-11",
-      "match_date": "2026-12-11",
-      "match_date_utc": "2026-12-11",
-      "match_date_pkt": "2026-12-11",
-      "start_time_utc": "2026-12-11T08:00:00Z",
-      "start_time_pkt": "2026-12-11T13:00:00+05:00",
-      "start_timestamp": 1796976000,
-      "display_date": "2026-12-11",
-      "display_time": "01:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Western Sydney ",
-        "slug": "western-sydney",
-        "espn_id": "20283",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20283.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Western Sydney ",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Newcastle Jets ",
-        "slug": "newcastle-jets",
-        "espn_id": "20287",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20287.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Newcastle Jets ",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-10T17:45:03.189305+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-11-0800-western-sydney-newcastle-jets.png"
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-13-0600-central-coast-mariners-brisbane-roar.png"
     }
   ]
 }

@@ -7,10 +7,291 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-10T17:51:26.555432+00:00",
+  "generated_at": "2026-12-11T21:16:41.484237+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-11",
-  "target_day_name": "Friday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-13",
+  "target_day_name": "Sunday",
+  "total_events": 5,
+  "events": [
+    {
+      "event_id": "eredivisie-2026-12-12-2000-pec-zwolle-excelsior",
+      "event_name": "PEC Zwolle vs Excelsior",
+      "competition": {
+        "id": "eredivisie",
+        "name": "Dutch Eredivisie",
+        "country": "Netherlands",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-12",
+      "match_date": "2026-12-12",
+      "match_date_utc": "2026-12-12",
+      "match_date_pkt": "2026-12-13",
+      "start_time_utc": "2026-12-12T20:00:00Z",
+      "start_time_pkt": "2026-12-13T01:00:00+05:00",
+      "start_timestamp": 1797105600,
+      "display_date": "2026-12-13",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "PEC Zwolle",
+        "slug": "pec-zwolle",
+        "espn_id": "2565",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "PEC Zwolle",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Excelsior",
+        "slug": "excelsior",
+        "espn_id": "2566",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Excelsior",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eredivisie-2026-12-12-2000-pec-zwolle-excelsior.png"
+    },
+    {
+      "event_id": "eredivisie-2026-12-13-1115-psv-eindhoven-telstar",
+      "event_name": "PSV Eindhoven vs Telstar",
+      "competition": {
+        "id": "eredivisie",
+        "name": "Dutch Eredivisie",
+        "country": "Netherlands",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-13",
+      "match_date": "2026-12-13",
+      "match_date_utc": "2026-12-13",
+      "match_date_pkt": "2026-12-13",
+      "start_time_utc": "2026-12-13T11:15:00Z",
+      "start_time_pkt": "2026-12-13T16:15:00+05:00",
+      "start_timestamp": 1797160500,
+      "display_date": "2026-12-13",
+      "display_time": "04:15 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "PSV Eindhoven",
+        "slug": "psv-eindhoven",
+        "espn_id": "148",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "PSV Eindhoven",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Telstar",
+        "slug": "telstar",
+        "espn_id": "3735",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Telstar",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eredivisie-2026-12-13-1115-psv-eindhoven-telstar.png"
+    },
+    {
+      "event_id": "eredivisie-2026-12-13-1330-fc-groningen-feyenoord-rotterdam",
+      "event_name": "FC Groningen vs Feyenoord Rotterdam",
+      "competition": {
+        "id": "eredivisie",
+        "name": "Dutch Eredivisie",
+        "country": "Netherlands",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-13",
+      "match_date": "2026-12-13",
+      "match_date_utc": "2026-12-13",
+      "match_date_pkt": "2026-12-13",
+      "start_time_utc": "2026-12-13T13:30:00Z",
+      "start_time_pkt": "2026-12-13T18:30:00+05:00",
+      "start_timestamp": 1797168600,
+      "display_date": "2026-12-13",
+      "display_time": "06:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "FC Groningen",
+        "slug": "fc-groningen",
+        "espn_id": "145",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC Groningen",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Feyenoord Rotterdam",
+        "slug": "feyenoord-rotterdam",
+        "espn_id": "142",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Feyenoord Rotterdam",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eredivisie-2026-12-13-1330-fc-groningen-feyenoord-rotterdam.png"
+    },
+    {
+      "event_id": "eredivisie-2026-12-13-1330-willem-ii-ado-den-haag",
+      "event_name": "Willem II vs ADO Den Haag",
+      "competition": {
+        "id": "eredivisie",
+        "name": "Dutch Eredivisie",
+        "country": "Netherlands",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-13",
+      "match_date": "2026-12-13",
+      "match_date_utc": "2026-12-13",
+      "match_date_pkt": "2026-12-13",
+      "start_time_utc": "2026-12-13T13:30:00Z",
+      "start_time_pkt": "2026-12-13T18:30:00+05:00",
+      "start_timestamp": 1797168600,
+      "display_date": "2026-12-13",
+      "display_time": "06:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Willem II",
+        "slug": "willem-ii",
+        "espn_id": "156",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Willem II",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "ADO Den Haag",
+        "slug": "ado-den-haag",
+        "espn_id": "2726",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "ADO Den Haag",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eredivisie-2026-12-13-1330-willem-ii-ado-den-haag.png"
+    },
+    {
+      "event_id": "eredivisie-2026-12-13-1545-az-alkmaar-nec-nijmegen",
+      "event_name": "AZ Alkmaar vs NEC Nijmegen",
+      "competition": {
+        "id": "eredivisie",
+        "name": "Dutch Eredivisie",
+        "country": "Netherlands",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-13",
+      "match_date": "2026-12-13",
+      "match_date_utc": "2026-12-13",
+      "match_date_pkt": "2026-12-13",
+      "start_time_utc": "2026-12-13T15:45:00Z",
+      "start_time_pkt": "2026-12-13T20:45:00+05:00",
+      "start_timestamp": 1797176700,
+      "display_date": "2026-12-13",
+      "display_time": "08:45 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "AZ Alkmaar",
+        "slug": "az-alkmaar",
+        "espn_id": "140",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "AZ Alkmaar",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "NEC Nijmegen",
+        "slug": "nec-nijmegen",
+        "espn_id": "147",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "NEC Nijmegen",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-11T21:07:05.664820+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eredivisie-2026-12-13-1545-az-alkmaar-nec-nijmegen.png"
+    }
+  ]
 }

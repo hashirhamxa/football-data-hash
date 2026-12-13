@@ -7,13 +7,13 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-11T21:16:41.526061+00:00",
+  "generated_at": "2026-12-13T17:39:14.417394+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 4,
+  "total_events": 9,
   "events": [
     {
-      "event_id": "club-friendlies-2026-12-12-1100-fc-lahti-fc-reipas-lahti",
-      "event_name": "FC Lahti vs FC Reipas Lahti",
+      "event_id": "club-friendlies-2026-12-18-2000-caxias-do-sul-camboriu",
+      "event_name": "Caxias do Sul vs Camboriu",
       "competition": {
         "id": "club-friendlies",
         "name": "Club Friendly Games",
@@ -23,15 +23,71 @@
         "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-12",
-      "match_date": "2026-12-12",
-      "match_date_utc": "2026-12-12",
-      "match_date_pkt": "2026-12-12",
-      "start_time_utc": "2026-12-12T11:00:00Z",
-      "start_time_pkt": "2026-12-12T16:00:00+05:00",
-      "start_timestamp": 1797073200,
-      "display_date": "2026-12-12",
-      "display_time": "04:00 PM",
+      "source_date": "2026-12-18",
+      "match_date": "2026-12-18",
+      "match_date_utc": "2026-12-18",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-18T20:00:00Z",
+      "start_time_pkt": "2026-12-19T01:00:00+05:00",
+      "start_timestamp": 1797624000,
+      "display_date": "2026-12-19",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Caxias do Sul",
+        "slug": "caxias-do-sul",
+        "espn_id": "17131",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Caxias do Sul",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Camboriu",
+        "slug": "camboriu",
+        "espn_id": "21866",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/camboriu.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-18-2000-caxias-do-sul-camboriu.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-19-1215-fc-lahti-ktp",
+      "event_name": "FC Lahti vs KTP",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-19T12:15:00Z",
+      "start_time_pkt": "2026-12-19T17:15:00+05:00",
+      "start_timestamp": 1797682500,
+      "display_date": "2026-12-19",
+      "display_time": "05:15 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
@@ -47,10 +103,10 @@
         }
       },
       "away_team": {
-        "name": "FC Reipas Lahti",
-        "slug": "fc-reipas-lahti",
-        "espn_id": "132616",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/fc-reipas-lahti.png",
+        "name": "KTP",
+        "slug": "ktp",
+        "espn_id": "133828",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/ktp.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -64,12 +120,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-11T21:07:05.664820+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-12-1100-fc-lahti-fc-reipas-lahti.png"
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-1215-fc-lahti-ktp.png"
     },
     {
-      "event_id": "club-friendlies-2026-12-12-1300-jippo-kups-akatemia",
-      "event_name": "Jippo vs KuPS Akatemia",
+      "event_id": "club-friendlies-2026-12-19-1300-jippo-mikkelin-palloilijat",
+      "event_name": "Jippo vs Mikkelin Palloilijat",
       "competition": {
         "id": "club-friendlies",
         "name": "Club Friendly Games",
@@ -79,14 +135,14 @@
         "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-12",
-      "match_date": "2026-12-12",
-      "match_date_utc": "2026-12-12",
-      "match_date_pkt": "2026-12-12",
-      "start_time_utc": "2026-12-12T13:00:00Z",
-      "start_time_pkt": "2026-12-12T18:00:00+05:00",
-      "start_timestamp": 1797080400,
-      "display_date": "2026-12-12",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-19T13:00:00Z",
+      "start_time_pkt": "2026-12-19T18:00:00+05:00",
+      "start_timestamp": 1797685200,
+      "display_date": "2026-12-19",
       "display_time": "06:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
@@ -103,10 +159,10 @@
         }
       },
       "away_team": {
-        "name": "KuPS Akatemia",
-        "slug": "kups-akatemia",
-        "espn_id": "133334",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/kups-akatemia.png",
+        "name": "Mikkelin Palloilijat",
+        "slug": "mikkelin-palloilijat",
+        "espn_id": "132556",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/mikkelin-palloilijat.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -120,12 +176,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-11T21:07:05.664820+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-12-1300-jippo-kups-akatemia.png"
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-1300-jippo-mikkelin-palloilijat.png"
     },
     {
-      "event_id": "club-friendlies-2026-12-12-1800-se-gama-rio-verde-ec",
-      "event_name": "SE Gama vs Rio Verde EC",
+      "event_id": "club-friendlies-2026-12-19-1800-se-gama-urt",
+      "event_name": "SE Gama vs URT",
       "competition": {
         "id": "club-friendlies",
         "name": "Club Friendly Games",
@@ -135,14 +191,14 @@
         "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-12",
-      "match_date": "2026-12-12",
-      "match_date_utc": "2026-12-12",
-      "match_date_pkt": "2026-12-12",
-      "start_time_utc": "2026-12-12T18:00:00Z",
-      "start_time_pkt": "2026-12-12T23:00:00+05:00",
-      "start_timestamp": 1797098400,
-      "display_date": "2026-12-12",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-19T18:00:00Z",
+      "start_time_pkt": "2026-12-19T23:00:00+05:00",
+      "start_timestamp": 1797703200,
+      "display_date": "2026-12-19",
       "display_time": "11:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
@@ -159,15 +215,15 @@
         }
       },
       "away_team": {
-        "name": "Rio Verde EC",
-        "slug": "rio-verde-ec",
-        "espn_id": "134213",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/rio-verde-ec.png",
+        "name": "URT",
+        "slug": "urt",
+        "espn_id": "18399",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18399.png",
         "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "URT",
+          "is_fallback": false
         }
       },
       "data_source": {
@@ -176,12 +232,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-11T21:07:05.664820+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-12-1800-se-gama-rio-verde-ec.png"
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-1800-se-gama-urt.png"
     },
     {
-      "event_id": "club-friendlies-2026-12-13-1245-tampere-united-fc-haka",
-      "event_name": "Tampere United vs FC Haka",
+      "event_id": "club-friendlies-2026-12-19-1815-sc-penedense-crb",
+      "event_name": "SC Penedense vs CRB",
       "competition": {
         "id": "club-friendlies",
         "name": "Club Friendly Games",
@@ -191,22 +247,22 @@
         "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-13",
-      "match_date": "2026-12-13",
-      "match_date_utc": "2026-12-13",
-      "match_date_pkt": "2026-12-13",
-      "start_time_utc": "2026-12-13T12:45:00Z",
-      "start_time_pkt": "2026-12-13T17:45:00+05:00",
-      "start_timestamp": 1797165900,
-      "display_date": "2026-12-13",
-      "display_time": "05:45 PM",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-19T18:15:00Z",
+      "start_time_pkt": "2026-12-19T23:15:00+05:00",
+      "start_timestamp": 1797704100,
+      "display_date": "2026-12-19",
+      "display_time": "11:15 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Tampere United",
-        "slug": "tampere-united",
-        "espn_id": "2508",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/tampere-united.png",
+        "name": "SC Penedense",
+        "slug": "sc-penedense",
+        "espn_id": "131686",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/sc-penedense.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -215,10 +271,66 @@
         }
       },
       "away_team": {
-        "name": "FC Haka",
-        "slug": "fc-haka",
-        "espn_id": "487",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/fc-haka.png",
+        "name": "CRB",
+        "slug": "crb",
+        "espn_id": "9970",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9970.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "CRB",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-1815-sc-penedense-crb.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-19-1830-botafogo-pb-atletico-pernambucano",
+      "event_name": "Botafogo PB vs Atlético Pernambucano",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-19T18:30:00Z",
+      "start_time_pkt": "2026-12-19T23:30:00+05:00",
+      "start_timestamp": 1797705000,
+      "display_date": "2026-12-19",
+      "display_time": "11:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Botafogo PB",
+        "slug": "botafogo-pb",
+        "espn_id": "17317",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17317.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Botafogo PB",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Atlético Pernambucano",
+        "slug": "atletico-pernambucano",
+        "espn_id": "134206",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/atletico-pernambucano.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -232,8 +344,176 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-11T21:07:05.664820+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-13-1245-tampere-united-fc-haka.png"
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-1830-botafogo-pb-atletico-pernambucano.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-19-2000-abc-retro",
+      "event_name": "ABC vs Retró",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-19T20:00:00Z",
+      "start_time_pkt": "2026-12-20T01:00:00+05:00",
+      "start_timestamp": 1797710400,
+      "display_date": "2026-12-20",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "ABC",
+        "slug": "abc",
+        "espn_id": "9965",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9965.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "ABC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Retró",
+        "slug": "retro",
+        "espn_id": "20896",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/retro.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-2000-abc-retro.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-19-2000-asa-academica-vitoria",
+      "event_name": "ASA vs Academica Vitória",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-19T20:00:00Z",
+      "start_time_pkt": "2026-12-20T01:00:00+05:00",
+      "start_timestamp": 1797710400,
+      "display_date": "2026-12-20",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "ASA",
+        "slug": "asa",
+        "espn_id": "6196",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6196.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "ASA",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Academica Vitória",
+        "slug": "academica-vitoria",
+        "espn_id": "134205",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/academica-vitoria.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-2000-asa-academica-vitoria.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-19-2000-democrata-sl-america-mineiro",
+      "event_name": "Democrata SL vs América Mineiro",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-19T20:00:00Z",
+      "start_time_pkt": "2026-12-20T01:00:00+05:00",
+      "start_timestamp": 1797710400,
+      "display_date": "2026-12-20",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Democrata SL",
+        "slug": "democrata-sl",
+        "espn_id": "21776",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/democrata-sl.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "América Mineiro",
+        "slug": "america-mineiro",
+        "espn_id": "6154",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6154.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "América Mineiro",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-2000-democrata-sl-america-mineiro.png"
     }
   ]
 }

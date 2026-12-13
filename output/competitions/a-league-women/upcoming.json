@@ -7,13 +7,13 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-11T21:16:41.453833+00:00",
+  "generated_at": "2026-12-13T17:39:14.339597+00:00",
   "feed_type": "upcoming_30_days",
   "total_events": 3,
   "events": [
     {
-      "event_id": "a-league-women-2026-12-12-0600-canberra-united-wellington-phoenix",
-      "event_name": "Canberra United  vs Wellington Phoenix",
+      "event_id": "a-league-women-2026-12-19-0555-melbourne-city-melbourne-victory",
+      "event_name": "Melbourne City vs Melbourne Victory ",
       "competition": {
         "id": "a-league-women",
         "name": "Australian A-League Women",
@@ -23,14 +23,70 @@
         "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-12",
-      "match_date": "2026-12-12",
-      "match_date_utc": "2026-12-12",
-      "match_date_pkt": "2026-12-12",
-      "start_time_utc": "2026-12-12T06:00:00Z",
-      "start_time_pkt": "2026-12-12T11:00:00+05:00",
-      "start_timestamp": 1797055200,
-      "display_date": "2026-12-12",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-19T05:55:00Z",
+      "start_time_pkt": "2026-12-19T10:55:00+05:00",
+      "start_timestamp": 1797659700,
+      "display_date": "2026-12-19",
+      "display_time": "10:55 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Melbourne City",
+        "slug": "melbourne-city",
+        "espn_id": "20280",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20280.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Melbourne City",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Melbourne Victory ",
+        "slug": "melbourne-victory",
+        "espn_id": "20284",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20284.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Melbourne Victory ",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-19-0555-melbourne-city-melbourne-victory.png"
+    },
+    {
+      "event_id": "a-league-women-2026-12-19-0600-canberra-united-newcastle-jets",
+      "event_name": "Canberra United  vs Newcastle Jets ",
+      "competition": {
+        "id": "a-league-women",
+        "name": "Australian A-League Women",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-19T06:00:00Z",
+      "start_time_pkt": "2026-12-19T11:00:00+05:00",
+      "start_timestamp": 1797660000,
+      "display_date": "2026-12-19",
       "display_time": "11:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
@@ -47,14 +103,14 @@
         }
       },
       "away_team": {
-        "name": "Wellington Phoenix",
-        "slug": "wellington-phoenix",
-        "espn_id": "21133",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21133.png",
+        "name": "Newcastle Jets ",
+        "slug": "newcastle-jets",
+        "espn_id": "20287",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20287.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Wellington Phoenix",
+          "matched_name": "Newcastle Jets ",
           "is_fallback": false
         }
       },
@@ -64,12 +120,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-11T21:07:05.664820+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-12-0600-canberra-united-wellington-phoenix.png"
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-19-0600-canberra-united-newcastle-jets.png"
     },
     {
-      "event_id": "a-league-women-2026-12-12-0900-perth-glory-melbourne-city",
-      "event_name": "Perth Glory vs Melbourne City",
+      "event_id": "a-league-women-2026-12-19-0900-perth-glory-western-sydney",
+      "event_name": "Perth Glory vs Western Sydney ",
       "competition": {
         "id": "a-league-women",
         "name": "Australian A-League Women",
@@ -79,14 +135,14 @@
         "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-12",
-      "match_date": "2026-12-12",
-      "match_date_utc": "2026-12-12",
-      "match_date_pkt": "2026-12-12",
-      "start_time_utc": "2026-12-12T09:00:00Z",
-      "start_time_pkt": "2026-12-12T14:00:00+05:00",
-      "start_timestamp": 1797066000,
-      "display_date": "2026-12-12",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-19T09:00:00Z",
+      "start_time_pkt": "2026-12-19T14:00:00+05:00",
+      "start_timestamp": 1797670800,
+      "display_date": "2026-12-19",
       "display_time": "02:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
@@ -103,14 +159,14 @@
         }
       },
       "away_team": {
-        "name": "Melbourne City",
-        "slug": "melbourne-city",
-        "espn_id": "20280",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20280.png",
+        "name": "Western Sydney ",
+        "slug": "western-sydney",
+        "espn_id": "20283",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20283.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Melbourne City",
+          "matched_name": "Western Sydney ",
           "is_fallback": false
         }
       },
@@ -120,64 +176,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-11T21:07:05.664820+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-12-0900-perth-glory-melbourne-city.png"
-    },
-    {
-      "event_id": "a-league-women-2026-12-13-0600-central-coast-mariners-brisbane-roar",
-      "event_name": "Central Coast Mariners vs Brisbane Roar",
-      "competition": {
-        "id": "a-league-women",
-        "name": "Australian A-League Women",
-        "country": "Australia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-13",
-      "match_date": "2026-12-13",
-      "match_date_utc": "2026-12-13",
-      "match_date_pkt": "2026-12-13",
-      "start_time_utc": "2026-12-13T06:00:00Z",
-      "start_time_pkt": "2026-12-13T11:00:00+05:00",
-      "start_timestamp": 1797141600,
-      "display_date": "2026-12-13",
-      "display_time": "11:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Central Coast Mariners",
-        "slug": "central-coast-mariners",
-        "espn_id": "21991",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/central-coast-mariners.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "Brisbane Roar",
-        "slug": "brisbane-roar",
-        "espn_id": "20281",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20281.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Brisbane Roar",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-11T21:07:05.664820+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-13-0600-central-coast-mariners-brisbane-roar.png"
+      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-19-0900-perth-glory-western-sydney.png"
     }
   ]
 }

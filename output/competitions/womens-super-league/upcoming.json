@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-13T17:39:14.182658+00:00",
+  "generated_at": "2026-12-14T11:03:03.386140+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 2,
+  "total_events": 4,
   "events": [
     {
       "event_id": "womens-super-league-2026-12-19-1245-aston-villa-london-city-lionesses",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "last_updated": "2026-12-14T10:54:47.848521+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/womens-super-league-2026-12-19-1245-aston-villa-london-city-lionesses.png"
     },
     {
@@ -120,8 +120,120 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-13T17:26:54.018356+00:00",
+      "last_updated": "2026-12-14T10:54:47.848521+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/womens-super-league-2026-12-19-1245-brighton-hove-albion-chelsea.png"
+    },
+    {
+      "event_id": "womens-super-league-2026-12-20-1200-charlton-athletic-arsenal",
+      "event_name": "Charlton Athletic vs Arsenal",
+      "competition": {
+        "id": "womens-super-league",
+        "name": "English Women's Super League",
+        "country": "England",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2314.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-20",
+      "match_date": "2026-12-20",
+      "match_date_utc": "2026-12-20",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-20T12:00:00Z",
+      "start_time_pkt": "2026-12-20T17:00:00+05:00",
+      "start_timestamp": 1797768000,
+      "display_date": "2026-12-20",
+      "display_time": "05:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Charlton Athletic",
+        "slug": "charlton-athletic",
+        "espn_id": "21035",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21035.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Charlton Athletic",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Arsenal",
+        "slug": "arsenal",
+        "espn_id": "19973",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Arsenal",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/womens-super-league-2026-12-20-1200-charlton-athletic-arsenal.png"
+    },
+    {
+      "event_id": "womens-super-league-2026-12-20-1200-manchester-city-everton",
+      "event_name": "Manchester City vs Everton",
+      "competition": {
+        "id": "womens-super-league",
+        "name": "English Women's Super League",
+        "country": "England",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2314.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-20",
+      "match_date": "2026-12-20",
+      "match_date_utc": "2026-12-20",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-20T12:00:00Z",
+      "start_time_pkt": "2026-12-20T17:00:00+05:00",
+      "start_timestamp": 1797768000,
+      "display_date": "2026-12-20",
+      "display_time": "05:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Manchester City",
+        "slug": "manchester-city",
+        "espn_id": "19257",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Manchester City",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Everton",
+        "slug": "everton",
+        "espn_id": "19972",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19972.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Everton",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/womens-super-league-2026-12-20-1200-manchester-city-everton.png"
     }
   ]
 }

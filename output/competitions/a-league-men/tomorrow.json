@@ -7,10 +7,67 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-13T17:39:14.307957+00:00",
+  "generated_at": "2026-12-14T11:03:03.480500+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-14",
-  "target_day_name": "Monday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-15",
+  "target_day_name": "Tuesday",
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "a-league-men-2026-12-15-0830-adelaide-united-fc-brisbane-roar-fc",
+      "event_name": "Adelaide United FC vs Brisbane Roar FC",
+      "competition": {
+        "id": "a-league-men",
+        "name": "Australian A-League Men",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-15",
+      "match_date": "2026-12-15",
+      "match_date_utc": "2026-12-15",
+      "match_date_pkt": "2026-12-15",
+      "start_time_utc": "2026-12-15T08:30:00Z",
+      "start_time_pkt": "2026-12-15T13:30:00+05:00",
+      "start_timestamp": 1797323400,
+      "display_date": "2026-12-15",
+      "display_time": "01:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Adelaide United FC",
+        "slug": "adelaide-united-fc",
+        "espn_id": "5321",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Adelaide United FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Brisbane Roar FC",
+        "slug": "brisbane-roar-fc",
+        "espn_id": "5326",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5326.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Brisbane Roar FC",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2026-12-15-0830-adelaide-united-fc-brisbane-roar-fc.png"
+    }
+  ]
 }

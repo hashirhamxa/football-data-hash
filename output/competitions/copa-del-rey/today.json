@@ -7,10 +7,123 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-14T11:03:03.495904+00:00",
+  "generated_at": "2026-12-14T19:41:19.378693+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-14",
-  "target_day_name": "Monday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-15",
+  "target_day_name": "Tuesday",
+  "total_events": 2,
+  "events": [
+    {
+      "event_id": "copa-del-rey-2026-12-15-1800-ce-europa-malaga",
+      "event_name": "CE Europa vs Málaga",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-15",
+      "match_date": "2026-12-15",
+      "match_date_utc": "2026-12-15",
+      "match_date_pkt": "2026-12-15",
+      "start_time_utc": "2026-12-15T18:00:00Z",
+      "start_time_pkt": "2026-12-15T23:00:00+05:00",
+      "start_timestamp": 1797357600,
+      "display_date": "2026-12-15",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "CE Europa",
+        "slug": "ce-europa",
+        "espn_id": "21290",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/ce-europa.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Málaga",
+        "slug": "malaga",
+        "espn_id": "99",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Málaga",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-15-1800-ce-europa-malaga.png"
+    },
+    {
+      "event_id": "copa-del-rey-2026-12-15-1800-zamora-cf-real-betis",
+      "event_name": "Zamora CF vs Real Betis",
+      "competition": {
+        "id": "copa-del-rey",
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-15",
+      "match_date": "2026-12-15",
+      "match_date_utc": "2026-12-15",
+      "match_date_pkt": "2026-12-15",
+      "start_time_utc": "2026-12-15T18:00:00Z",
+      "start_time_pkt": "2026-12-15T23:00:00+05:00",
+      "start_timestamp": 1797357600,
+      "display_date": "2026-12-15",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Zamora CF",
+        "slug": "zamora-cf",
+        "espn_id": "17565",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/zamora-cf.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Real Betis",
+        "slug": "real-betis",
+        "espn_id": "244",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Real Betis",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-15-1800-zamora-cf-real-betis.png"
+    }
+  ]
 }

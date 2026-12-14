@@ -7,10 +7,66 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-14T11:03:03.601567+00:00",
+  "generated_at": "2026-12-14T19:41:19.450363+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 10,
+  "total_events": 13,
   "events": [
+    {
+      "event_id": "club-friendlies-2026-12-16-2000-atletico-de-san-luis-atlante",
+      "event_name": "Atlético de San Luis vs Atlante",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-16",
+      "match_date": "2026-12-16",
+      "match_date_utc": "2026-12-16",
+      "match_date_pkt": "2026-12-17",
+      "start_time_utc": "2026-12-16T20:00:00Z",
+      "start_time_pkt": "2026-12-17T01:00:00+05:00",
+      "start_timestamp": 1797451200,
+      "display_date": "2026-12-17",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Atlético de San Luis",
+        "slug": "atletico-de-san-luis",
+        "espn_id": "15720",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Atlético de San Luis",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Atlante",
+        "slug": "atlante",
+        "espn_id": "226",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Atlante",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-16-2000-atletico-de-san-luis-atlante.png"
+    },
     {
       "event_id": "club-friendlies-2026-12-18-2000-caxias-do-sul-camboriu",
       "event_name": "Caxias do Sul vs Camboriu",
@@ -64,8 +120,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-18-2000-caxias-do-sul-camboriu.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-18-2000-queretaro-puebla",
+      "event_name": "Querétaro vs Puebla",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-18",
+      "match_date": "2026-12-18",
+      "match_date_utc": "2026-12-18",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-18T20:00:00Z",
+      "start_time_pkt": "2026-12-19T01:00:00+05:00",
+      "start_timestamp": 1797624000,
+      "display_date": "2026-12-19",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Querétaro",
+        "slug": "queretaro",
+        "espn_id": "222",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/222.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Querétaro",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Puebla",
+        "slug": "puebla",
+        "espn_id": "231",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Puebla",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-18-2000-queretaro-puebla.png"
     },
     {
       "event_id": "club-friendlies-2026-12-19-1215-fc-lahti-ktp",
@@ -120,7 +232,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-1215-fc-lahti-ktp.png"
     },
     {
@@ -176,7 +288,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-1300-jippo-mikkelin-palloilijat.png"
     },
     {
@@ -232,7 +344,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-1800-se-gama-urt.png"
     },
     {
@@ -288,7 +400,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-1815-sc-penedense-crb.png"
     },
     {
@@ -344,7 +456,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-1830-botafogo-pb-atletico-pernambucano.png"
     },
     {
@@ -400,7 +512,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-2000-abc-retro.png"
     },
     {
@@ -456,8 +568,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-2000-asa-academica-vitoria.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-19-2000-cruz-azul-necaxa",
+      "event_name": "Cruz Azul vs Necaxa",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-19T20:00:00Z",
+      "start_time_pkt": "2026-12-20T01:00:00+05:00",
+      "start_timestamp": 1797710400,
+      "display_date": "2026-12-20",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Cruz Azul",
+        "slug": "cruz-azul",
+        "espn_id": "218",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Cruz Azul",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Necaxa",
+        "slug": "necaxa",
+        "espn_id": "229",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Necaxa",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-2000-cruz-azul-necaxa.png"
     },
     {
       "event_id": "club-friendlies-2026-12-19-2000-democrata-sl-america-mineiro",
@@ -512,7 +680,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-19-2000-democrata-sl-america-mineiro.png"
     },
     {
@@ -568,7 +736,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-14T10:54:47.848521+00:00",
+      "last_updated": "2026-12-14T19:34:10.532313+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-20-1245-tampere-united-tampereen-pallo-veikot.png"
     }
   ]

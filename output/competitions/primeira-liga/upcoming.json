@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-15T09:21:03.852478+00:00",
+  "generated_at": "2026-12-16T06:06:39.499535+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 2,
+  "total_events": 4,
   "events": [
     {
       "event_id": "primeira-liga-2026-12-19-1800-alverca-gil-vicente",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-15T09:11:24.019901+00:00",
+      "last_updated": "2026-12-16T06:00:21.129987+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-19-1800-alverca-gil-vicente.png"
     },
     {
@@ -120,8 +120,120 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-15T09:11:24.019901+00:00",
+      "last_updated": "2026-12-16T06:00:21.129987+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-19-2030-arouca-casa-pia.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-12-20-1530-c-d-nacional-moreirense",
+      "event_name": "C.D. Nacional vs Moreirense",
+      "competition": {
+        "id": "primeira-liga",
+        "name": "Portuguese Primeira Liga",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-20",
+      "match_date": "2026-12-20",
+      "match_date_utc": "2026-12-20",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-20T15:30:00Z",
+      "start_time_pkt": "2026-12-20T20:30:00+05:00",
+      "start_timestamp": 1797780600,
+      "display_date": "2026-12-20",
+      "display_time": "08:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "C.D. Nacional",
+        "slug": "c-d-nacional",
+        "espn_id": "3472",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "C.D. Nacional",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Moreirense",
+        "slug": "moreirense",
+        "espn_id": "3696",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Moreirense",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-16T06:00:21.129987+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-20-1530-c-d-nacional-moreirense.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-12-20-1800-estrela-maritimo",
+      "event_name": "Estrela vs Maritimo",
+      "competition": {
+        "id": "primeira-liga",
+        "name": "Portuguese Primeira Liga",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-20",
+      "match_date": "2026-12-20",
+      "match_date_utc": "2026-12-20",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-20T18:00:00Z",
+      "start_time_pkt": "2026-12-20T23:00:00+05:00",
+      "start_timestamp": 1797789600,
+      "display_date": "2026-12-20",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Estrela",
+        "slug": "estrela",
+        "espn_id": "21610",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Estrela",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Maritimo",
+        "slug": "maritimo",
+        "espn_id": "552",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Maritimo",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-16T06:00:21.129987+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-20-1800-estrela-maritimo.png"
     }
   ]
 }

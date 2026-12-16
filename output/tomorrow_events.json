@@ -4,9 +4,65 @@
   "timezone_label": "PKT (UTC+05:00)",
   "target_date_pkt": "2026-12-18",
   "target_day_name": "Friday",
-  "generated_at": "2026-12-16T19:48:07.616342+00:00",
-  "total_events": 32,
+  "generated_at": "2026-12-16T20:20:20.059140+00:00",
+  "total_events": 34,
   "events": [
+    {
+      "event_id": "taca-de-portugal-2026-12-17-1900-uniao-leiria-fc-porto",
+      "event_name": "Uniao Leiria vs FC Porto",
+      "competition": {
+        "id": "taca-de-portugal",
+        "name": "Taça de Portugal",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-17",
+      "match_date": "2026-12-17",
+      "match_date_utc": "2026-12-17",
+      "match_date_pkt": "2026-12-18",
+      "start_time_utc": "2026-12-17T19:00:00Z",
+      "start_time_pkt": "2026-12-18T00:00:00+05:00",
+      "start_timestamp": 1797534000,
+      "display_date": "2026-12-18",
+      "display_time": "12:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Uniao Leiria",
+        "slug": "uniao-leiria",
+        "espn_id": "2724",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/uniao-leiria.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "FC Porto",
+        "slug": "fc-porto",
+        "espn_id": "437",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC Porto",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.taca.portugal/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/taca-de-portugal-2026-12-17-1900-uniao-leiria-fc-porto.png"
+    },
     {
       "event_id": "carabao-cup-2026-12-17-2000-fleetwood-town-everton",
       "event_name": "Fleetwood Town vs Everton",
@@ -60,7 +116,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/carabao-cup-2026-12-17-2000-fleetwood-town-everton.png"
     },
     {
@@ -116,7 +172,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2026-12-17-2000-crewe-alexandra-salford-city.png"
     },
     {
@@ -172,7 +228,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-17-2000-granada-athletic-club.png"
     },
     {
@@ -228,7 +284,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2026-12-17-2000-real-avila-real-madrid.png"
     },
     {
@@ -284,7 +340,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-as-monaco-lincoln-red-imps.png"
     },
     {
@@ -340,7 +396,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-ajax-amsterdam-getafe.png"
     },
     {
@@ -396,7 +452,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-atalanta-mjallby-aif.png"
     },
     {
@@ -452,7 +508,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-borac-banja-luka-riga-fc.png"
     },
     {
@@ -508,7 +564,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-braga-egnatia.png"
     },
     {
@@ -564,7 +620,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-cska-sofia-fc-thun.png"
     },
     {
@@ -620,7 +676,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-fc-lugano-sint-truidense.png"
     },
     {
@@ -676,7 +732,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-fc-midtjylland-hajduk-split.png"
     },
     {
@@ -732,7 +788,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-fc-nordsjlland-kups-kuopio.png"
     },
     {
@@ -788,7 +844,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-fc-twente-kairat-almaty.png"
     },
     {
@@ -844,7 +900,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-inter-d-escaldes-agf.png"
     },
     {
@@ -900,7 +956,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-jablonec-iberia-1999.png"
     },
     {
@@ -956,7 +1012,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-kaa-gent-sk-brann.png"
     },
     {
@@ -1012,7 +1068,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-kauno-zalgiris-sc-freiburg.png"
     },
     {
@@ -1068,7 +1124,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-pafos-heart-of-midlothian.png"
     },
     {
@@ -1124,7 +1180,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-panathinaikos-brighton-hove-albion.png"
     },
     {
@@ -1180,7 +1236,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-red-star-belgrade-trabzonspor.png"
     },
     {
@@ -1236,8 +1292,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/conference-league-2026-12-17-2000-universitatea-craiova-f-c-kbenhavn.png"
+    },
+    {
+      "event_id": "taca-de-portugal-2026-12-17-2045-benfica-tondela",
+      "event_name": "Benfica vs Tondela",
+      "competition": {
+        "id": "taca-de-portugal",
+        "name": "Taça de Portugal",
+        "country": "Portugal",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-17",
+      "match_date": "2026-12-17",
+      "match_date_utc": "2026-12-17",
+      "match_date_pkt": "2026-12-18",
+      "start_time_utc": "2026-12-17T20:45:00Z",
+      "start_time_pkt": "2026-12-18T01:45:00+05:00",
+      "start_timestamp": 1797540300,
+      "display_date": "2026-12-18",
+      "display_time": "01:45 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Benfica",
+        "slug": "benfica",
+        "espn_id": "1929",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Benfica",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Tondela",
+        "slug": "tondela",
+        "espn_id": "12706",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/12706.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Tondela",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.taca.portugal/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/taca-de-portugal-2026-12-17-2045-benfica-tondela.png"
     },
     {
       "event_id": "guatemalan-liga-nacional-2026-12-17-2100-xelaju-mc-municipal",
@@ -1292,7 +1404,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/gua.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/guatemalan-liga-nacional-2026-12-17-2100-xelaju-mc-municipal.png"
     },
     {
@@ -1348,7 +1460,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2026-12-18-0840-sydney-fc-perth-glory-fc.png"
     },
     {
@@ -1404,7 +1516,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-18-1300-al-khaleej-al-diriyah.png"
     },
     {
@@ -1460,7 +1572,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-18-1445-al-taawoun-al-faisaly.png"
     },
     {
@@ -1516,7 +1628,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.champions/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-18-1600-pyramids-fc-al-hilal-omdurman.png"
     },
     {
@@ -1572,7 +1684,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-18-1700-amed-sfk-goztepe.png"
     },
     {
@@ -1628,7 +1740,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-18-1700-kasimpasa-fenerbahce.png"
     },
     {
@@ -1684,7 +1796,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/2-bundesliga-2026-12-18-1730-1-fc-nurnberg-vfl-osnabruck.png"
     },
     {
@@ -1740,7 +1852,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/2-bundesliga-2026-12-18-1730-energie-cottbus-holstein-kiel.png"
     },
     {
@@ -1796,7 +1908,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "last_updated": "2026-12-16T20:12:44.464491+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2026-12-18-1730-frosinone-lazio.png"
     }
   ]

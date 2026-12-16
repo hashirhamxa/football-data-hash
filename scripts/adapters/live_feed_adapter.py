@@ -325,6 +325,12 @@ TOURNAMENT_NAME_MAP = {
     "fifa intercontinental cup": "fifa-intercontinental-cup",
     "fifa women's champions cup": "fifa-womens-champions-cup",
     "fifa womens champions cup": "fifa-womens-champions-cup",
+    "taca de portugal": "taca-de-portugal",
+    "taça de portugal": "taca-de-portugal",
+    "taca de portugal placard": "taca-de-portugal",
+    "taça de portugal placard": "taca-de-portugal",
+    "portuguese cup": "taca-de-portugal",
+    "copa de portugal": "taca-de-portugal",
 }
 
 

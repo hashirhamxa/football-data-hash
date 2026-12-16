@@ -2558,6 +2558,25 @@ THEMES_REGISTRY: Dict[str, CompetitionTheme] = {
         crest_container_style="halo"
     ),
 
+    # Taça de Portugal: Portuguese crimson & emerald, trophy gold accents
+    "taca-de-portugal": CompetitionTheme(
+        competition_id="taca-de-portugal",
+        name="Taça de Portugal",
+        background_top=(20, 10, 18),
+        background_bottom=(8, 22, 16),
+        primary=(220, 25, 45),
+        secondary=(0, 150, 90),
+        highlight=(255, 215, 70),
+        text_primary=(255, 255, 255),
+        text_secondary=(235, 220, 220),
+        panel_color=(24, 16, 22, 225),
+        panel_border=(255, 215, 70, 180),
+        pattern="laliga_radial_spectrum",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="modern_frame"
+    ),
+
     # 56. Neutral / Unknown Fallback: Sleek graphite/slate, ice-blue/platinum accents
     "neutral-fallback": CompetitionTheme(
         competition_id="neutral-fallback",

@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-16T06:06:39.330453+00:00",
+  "generated_at": "2026-12-16T19:48:07.672838+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-17",
-  "target_day_name": "Thursday",
-  "total_events": 2,
+  "target_date_pkt": "2026-12-18",
+  "target_day_name": "Friday",
+  "total_events": 1,
   "events": [
     {
-      "event_id": "carabao-cup-2026-12-16-1930-crystal-palace-sunderland",
-      "event_name": "Crystal Palace vs Sunderland",
+      "event_id": "carabao-cup-2026-12-17-2000-fleetwood-town-everton",
+      "event_name": "Fleetwood Town vs Everton",
       "competition": {
         "id": "carabao-cup",
         "name": "English Carabao Cup",
@@ -25,94 +25,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/41.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-16",
-      "match_date": "2026-12-16",
-      "match_date_utc": "2026-12-16",
-      "match_date_pkt": "2026-12-17",
-      "start_time_utc": "2026-12-16T19:30:00Z",
-      "start_time_pkt": "2026-12-17T00:30:00+05:00",
-      "start_timestamp": 1797449400,
-      "display_date": "2026-12-17",
-      "display_time": "12:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Crystal Palace",
-        "slug": "crystal-palace",
-        "espn_id": "384",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Crystal Palace",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Sunderland",
-        "slug": "sunderland",
-        "espn_id": "366",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Sunderland",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-16T06:00:21.129987+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/carabao-cup-2026-12-16-1930-crystal-palace-sunderland.png"
-    },
-    {
-      "event_id": "carabao-cup-2026-12-16-2000-liverpool-afc-bournemouth",
-      "event_name": "Liverpool vs AFC Bournemouth",
-      "competition": {
-        "id": "carabao-cup",
-        "name": "English Carabao Cup",
-        "country": "England",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/41.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-16",
-      "match_date": "2026-12-16",
-      "match_date_utc": "2026-12-16",
-      "match_date_pkt": "2026-12-17",
-      "start_time_utc": "2026-12-16T20:00:00Z",
-      "start_time_pkt": "2026-12-17T01:00:00+05:00",
-      "start_timestamp": 1797451200,
-      "display_date": "2026-12-17",
+      "source_date": "2026-12-17",
+      "match_date": "2026-12-17",
+      "match_date_utc": "2026-12-17",
+      "match_date_pkt": "2026-12-18",
+      "start_time_utc": "2026-12-17T20:00:00Z",
+      "start_time_pkt": "2026-12-18T01:00:00+05:00",
+      "start_timestamp": 1797537600,
+      "display_date": "2026-12-18",
       "display_time": "01:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Liverpool",
-        "slug": "liverpool",
-        "espn_id": "364",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "name": "Fleetwood Town",
+        "slug": "fleetwood-town",
+        "espn_id": "3891",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Liverpool",
+          "matched_name": "Fleetwood Town",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "AFC Bournemouth",
-        "slug": "afc-bournemouth",
-        "espn_id": "349",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+        "name": "Everton",
+        "slug": "everton",
+        "espn_id": "368",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "AFC Bournemouth",
+          "matched_name": "Everton",
           "is_fallback": false
         }
       },
@@ -122,8 +66,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T06:00:21.129987+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/carabao-cup-2026-12-16-2000-liverpool-afc-bournemouth.png"
+      "last_updated": "2026-12-16T19:40:48.187396+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/carabao-cup-2026-12-17-2000-fleetwood-town-everton.png"
     }
   ]
 }

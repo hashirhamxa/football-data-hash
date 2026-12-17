@@ -299,7 +299,8 @@ class LogoResolver:
                 best_score = score
                 best_match = item
 
-        if best_match and best_score >= self.fuzzy_threshold:
+        min_len = min(len(norm_query), len(best_match["norm_name"])) if best_match and norm_query and best_match.get("norm_name") else 0
+        if best_match and best_score >= self.fuzzy_threshold and not (min_len <= 4 and best_score < 0.92):
             conf = min(round(best_score, 2), 0.95)
             logger.info(f"Fuzzy matched '{team_name}' -> '{best_match['raw_name']}' ({conf})")
             return {

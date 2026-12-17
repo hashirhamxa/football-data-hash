@@ -2577,6 +2577,44 @@ THEMES_REGISTRY: Dict[str, CompetitionTheme] = {
         crest_container_style="modern_frame"
     ),
 
+    # ASEAN Club Championship: Tropical indigo & Shopee ember orange, trophy gold
+    "asean-club-championship": CompetitionTheme(
+        competition_id="asean-club-championship",
+        name="ASEAN Club Championship",
+        background_top=(18, 14, 34),
+        background_bottom=(24, 10, 14),
+        primary=(245, 85, 35),
+        secondary=(0, 175, 195),
+        highlight=(255, 215, 75),
+        text_primary=(255, 255, 255),
+        text_secondary=(240, 225, 215),
+        panel_color=(26, 20, 36, 225),
+        panel_border=(245, 85, 35, 185),
+        pattern="worldcup_global_arcs",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="halo"
+    ),
+
+    # Eurojackpot KNVB Beker: Dutch royal navy & vibrant Oranje, trophy gold
+    "eurojackpot-knvb-beker": CompetitionTheme(
+        competition_id="eurojackpot-knvb-beker",
+        name="Eurojackpot KNVB Beker",
+        background_top=(12, 18, 34),
+        background_bottom=(22, 12, 8),
+        primary=(255, 115, 15),
+        secondary=(255, 205, 45),
+        highlight=(255, 255, 255),
+        text_primary=(255, 255, 255),
+        text_secondary=(245, 225, 205),
+        panel_color=(18, 22, 38, 225),
+        panel_border=(255, 115, 15, 185),
+        pattern="pl_modern_light_trails",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="modern_frame"
+    ),
+
     # 56. Neutral / Unknown Fallback: Sleek graphite/slate, ice-blue/platinum accents
     "neutral-fallback": CompetitionTheme(
         competition_id="neutral-fallback",

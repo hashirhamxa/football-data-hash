@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-16T20:20:20.547232+00:00",
+  "generated_at": "2026-12-17T12:36:55.381838+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 4,
+  "total_events": 7,
   "events": [
     {
       "event_id": "indian-super-league-2026-12-17-1130-mumbai-city-fc-mohun-bagan-super-giant",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T20:12:44.464491+00:00",
+      "last_updated": "2026-12-17T12:28:30.669792+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-17-1130-mumbai-city-fc-mohun-bagan-super-giant.png"
     },
     {
@@ -120,7 +120,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T20:12:44.464491+00:00",
+      "last_updated": "2026-12-17T12:28:30.669792+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-17-1400-bengaluru-fc-east-bengal-fc.png"
     },
     {
@@ -176,7 +176,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T20:12:44.464491+00:00",
+      "last_updated": "2026-12-17T12:28:30.669792+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-20-1130-sporting-club-delhi-churchill-brothers.png"
     },
     {
@@ -232,8 +232,176 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-16T20:12:44.464491+00:00",
+      "last_updated": "2026-12-17T12:28:30.669792+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-20-1400-odisha-fc-kerala-blasters-fc.png"
+    },
+    {
+      "event_id": "indian-super-league-2026-12-21-1400-mumbai-city-fc-inter-kashi",
+      "event_name": "Mumbai City FC vs Inter Kashi",
+      "competition": {
+        "id": "indian-super-league",
+        "name": "Indian Super League",
+        "country": "India",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-21",
+      "match_date": "2026-12-21",
+      "match_date_utc": "2026-12-21",
+      "match_date_pkt": "2026-12-21",
+      "start_time_utc": "2026-12-21T14:00:00Z",
+      "start_time_pkt": "2026-12-21T19:00:00+05:00",
+      "start_timestamp": 1797861600,
+      "display_date": "2026-12-21",
+      "display_time": "07:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Mumbai City FC",
+        "slug": "mumbai-city-fc",
+        "espn_id": "18002",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18002.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Mumbai City FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Inter Kashi",
+        "slug": "inter-kashi",
+        "espn_id": "22069",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/inter-kashi.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-17T12:28:30.669792+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-21-1400-mumbai-city-fc-inter-kashi.png"
+    },
+    {
+      "event_id": "indian-super-league-2026-12-22-1130-bengaluru-fc-punjab-fc",
+      "event_name": "Bengaluru FC vs Punjab FC",
+      "competition": {
+        "id": "indian-super-league",
+        "name": "Indian Super League",
+        "country": "India",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-22",
+      "start_time_utc": "2026-12-22T11:30:00Z",
+      "start_time_pkt": "2026-12-22T16:30:00+05:00",
+      "start_timestamp": 1797939000,
+      "display_date": "2026-12-22",
+      "display_time": "04:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Bengaluru FC",
+        "slug": "bengaluru-fc",
+        "espn_id": "18851",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18851.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Bengaluru FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Punjab FC",
+        "slug": "punjab-fc",
+        "espn_id": "18894",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18894.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Punjab FC",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-17T12:28:30.669792+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-22-1130-bengaluru-fc-punjab-fc.png"
+    },
+    {
+      "event_id": "indian-super-league-2026-12-22-1400-fc-goa-mohun-bagan-super-giant",
+      "event_name": "FC GOA vs Mohun Bagan Super Giant",
+      "competition": {
+        "id": "indian-super-league",
+        "name": "Indian Super League",
+        "country": "India",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-22",
+      "start_time_utc": "2026-12-22T14:00:00Z",
+      "start_time_pkt": "2026-12-22T19:00:00+05:00",
+      "start_timestamp": 1797948000,
+      "display_date": "2026-12-22",
+      "display_time": "07:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "FC GOA",
+        "slug": "fc-goa",
+        "espn_id": "18003",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18003.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC GOA",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Mohun Bagan Super Giant",
+        "slug": "mohun-bagan-super-giant",
+        "espn_id": "20774",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20774.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Mohun Bagan Super Giant",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-17T12:28:30.669792+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-22-1400-fc-goa-mohun-bagan-super-giant.png"
     }
   ]
 }

@@ -331,6 +331,14 @@ TOURNAMENT_NAME_MAP = {
     "taça de portugal placard": "taca-de-portugal",
     "portuguese cup": "taca-de-portugal",
     "copa de portugal": "taca-de-portugal",
+    "asean club championship": "asean-club-championship",
+    "shopee cup": "asean-club-championship",
+    "asean club championship shopee cup": "asean-club-championship",
+    "eurojackpot knvb beker": "eurojackpot-knvb-beker",
+    "knvb beker": "eurojackpot-knvb-beker",
+    "knvb cup": "eurojackpot-knvb-beker",
+    "dutch knvb beker": "eurojackpot-knvb-beker",
+    "dutch cup": "eurojackpot-knvb-beker",
 }
 
 

@@ -1,0 +1,73 @@
+{
+  "version": "1.1.0",
+  "competition": {
+    "id": "eurojackpot-knvb-beker",
+    "name": "Eurojackpot KNVB Beker",
+    "country": "Netherlands"
+  },
+  "timezone": "Asia/Karachi",
+  "timezone_label": "PKT (UTC+05:00)",
+  "generated_at": "2026-12-17T12:36:55.604802+00:00",
+  "feed_type": "today",
+  "target_date_pkt": "2026-12-17",
+  "target_day_name": "Thursday",
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "eurojackpot-knvb-beker-2026-12-17-1745-excelsior-31-nec-nijmegen",
+      "event_name": "Excelsior '31 vs NEC Nijmegen",
+      "competition": {
+        "id": "eurojackpot-knvb-beker",
+        "name": "Eurojackpot KNVB Beker",
+        "country": "Netherlands",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2196.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-17",
+      "match_date": "2026-12-17",
+      "match_date_utc": "2026-12-17",
+      "match_date_pkt": "2026-12-17",
+      "start_time_utc": "2026-12-17T17:45:00Z",
+      "start_time_pkt": "2026-12-17T22:45:00+05:00",
+      "start_timestamp": 1797529500,
+      "display_date": "2026-12-17",
+      "display_time": "10:45 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Excelsior '31",
+        "slug": "excelsior-31",
+        "espn_id": "7049",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/excelsior-31.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "NEC Nijmegen",
+        "slug": "nec-nijmegen",
+        "espn_id": "147",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "NEC Nijmegen",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-17T12:28:30.669792+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eurojackpot-knvb-beker-2026-12-17-1745-excelsior-31-nec-nijmegen.png"
+    }
+  ]
+}

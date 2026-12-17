@@ -20,11 +20,13 @@ try:
     from adapters.espn_adapter import ESPNFixtureAdapter
     from adapters.openfootball_adapter import OpenFootballFixtureAdapter
     from adapters.uefa_adapter import UEFAFixtureAdapter
+    from adapters.wikipedia_adapter import WikipediaFixtureAdapter
 except ImportError:
     from scripts.adapters.live_feed_adapter import LiveFeedAdapter, TOURNAMENT_NAME_MAP, normalize_str
     from scripts.adapters.espn_adapter import ESPNFixtureAdapter
     from scripts.adapters.openfootball_adapter import OpenFootballFixtureAdapter
     from scripts.adapters.uefa_adapter import UEFAFixtureAdapter
+    from scripts.adapters.wikipedia_adapter import WikipediaFixtureAdapter
 
 logging.basicConfig(level=logging.INFO, format="[%(asctime)s] %(levelname)s: %(message)s")
 logger = logging.getLogger("fetch_fixtures")
@@ -181,6 +183,7 @@ def fetch_all_fixtures(
     live_adapter = LiveFeedAdapter(timeout=10, api_host=api_url)
     espn_adapter = ESPNFixtureAdapter(timeout=12, max_workers=20)
     uefa_adapter = UEFAFixtureAdapter(timeout=12)
+    wiki_adapter = WikipediaFixtureAdapter(timeout=12)
 
     raw_fixtures: Dict[str, Any] = {}
     statuses: List[Dict[str, Any]] = []
@@ -257,6 +260,8 @@ def fetch_all_fixtures(
             tier2_candidates = [(espn_adapter, "ESPN")]
             if comp.get("uefa_competition_id"):
                 tier2_candidates.append((uefa_adapter, "UEFA"))
+            if comp.get("wikipedia_pages"):
+                tier2_candidates.append((wiki_adapter, "Wikipedia"))
 
             for adapter, provider_label in tier2_candidates:
                 try:

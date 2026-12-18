@@ -342,6 +342,10 @@ TOURNAMENT_NAME_MAP = {
     "coupe de france": "coupe-de-france",
     "french cup": "coupe-de-france",
     "france coupe de france": "coupe-de-france",
+    "eerste divisie": "eerste-divisie",
+    "dutch eerste divisie": "eerste-divisie",
+    "keuken kampioen divisie": "eerste-divisie",
+    "dutch keuken kampioen divisie": "eerste-divisie",
 }
 
 

@@ -2634,6 +2634,25 @@ THEMES_REGISTRY: Dict[str, CompetitionTheme] = {
         crest_container_style="modern_frame"
     ),
 
+    # Dutch Eerste Divisie (Keuken Kampioen Divisie): Royal slate blue & Oranje
+    "eerste-divisie": CompetitionTheme(
+        competition_id="eerste-divisie",
+        name="Eerste Divisie",
+        background_top=(12, 18, 34),
+        background_bottom=(18, 12, 10),
+        primary=(245, 120, 20),
+        secondary=(0, 165, 225),
+        highlight=(255, 215, 90),
+        text_primary=(255, 255, 255),
+        text_secondary=(240, 225, 210),
+        panel_color=(18, 22, 38, 225),
+        panel_border=(245, 120, 20, 180),
+        pattern="pl_modern_light_trails",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="modern_frame"
+    ),
+
     # 56. Neutral / Unknown Fallback: Sleek graphite/slate, ice-blue/platinum accents
     "neutral-fallback": CompetitionTheme(
         competition_id="neutral-fallback",

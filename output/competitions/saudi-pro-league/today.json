@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-17T12:36:55.237124+00:00",
+  "generated_at": "2026-12-18T09:43:19.023307+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-17",
-  "target_day_name": "Thursday",
+  "target_date_pkt": "2026-12-18",
+  "target_day_name": "Friday",
   "total_events": 2,
   "events": [
     {
-      "event_id": "saudi-pro-league-2026-12-17-1445-al-riyadh-al-ittihad",
-      "event_name": "Al Riyadh vs Al Ittihad",
+      "event_id": "saudi-pro-league-2026-12-18-1300-al-khaleej-al-diriyah",
+      "event_name": "Al Khaleej vs Al Diriyah",
       "competition": {
         "id": "saudi-pro-league",
         "name": "Saudi Pro League",
@@ -25,38 +25,94 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-17",
-      "match_date": "2026-12-17",
-      "match_date_utc": "2026-12-17",
-      "match_date_pkt": "2026-12-17",
-      "start_time_utc": "2026-12-17T14:45:00Z",
-      "start_time_pkt": "2026-12-17T19:45:00+05:00",
-      "start_timestamp": 1797518700,
-      "display_date": "2026-12-17",
+      "source_date": "2026-12-18",
+      "match_date": "2026-12-18",
+      "match_date_utc": "2026-12-18",
+      "match_date_pkt": "2026-12-18",
+      "start_time_utc": "2026-12-18T13:00:00Z",
+      "start_time_pkt": "2026-12-18T18:00:00+05:00",
+      "start_timestamp": 1797598800,
+      "display_date": "2026-12-18",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al Khaleej",
+        "slug": "al-khaleej",
+        "espn_id": "21829",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Khaleej",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Al Diriyah",
+        "slug": "al-diriyah",
+        "espn_id": "131746",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Al Diriyah",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-18T09:29:30.688813+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-18-1300-al-khaleej-al-diriyah.png"
+    },
+    {
+      "event_id": "saudi-pro-league-2026-12-18-1445-al-taawoun-al-faisaly",
+      "event_name": "Al Taawoun vs Al Faisaly",
+      "competition": {
+        "id": "saudi-pro-league",
+        "name": "Saudi Pro League",
+        "country": "Saudi Arabia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-18",
+      "match_date": "2026-12-18",
+      "match_date_utc": "2026-12-18",
+      "match_date_pkt": "2026-12-18",
+      "start_time_utc": "2026-12-18T14:45:00Z",
+      "start_time_pkt": "2026-12-18T19:45:00+05:00",
+      "start_timestamp": 1797605100,
+      "display_date": "2026-12-18",
       "display_time": "07:45 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Al Riyadh",
-        "slug": "al-riyadh",
-        "espn_id": "21965",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
+        "name": "Al Taawoun",
+        "slug": "al-taawoun",
+        "espn_id": "18459",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Riyadh",
+          "matched_name": "Al Taawoun",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Al Ittihad",
-        "slug": "al-ittihad",
-        "espn_id": "2276",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+        "name": "Al Faisaly",
+        "slug": "al-faisaly",
+        "espn_id": "21446",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Ittihad",
+          "matched_name": "Al Faisaly",
           "is_fallback": false
         }
       },
@@ -66,64 +122,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-17T12:28:30.669792+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-17-1445-al-riyadh-al-ittihad.png"
-    },
-    {
-      "event_id": "saudi-pro-league-2026-12-17-1600-al-hilal-abha",
-      "event_name": "Al Hilal vs Abha",
-      "competition": {
-        "id": "saudi-pro-league",
-        "name": "Saudi Pro League",
-        "country": "Saudi Arabia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-17",
-      "match_date": "2026-12-17",
-      "match_date_utc": "2026-12-17",
-      "match_date_pkt": "2026-12-17",
-      "start_time_utc": "2026-12-17T16:00:00Z",
-      "start_time_pkt": "2026-12-17T21:00:00+05:00",
-      "start_timestamp": 1797523200,
-      "display_date": "2026-12-17",
-      "display_time": "09:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Al Hilal",
-        "slug": "al-hilal",
-        "espn_id": "929",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Al Hilal",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Abha",
-        "slug": "abha",
-        "espn_id": "21833",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Abha",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-17T12:28:30.669792+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-17-1600-al-hilal-abha.png"
+      "last_updated": "2026-12-18T09:29:30.688813+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-18-1445-al-taawoun-al-faisaly.png"
     }
   ]
 }

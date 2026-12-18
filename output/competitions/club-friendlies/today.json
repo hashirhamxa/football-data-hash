@@ -7,10 +7,179 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-17T12:36:55.478416+00:00",
+  "generated_at": "2026-12-18T09:43:19.781785+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-17",
-  "target_day_name": "Thursday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-18",
+  "target_day_name": "Friday",
+  "total_events": 3,
+  "events": [
+    {
+      "event_id": "club-friendlies-2026-12-18-1200-abc-retro",
+      "event_name": "ABC vs Retró",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-18",
+      "match_date": "2026-12-18",
+      "match_date_utc": "2026-12-18",
+      "match_date_pkt": "2026-12-18",
+      "start_time_utc": "2026-12-18T12:00:00Z",
+      "start_time_pkt": "2026-12-18T17:00:00+05:00",
+      "start_timestamp": 1797595200,
+      "display_date": "2026-12-18",
+      "display_time": "05:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "ABC",
+        "slug": "abc",
+        "espn_id": "9965",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9965.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "ABC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Retró",
+        "slug": "retro",
+        "espn_id": "20896",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/retro.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-18T09:29:30.688813+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-18-1200-abc-retro.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-18-1600-guingamp-caen",
+      "event_name": "Guingamp vs Caen",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-18",
+      "match_date": "2026-12-18",
+      "match_date_utc": "2026-12-18",
+      "match_date_pkt": "2026-12-18",
+      "start_time_utc": "2026-12-18T16:00:00Z",
+      "start_time_pkt": "2026-12-18T21:00:00+05:00",
+      "start_timestamp": 1797609600,
+      "display_date": "2026-12-18",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Guingamp",
+        "slug": "guingamp",
+        "espn_id": "171",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/171.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Guingamp",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Caen",
+        "slug": "caen",
+        "espn_id": "2927",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2927.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Caen",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-18T09:29:30.688813+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-18-1600-guingamp-caen.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-18-1830-caxias-do-sul-camboriu",
+      "event_name": "Caxias do Sul vs Camboriu",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-18",
+      "match_date": "2026-12-18",
+      "match_date_utc": "2026-12-18",
+      "match_date_pkt": "2026-12-18",
+      "start_time_utc": "2026-12-18T18:30:00Z",
+      "start_time_pkt": "2026-12-18T23:30:00+05:00",
+      "start_timestamp": 1797618600,
+      "display_date": "2026-12-18",
+      "display_time": "11:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Caxias do Sul",
+        "slug": "caxias-do-sul",
+        "espn_id": "17131",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Caxias do Sul",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Camboriu",
+        "slug": "camboriu",
+        "espn_id": "21866",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/camboriu.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-18T09:29:30.688813+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-18-1830-caxias-do-sul-camboriu.png"
+    }
+  ]
 }

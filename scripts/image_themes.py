@@ -2615,6 +2615,25 @@ THEMES_REGISTRY: Dict[str, CompetitionTheme] = {
         crest_container_style="modern_frame"
     ),
 
+    # Coupe de France: Tricolor midnight blue, French crimson & silver-gold
+    "coupe-de-france": CompetitionTheme(
+        competition_id="coupe-de-france",
+        name="Coupe de France",
+        background_top=(12, 18, 42),
+        background_bottom=(24, 10, 20),
+        primary=(0, 85, 215),
+        secondary=(225, 30, 55),
+        highlight=(245, 215, 120),
+        text_primary=(255, 255, 255),
+        text_secondary=(225, 232, 248),
+        panel_color=(18, 24, 46, 225),
+        panel_border=(0, 115, 235, 185),
+        pattern="pl_modern_light_trails",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="modern_frame"
+    ),
+
     # 56. Neutral / Unknown Fallback: Sleek graphite/slate, ice-blue/platinum accents
     "neutral-fallback": CompetitionTheme(
         competition_id="neutral-fallback",

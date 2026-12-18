@@ -339,6 +339,9 @@ TOURNAMENT_NAME_MAP = {
     "knvb cup": "eurojackpot-knvb-beker",
     "dutch knvb beker": "eurojackpot-knvb-beker",
     "dutch cup": "eurojackpot-knvb-beker",
+    "coupe de france": "coupe-de-france",
+    "french cup": "coupe-de-france",
+    "france coupe de france": "coupe-de-france",
 }
 
 

@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-18T18:57:08.533994+00:00",
+  "generated_at": "2026-12-18T19:09:09.564085+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-19",
-  "target_day_name": "Saturday",
-  "total_events": 4,
+  "target_date_pkt": "2026-12-20",
+  "target_day_name": "Sunday",
+  "total_events": 3,
   "events": [
     {
-      "event_id": "caf-confederation-cup-2026-12-18-1900-cr-belouizdad-as-maniema-union",
-      "event_name": "CR Belouizdad vs AS Maniema Union",
+      "event_id": "caf-confederation-cup-2026-12-19-1900-as-far-azam-fc",
+      "event_name": "AS FAR vs Azam FC",
       "competition": {
         "id": "caf-confederation-cup",
         "name": "CAF Confederation Cup",
@@ -25,22 +25,22 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-18",
-      "match_date": "2026-12-18",
-      "match_date_utc": "2026-12-18",
-      "match_date_pkt": "2026-12-19",
-      "start_time_utc": "2026-12-18T19:00:00Z",
-      "start_time_pkt": "2026-12-19T00:00:00+05:00",
-      "start_timestamp": 1797620400,
-      "display_date": "2026-12-19",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-19T19:00:00Z",
+      "start_time_pkt": "2026-12-20T00:00:00+05:00",
+      "start_timestamp": 1797706800,
+      "display_date": "2026-12-20",
       "display_time": "12:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "CR Belouizdad",
-        "slug": "cr-belouizdad",
-        "espn_id": "20853",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/cr-belouizdad.png",
+        "name": "AS FAR",
+        "slug": "as-far",
+        "espn_id": "21801",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/as-far.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -49,10 +49,10 @@
         }
       },
       "away_team": {
-        "name": "AS Maniema Union",
-        "slug": "as-maniema-union",
-        "espn_id": "22429",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/as-maniema-union.png",
+        "name": "Azam FC",
+        "slug": "azam-fc",
+        "espn_id": "131551",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/azam-fc.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -66,12 +66,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-18T18:41:05.650602+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2026-12-18-1900-cr-belouizdad-as-maniema-union.png"
+      "last_updated": "2026-12-18T19:01:03.436582+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2026-12-19-1900-as-far-azam-fc.png"
     },
     {
-      "event_id": "caf-confederation-cup-2026-12-19-1300-red-arrows-singida-black-stars",
-      "event_name": "Red Arrows vs Singida Black Stars",
+      "event_id": "caf-confederation-cup-2026-12-20-1600-al-ahly-raja-casablanca",
+      "event_name": "Al Ahly vs Raja Casablanca",
       "competition": {
         "id": "caf-confederation-cup",
         "name": "CAF Confederation Cup",
@@ -81,146 +81,34 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-19",
-      "match_date": "2026-12-19",
-      "match_date_utc": "2026-12-19",
-      "match_date_pkt": "2026-12-19",
-      "start_time_utc": "2026-12-19T13:00:00Z",
-      "start_time_pkt": "2026-12-19T18:00:00+05:00",
-      "start_timestamp": 1797685200,
-      "display_date": "2026-12-19",
-      "display_time": "06:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Red Arrows",
-        "slug": "red-arrows",
-        "espn_id": "8062",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/red-arrows.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "Singida Black Stars",
-        "slug": "singida-black-stars",
-        "espn_id": "131549",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/singida-black-stars.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-18T18:41:05.650602+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2026-12-19-1300-red-arrows-singida-black-stars.png"
-    },
-    {
-      "event_id": "caf-confederation-cup-2026-12-19-1600-cd-primeiro-de-agosto-asko-kara",
-      "event_name": "CD Primeiro de Agosto vs ASKO Kara",
-      "competition": {
-        "id": "caf-confederation-cup",
-        "name": "CAF Confederation Cup",
-        "country": "Africa",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-19",
-      "match_date": "2026-12-19",
-      "match_date_utc": "2026-12-19",
-      "match_date_pkt": "2026-12-19",
-      "start_time_utc": "2026-12-19T16:00:00Z",
-      "start_time_pkt": "2026-12-19T21:00:00+05:00",
-      "start_timestamp": 1797696000,
-      "display_date": "2026-12-19",
+      "source_date": "2026-12-20",
+      "match_date": "2026-12-20",
+      "match_date_utc": "2026-12-20",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-20T16:00:00Z",
+      "start_time_pkt": "2026-12-20T21:00:00+05:00",
+      "start_timestamp": 1797782400,
+      "display_date": "2026-12-20",
       "display_time": "09:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "CD Primeiro de Agosto",
-        "slug": "cd-primeiro-de-agosto",
-        "espn_id": "19159",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/cd-primeiro-de-agosto.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "ASKO Kara",
-        "slug": "asko-kara",
-        "espn_id": "21806",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/asko-kara.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-18T18:41:05.650602+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2026-12-19-1600-cd-primeiro-de-agosto-asko-kara.png"
-    },
-    {
-      "event_id": "caf-confederation-cup-2026-12-19-1600-durban-city-al-ahli-tripoli",
-      "event_name": "Durban City vs Al Ahli Tripoli",
-      "competition": {
-        "id": "caf-confederation-cup",
-        "name": "CAF Confederation Cup",
-        "country": "Africa",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-19",
-      "match_date": "2026-12-19",
-      "match_date_utc": "2026-12-19",
-      "match_date_pkt": "2026-12-19",
-      "start_time_utc": "2026-12-19T16:00:00Z",
-      "start_time_pkt": "2026-12-19T21:00:00+05:00",
-      "start_timestamp": 1797696000,
-      "display_date": "2026-12-19",
-      "display_time": "09:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Durban City",
-        "slug": "durban-city",
-        "espn_id": "22348",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22348.png",
+        "name": "Al Ahly",
+        "slug": "al-ahly",
+        "espn_id": "10207",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/10207.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Durban City",
+          "matched_name": "Al Ahly",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Al Ahli Tripoli",
-        "slug": "al-ahli-tripoli",
-        "espn_id": "18827",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-ahli-tripoli.png",
+        "name": "Raja Casablanca",
+        "slug": "raja-casablanca",
+        "espn_id": "8618",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/raja-casablanca.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -234,8 +122,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-18T18:41:05.650602+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2026-12-19-1600-durban-city-al-ahli-tripoli.png"
+      "last_updated": "2026-12-18T19:01:03.436582+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2026-12-20-1600-al-ahly-raja-casablanca.png"
+    },
+    {
+      "event_id": "caf-confederation-cup-2026-12-20-1600-real-bamako-associacao-black-bulls",
+      "event_name": "Réal Bamako vs Associação Black Bulls",
+      "competition": {
+        "id": "caf-confederation-cup",
+        "name": "CAF Confederation Cup",
+        "country": "Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-20",
+      "match_date": "2026-12-20",
+      "match_date_utc": "2026-12-20",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-20T16:00:00Z",
+      "start_time_pkt": "2026-12-20T21:00:00+05:00",
+      "start_timestamp": 1797782400,
+      "display_date": "2026-12-20",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Réal Bamako",
+        "slug": "real-bamako",
+        "espn_id": "21800",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/real-bamako.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Associação Black Bulls",
+        "slug": "associacao-black-bulls",
+        "espn_id": "22425",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/associacao-black-bulls.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-18T19:01:03.436582+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2026-12-20-1600-real-bamako-associacao-black-bulls.png"
     }
   ]
 }

@@ -7,10 +7,179 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-18T18:57:08.526969+00:00",
+  "generated_at": "2026-12-18T19:09:09.557103+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-18",
-  "target_day_name": "Friday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-19",
+  "target_day_name": "Saturday",
+  "total_events": 3,
+  "events": [
+    {
+      "event_id": "caf-champions-league-2026-12-18-1900-esperance-sportive-de-tunis-petro-de-luanda",
+      "event_name": "Esperance Sportive de Tunis vs Petro de Luanda",
+      "competition": {
+        "id": "caf-champions-league",
+        "name": "CAF Champions League",
+        "country": "Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2391.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-18",
+      "match_date": "2026-12-18",
+      "match_date_utc": "2026-12-18",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-18T19:00:00Z",
+      "start_time_pkt": "2026-12-19T00:00:00+05:00",
+      "start_timestamp": 1797620400,
+      "display_date": "2026-12-19",
+      "display_time": "12:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Esperance Sportive de Tunis",
+        "slug": "esperance-sportive-de-tunis",
+        "espn_id": "8377",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8377.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Esperance Sportive de Tunis",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Petro de Luanda",
+        "slug": "petro-de-luanda",
+        "espn_id": "19436",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/petro-de-luanda.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-18T19:01:03.436582+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-18-1900-esperance-sportive-de-tunis-petro-de-luanda.png"
+    },
+    {
+      "event_id": "caf-champions-league-2026-12-19-1600-club-africain-mc-alger",
+      "event_name": "Club Africain vs MC Alger",
+      "competition": {
+        "id": "caf-champions-league",
+        "name": "CAF Champions League",
+        "country": "Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2391.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-19T16:00:00Z",
+      "start_time_pkt": "2026-12-19T21:00:00+05:00",
+      "start_timestamp": 1797696000,
+      "display_date": "2026-12-19",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Club Africain",
+        "slug": "club-africain",
+        "espn_id": "18816",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/club-africain.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "MC Alger",
+        "slug": "mc-alger",
+        "espn_id": "7501",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/mc-alger.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-18T19:01:03.436582+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-19-1600-club-africain-mc-alger.png"
+    },
+    {
+      "event_id": "caf-champions-league-2026-12-19-1600-zamalek-young-africans",
+      "event_name": "Zamalek vs Young Africans",
+      "competition": {
+        "id": "caf-champions-league",
+        "name": "CAF Champions League",
+        "country": "Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2391.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-19",
+      "start_time_utc": "2026-12-19T16:00:00Z",
+      "start_time_pkt": "2026-12-19T21:00:00+05:00",
+      "start_timestamp": 1797696000,
+      "display_date": "2026-12-19",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Zamalek",
+        "slug": "zamalek",
+        "espn_id": "8392",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/zamalek.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Young Africans",
+        "slug": "young-africans",
+        "espn_id": "19223",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/young-africans.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-18T19:01:03.436582+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-19-1600-zamalek-young-africans.png"
+    }
+  ]
 }

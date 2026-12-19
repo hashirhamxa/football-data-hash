@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-18T19:09:09.557103+00:00",
+  "generated_at": "2026-12-19T19:37:45.377796+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-19",
-  "target_day_name": "Saturday",
-  "total_events": 3,
+  "target_date_pkt": "2026-12-20",
+  "target_day_name": "Sunday",
+  "total_events": 4,
   "events": [
     {
-      "event_id": "caf-champions-league-2026-12-18-1900-esperance-sportive-de-tunis-petro-de-luanda",
-      "event_name": "Esperance Sportive de Tunis vs Petro de Luanda",
+      "event_id": "caf-champions-league-2026-12-19-1900-maghreb-as-de-fes-horoya",
+      "event_name": "Maghreb As De Fès vs Horoya",
       "competition": {
         "id": "caf-champions-league",
         "name": "CAF Champions League",
@@ -25,53 +25,165 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2391.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-18",
-      "match_date": "2026-12-18",
-      "match_date_utc": "2026-12-18",
-      "match_date_pkt": "2026-12-19",
-      "start_time_utc": "2026-12-18T19:00:00Z",
-      "start_time_pkt": "2026-12-19T00:00:00+05:00",
-      "start_timestamp": 1797620400,
-      "display_date": "2026-12-19",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-19T19:00:00Z",
+      "start_time_pkt": "2026-12-20T00:00:00+05:00",
+      "start_timestamp": 1797706800,
+      "display_date": "2026-12-20",
       "display_time": "12:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Esperance Sportive de Tunis",
-        "slug": "esperance-sportive-de-tunis",
-        "espn_id": "8377",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8377.png",
+        "name": "Maghreb As De Fès",
+        "slug": "maghreb-as-de-fes",
+        "espn_id": "132912",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/maghreb-as-de-fes.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Horoya",
+        "slug": "horoya",
+        "espn_id": "18822",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/horoya.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-19T19:30:17.423468+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-19-1900-maghreb-as-de-fes-horoya.png"
+    },
+    {
+      "event_id": "caf-champions-league-2026-12-19-1900-rsb-berkane-simba-sc",
+      "event_name": "RSB Berkane vs Simba SC",
+      "competition": {
+        "id": "caf-champions-league",
+        "name": "CAF Champions League",
+        "country": "Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2391.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-19",
+      "match_date": "2026-12-19",
+      "match_date_utc": "2026-12-19",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-19T19:00:00Z",
+      "start_time_pkt": "2026-12-20T00:00:00+05:00",
+      "start_timestamp": 1797706800,
+      "display_date": "2026-12-20",
+      "display_time": "12:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "RSB Berkane",
+        "slug": "rsb-berkane",
+        "espn_id": "19221",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/rsb-berkane.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Simba SC",
+        "slug": "simba-sc",
+        "espn_id": "19414",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/simba-sc.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.champions/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-19T19:30:17.423468+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-19-1900-rsb-berkane-simba-sc.png"
+    },
+    {
+      "event_id": "caf-champions-league-2026-12-20-1600-colombe-sportiv-du-dja-et-lobo-orlando-pirates",
+      "event_name": "Colombe Sportiv Du Dja Et Lobo vs Orlando Pirates",
+      "competition": {
+        "id": "caf-champions-league",
+        "name": "CAF Champions League",
+        "country": "Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2391.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-20",
+      "match_date": "2026-12-20",
+      "match_date_utc": "2026-12-20",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-20T16:00:00Z",
+      "start_time_pkt": "2026-12-20T21:00:00+05:00",
+      "start_timestamp": 1797782400,
+      "display_date": "2026-12-20",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Colombe Sportiv Du Dja Et Lobo",
+        "slug": "colombe-sportiv-du-dja-et-lobo",
+        "espn_id": "132911",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/colombe-sportiv-du-dja-et-lobo.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Orlando Pirates",
+        "slug": "orlando-pirates",
+        "espn_id": "7085",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7085.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Esperance Sportive de Tunis",
+          "matched_name": "Orlando Pirates",
           "is_fallback": false
         }
       },
-      "away_team": {
-        "name": "Petro de Luanda",
-        "slug": "petro-de-luanda",
-        "espn_id": "19436",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/petro-de-luanda.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.champions/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-18T19:01:03.436582+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-18-1900-esperance-sportive-de-tunis-petro-de-luanda.png"
+      "last_updated": "2026-12-19T19:30:17.423468+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-20-1600-colombe-sportiv-du-dja-et-lobo-orlando-pirates.png"
     },
     {
-      "event_id": "caf-champions-league-2026-12-19-1600-club-africain-mc-alger",
-      "event_name": "Club Africain vs MC Alger",
+      "event_id": "caf-champions-league-2026-12-20-1600-wiliete-sc-fc-nouadhibou",
+      "event_name": "Wiliete SC vs FC Nouadhibou",
       "competition": {
         "id": "caf-champions-league",
         "name": "CAF Champions League",
@@ -81,22 +193,22 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2391.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-19",
-      "match_date": "2026-12-19",
-      "match_date_utc": "2026-12-19",
-      "match_date_pkt": "2026-12-19",
-      "start_time_utc": "2026-12-19T16:00:00Z",
-      "start_time_pkt": "2026-12-19T21:00:00+05:00",
-      "start_timestamp": 1797696000,
-      "display_date": "2026-12-19",
+      "source_date": "2026-12-20",
+      "match_date": "2026-12-20",
+      "match_date_utc": "2026-12-20",
+      "match_date_pkt": "2026-12-20",
+      "start_time_utc": "2026-12-20T16:00:00Z",
+      "start_time_pkt": "2026-12-20T21:00:00+05:00",
+      "start_timestamp": 1797782400,
+      "display_date": "2026-12-20",
       "display_time": "09:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Club Africain",
-        "slug": "club-africain",
-        "espn_id": "18816",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/club-africain.png",
+        "name": "Wiliete SC",
+        "slug": "wiliete-sc",
+        "espn_id": "132914",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/wiliete-sc.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -105,10 +217,10 @@
         }
       },
       "away_team": {
-        "name": "MC Alger",
-        "slug": "mc-alger",
-        "espn_id": "7501",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/mc-alger.png",
+        "name": "FC Nouadhibou",
+        "slug": "fc-nouadhibou",
+        "espn_id": "20219",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/fc-nouadhibou.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -122,64 +234,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.champions/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-18T19:01:03.436582+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-19-1600-club-africain-mc-alger.png"
-    },
-    {
-      "event_id": "caf-champions-league-2026-12-19-1600-zamalek-young-africans",
-      "event_name": "Zamalek vs Young Africans",
-      "competition": {
-        "id": "caf-champions-league",
-        "name": "CAF Champions League",
-        "country": "Africa",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2391.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-19",
-      "match_date": "2026-12-19",
-      "match_date_utc": "2026-12-19",
-      "match_date_pkt": "2026-12-19",
-      "start_time_utc": "2026-12-19T16:00:00Z",
-      "start_time_pkt": "2026-12-19T21:00:00+05:00",
-      "start_timestamp": 1797696000,
-      "display_date": "2026-12-19",
-      "display_time": "09:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Zamalek",
-        "slug": "zamalek",
-        "espn_id": "8392",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/zamalek.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "Young Africans",
-        "slug": "young-africans",
-        "espn_id": "19223",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/young-africans.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.champions/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-18T19:01:03.436582+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-19-1600-zamalek-young-africans.png"
+      "last_updated": "2026-12-19T19:30:17.423468+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-champions-league-2026-12-20-1600-wiliete-sc-fc-nouadhibou.png"
     }
   ]
 }

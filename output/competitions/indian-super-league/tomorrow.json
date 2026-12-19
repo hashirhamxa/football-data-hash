@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-18T19:09:09.258482+00:00",
+  "generated_at": "2026-12-19T19:37:45.220800+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-20",
-  "target_day_name": "Sunday",
-  "total_events": 2,
+  "target_date_pkt": "2026-12-21",
+  "target_day_name": "Monday",
+  "total_events": 1,
   "events": [
     {
-      "event_id": "indian-super-league-2026-12-20-1130-sporting-club-delhi-churchill-brothers",
-      "event_name": "Sporting Club Delhi vs Churchill Brothers",
+      "event_id": "indian-super-league-2026-12-21-1400-mumbai-city-fc-inter-kashi",
+      "event_name": "Mumbai City FC vs Inter Kashi",
       "competition": {
         "id": "indian-super-league",
         "name": "Indian Super League",
@@ -25,95 +25,39 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-20",
-      "match_date": "2026-12-20",
-      "match_date_utc": "2026-12-20",
-      "match_date_pkt": "2026-12-20",
-      "start_time_utc": "2026-12-20T11:30:00Z",
-      "start_time_pkt": "2026-12-20T16:30:00+05:00",
-      "start_timestamp": 1797766200,
-      "display_date": "2026-12-20",
-      "display_time": "04:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Sporting Club Delhi",
-        "slug": "sporting-club-delhi",
-        "espn_id": "131703",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/sporting-club-delhi.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "Churchill Brothers",
-        "slug": "churchill-brothers",
-        "espn_id": "8896",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/churchill-brothers.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-18T19:01:03.436582+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-20-1130-sporting-club-delhi-churchill-brothers.png"
-    },
-    {
-      "event_id": "indian-super-league-2026-12-20-1400-odisha-fc-kerala-blasters-fc",
-      "event_name": "Odisha FC vs Kerala Blasters FC",
-      "competition": {
-        "id": "indian-super-league",
-        "name": "Indian Super League",
-        "country": "India",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-20",
-      "match_date": "2026-12-20",
-      "match_date_utc": "2026-12-20",
-      "match_date_pkt": "2026-12-20",
-      "start_time_utc": "2026-12-20T14:00:00Z",
-      "start_time_pkt": "2026-12-20T19:00:00+05:00",
-      "start_timestamp": 1797775200,
-      "display_date": "2026-12-20",
+      "source_date": "2026-12-21",
+      "match_date": "2026-12-21",
+      "match_date_utc": "2026-12-21",
+      "match_date_pkt": "2026-12-21",
+      "start_time_utc": "2026-12-21T14:00:00Z",
+      "start_time_pkt": "2026-12-21T19:00:00+05:00",
+      "start_timestamp": 1797861600,
+      "display_date": "2026-12-21",
       "display_time": "07:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Odisha FC",
-        "slug": "odisha-fc",
-        "espn_id": "17998",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17998.png",
+        "name": "Mumbai City FC",
+        "slug": "mumbai-city-fc",
+        "espn_id": "18002",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18002.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Odisha FC",
+          "matched_name": "Mumbai City FC",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Kerala Blasters FC",
-        "slug": "kerala-blasters-fc",
-        "espn_id": "17997",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17997.png",
+        "name": "Inter Kashi",
+        "slug": "inter-kashi",
+        "espn_id": "22069",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/inter-kashi.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Kerala Blasters FC",
-          "is_fallback": false
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
         }
       },
       "data_source": {
@@ -122,8 +66,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-18T19:01:03.436582+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-20-1400-odisha-fc-kerala-blasters-fc.png"
+      "last_updated": "2026-12-19T19:30:17.423468+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-21-1400-mumbai-city-fc-inter-kashi.png"
     }
   ]
 }

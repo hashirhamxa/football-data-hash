@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-19T19:37:45.147671+00:00",
+  "generated_at": "2026-12-21T17:04:33.243925+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-20",
-  "target_day_name": "Sunday",
-  "total_events": 3,
+  "target_date_pkt": "2026-12-21",
+  "target_day_name": "Monday",
+  "total_events": 1,
   "events": [
     {
-      "event_id": "primeira-liga-2026-12-19-2030-arouca-casa-pia",
-      "event_name": "Arouca vs Casa Pia",
+      "event_id": "primeira-liga-2026-12-21-1845-rio-ave-benfica",
+      "event_name": "Rio Ave vs Benfica",
       "competition": {
         "id": "primeira-liga",
         "name": "Portuguese Primeira Liga",
@@ -25,38 +25,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-19",
-      "match_date": "2026-12-19",
-      "match_date_utc": "2026-12-19",
-      "match_date_pkt": "2026-12-20",
-      "start_time_utc": "2026-12-19T20:30:00Z",
-      "start_time_pkt": "2026-12-20T01:30:00+05:00",
-      "start_timestamp": 1797712200,
-      "display_date": "2026-12-20",
-      "display_time": "01:30 AM",
+      "source_date": "2026-12-21",
+      "match_date": "2026-12-21",
+      "match_date_utc": "2026-12-21",
+      "match_date_pkt": "2026-12-21",
+      "start_time_utc": "2026-12-21T18:45:00Z",
+      "start_time_pkt": "2026-12-21T23:45:00+05:00",
+      "start_timestamp": 1797878700,
+      "display_date": "2026-12-21",
+      "display_time": "11:45 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Arouca",
-        "slug": "arouca",
-        "espn_id": "15784",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
+        "name": "Rio Ave",
+        "slug": "rio-ave",
+        "espn_id": "3822",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Arouca",
+          "matched_name": "Rio Ave",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Casa Pia",
-        "slug": "casa-pia",
-        "espn_id": "21581",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+        "name": "Benfica",
+        "slug": "benfica",
+        "espn_id": "1929",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Casa Pia",
+          "matched_name": "Benfica",
           "is_fallback": false
         }
       },
@@ -66,120 +66,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-19T19:30:17.423468+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-19-2030-arouca-casa-pia.png"
-    },
-    {
-      "event_id": "primeira-liga-2026-12-20-1530-c-d-nacional-moreirense",
-      "event_name": "C.D. Nacional vs Moreirense",
-      "competition": {
-        "id": "primeira-liga",
-        "name": "Portuguese Primeira Liga",
-        "country": "Portugal",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-20",
-      "match_date": "2026-12-20",
-      "match_date_utc": "2026-12-20",
-      "match_date_pkt": "2026-12-20",
-      "start_time_utc": "2026-12-20T15:30:00Z",
-      "start_time_pkt": "2026-12-20T20:30:00+05:00",
-      "start_timestamp": 1797780600,
-      "display_date": "2026-12-20",
-      "display_time": "08:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "C.D. Nacional",
-        "slug": "c-d-nacional",
-        "espn_id": "3472",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "C.D. Nacional",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Moreirense",
-        "slug": "moreirense",
-        "espn_id": "3696",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Moreirense",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-19T19:30:17.423468+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-20-1530-c-d-nacional-moreirense.png"
-    },
-    {
-      "event_id": "primeira-liga-2026-12-20-1800-estrela-maritimo",
-      "event_name": "Estrela vs Maritimo",
-      "competition": {
-        "id": "primeira-liga",
-        "name": "Portuguese Primeira Liga",
-        "country": "Portugal",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-20",
-      "match_date": "2026-12-20",
-      "match_date_utc": "2026-12-20",
-      "match_date_pkt": "2026-12-20",
-      "start_time_utc": "2026-12-20T18:00:00Z",
-      "start_time_pkt": "2026-12-20T23:00:00+05:00",
-      "start_timestamp": 1797789600,
-      "display_date": "2026-12-20",
-      "display_time": "11:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Estrela",
-        "slug": "estrela",
-        "espn_id": "21610",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Estrela",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Maritimo",
-        "slug": "maritimo",
-        "espn_id": "552",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Maritimo",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-19T19:30:17.423468+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-20-1800-estrela-maritimo.png"
+      "last_updated": "2026-12-21T16:58:19.675227+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-21-1845-rio-ave-benfica.png"
     }
   ]
 }

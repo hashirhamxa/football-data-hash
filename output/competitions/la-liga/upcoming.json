@@ -7,66 +7,10 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-21T17:04:33.121706+00:00",
+  "generated_at": "2026-12-22T09:10:43.569687+00:00",
   "feed_type": "upcoming_30_days",
   "total_events": 3,
   "events": [
-    {
-      "event_id": "la-liga-2026-12-21-2000-athletic-club-real-betis",
-      "event_name": "Athletic Club vs Real Betis",
-      "competition": {
-        "id": "la-liga",
-        "name": "Spanish La Liga",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-21",
-      "match_date": "2026-12-21",
-      "match_date_utc": "2026-12-21",
-      "match_date_pkt": "2026-12-22",
-      "start_time_utc": "2026-12-21T20:00:00Z",
-      "start_time_pkt": "2026-12-22T01:00:00+05:00",
-      "start_timestamp": 1797883200,
-      "display_date": "2026-12-22",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Athletic Club",
-        "slug": "athletic-club",
-        "espn_id": "93",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Athletic Club",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Real Betis",
-        "slug": "real-betis",
-        "espn_id": "244",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Real Betis",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2026-12-21-2000-athletic-club-real-betis.png"
-    },
     {
       "event_id": "la-liga-2027-01-02-1300-rayo-vallecano-atletico-madrid",
       "event_name": "Rayo Vallecano vs Atlético Madrid",
@@ -120,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-02-1300-rayo-vallecano-atletico-madrid.png"
     },
     {
@@ -176,8 +120,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-02-1515-levante-valencia.png"
+    },
+    {
+      "event_id": "la-liga-2027-01-02-1730-real-sociedad-osasuna",
+      "event_name": "Real Sociedad vs Osasuna",
+      "competition": {
+        "id": "la-liga",
+        "name": "Spanish La Liga",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-02",
+      "match_date": "2027-01-02",
+      "match_date_utc": "2027-01-02",
+      "match_date_pkt": "2027-01-02",
+      "start_time_utc": "2027-01-02T17:30:00Z",
+      "start_time_pkt": "2027-01-02T22:30:00+05:00",
+      "start_timestamp": 1798911000,
+      "display_date": "2027-01-02",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Real Sociedad",
+        "slug": "real-sociedad",
+        "espn_id": "89",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Real Sociedad",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Osasuna",
+        "slug": "osasuna",
+        "espn_id": "97",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Osasuna",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-02-1730-real-sociedad-osasuna.png"
     }
   ]
 }

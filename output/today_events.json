@@ -2,126 +2,182 @@
   "version": "1.1.0",
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "target_date_pkt": "2026-12-21",
-  "target_day_name": "Monday",
-  "generated_at": "2026-12-21T17:04:33.080192+00:00",
-  "total_events": 3,
+  "target_date_pkt": "2026-12-22",
+  "target_day_name": "Tuesday",
+  "generated_at": "2026-12-22T09:10:43.433385+00:00",
+  "total_events": 4,
   "events": [
     {
-      "event_id": "saudi-pro-league-2026-12-21-1700-al-ittihad-al-shabab",
-      "event_name": "Al Ittihad vs Al Shabab",
+      "event_id": "indian-super-league-2026-12-22-1130-bengaluru-fc-punjab-fc",
+      "event_name": "Bengaluru FC vs Punjab FC",
       "competition": {
-        "id": "saudi-pro-league",
-        "name": "Saudi Pro League",
-        "country": "Saudi Arabia",
+        "id": "indian-super-league",
+        "name": "Indian Super League",
+        "country": "India",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-21",
-      "match_date": "2026-12-21",
-      "match_date_utc": "2026-12-21",
-      "match_date_pkt": "2026-12-21",
-      "start_time_utc": "2026-12-21T17:00:00Z",
-      "start_time_pkt": "2026-12-21T22:00:00+05:00",
-      "start_timestamp": 1797872400,
-      "display_date": "2026-12-21",
-      "display_time": "10:00 PM",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-22",
+      "start_time_utc": "2026-12-22T11:30:00Z",
+      "start_time_pkt": "2026-12-22T16:30:00+05:00",
+      "start_timestamp": 1797939000,
+      "display_date": "2026-12-22",
+      "display_time": "04:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Al Ittihad",
-        "slug": "al-ittihad",
-        "espn_id": "2276",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+        "name": "Bengaluru FC",
+        "slug": "bengaluru-fc",
+        "espn_id": "18851",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18851.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Ittihad",
+          "matched_name": "Bengaluru FC",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Al Shabab",
-        "slug": "al-shabab",
-        "espn_id": "793",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
+        "name": "Punjab FC",
+        "slug": "punjab-fc",
+        "espn_id": "18894",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18894.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Al Shabab",
+          "matched_name": "Punjab FC",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-21-1700-al-ittihad-al-shabab.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-22-1130-bengaluru-fc-punjab-fc.png"
     },
     {
-      "event_id": "turkish-super-lig-2026-12-21-1700-trabzonspor-kocaelispor",
-      "event_name": "Trabzonspor vs Kocaelispor",
+      "event_id": "club-friendlies-2026-12-22-1400-tigres-uanl-fc-juarez",
+      "event_name": "Tigres UANL vs FC Juárez",
       "competition": {
-        "id": "turkish-super-lig",
-        "name": "Turkish Super Lig",
-        "country": "Turkey",
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png"
+        "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-21",
-      "match_date": "2026-12-21",
-      "match_date_utc": "2026-12-21",
-      "match_date_pkt": "2026-12-21",
-      "start_time_utc": "2026-12-21T17:00:00Z",
-      "start_time_pkt": "2026-12-21T22:00:00+05:00",
-      "start_timestamp": 1797872400,
-      "display_date": "2026-12-21",
-      "display_time": "10:00 PM",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-22",
+      "start_time_utc": "2026-12-22T14:00:00Z",
+      "start_time_pkt": "2026-12-22T19:00:00+05:00",
+      "start_timestamp": 1797948000,
+      "display_date": "2026-12-22",
+      "display_time": "07:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Trabzonspor",
-        "slug": "trabzonspor",
-        "espn_id": "997",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+        "name": "Tigres UANL",
+        "slug": "tigres-uanl",
+        "espn_id": "232",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Trabzonspor",
+          "matched_name": "Tigres UANL",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Kocaelispor",
-        "slug": "kocaelispor",
-        "espn_id": "995",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+        "name": "FC Juárez",
+        "slug": "fc-juarez",
+        "espn_id": "17851",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17851.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Kocaelispor",
+          "matched_name": "FC Juárez",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/turkish-super-lig-2026-12-21-1700-trabzonspor-kocaelispor.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-22-1400-tigres-uanl-fc-juarez.png"
     },
     {
-      "event_id": "primeira-liga-2026-12-21-1845-rio-ave-benfica",
-      "event_name": "Rio Ave vs Benfica",
+      "event_id": "indian-super-league-2026-12-22-1400-fc-goa-mohun-bagan-super-giant",
+      "event_name": "FC GOA vs Mohun Bagan Super Giant",
+      "competition": {
+        "id": "indian-super-league",
+        "name": "Indian Super League",
+        "country": "India",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-22",
+      "start_time_utc": "2026-12-22T14:00:00Z",
+      "start_time_pkt": "2026-12-22T19:00:00+05:00",
+      "start_timestamp": 1797948000,
+      "display_date": "2026-12-22",
+      "display_time": "07:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "FC GOA",
+        "slug": "fc-goa",
+        "espn_id": "18003",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18003.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC GOA",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Mohun Bagan Super Giant",
+        "slug": "mohun-bagan-super-giant",
+        "espn_id": "20774",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20774.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Mohun Bagan Super Giant",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-22-1400-fc-goa-mohun-bagan-super-giant.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-12-22-1845-braga-academico-de-viseu",
+      "event_name": "Braga vs Académico de Viseu",
       "competition": {
         "id": "primeira-liga",
         "name": "Portuguese Primeira Liga",
@@ -131,38 +187,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-21",
-      "match_date": "2026-12-21",
-      "match_date_utc": "2026-12-21",
-      "match_date_pkt": "2026-12-21",
-      "start_time_utc": "2026-12-21T18:45:00Z",
-      "start_time_pkt": "2026-12-21T23:45:00+05:00",
-      "start_timestamp": 1797878700,
-      "display_date": "2026-12-21",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-22",
+      "start_time_utc": "2026-12-22T18:45:00Z",
+      "start_time_pkt": "2026-12-22T23:45:00+05:00",
+      "start_timestamp": 1797965100,
+      "display_date": "2026-12-22",
       "display_time": "11:45 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Rio Ave",
-        "slug": "rio-ave",
-        "espn_id": "3822",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
+        "name": "Braga",
+        "slug": "braga",
+        "espn_id": "2994",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Rio Ave",
+          "matched_name": "Braga",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Benfica",
-        "slug": "benfica",
-        "espn_id": "1929",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+        "name": "Académico de Viseu",
+        "slug": "academico-de-viseu",
+        "espn_id": "21607",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Benfica",
+          "matched_name": "Académico de Viseu",
           "is_fallback": false
         }
       },
@@ -172,8 +228,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-21-1845-rio-ave-benfica.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-22-1845-braga-academico-de-viseu.png"
     }
   ]
 }

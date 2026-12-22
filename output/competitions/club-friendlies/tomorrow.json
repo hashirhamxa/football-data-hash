@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-21T17:04:33.381615+00:00",
+  "generated_at": "2026-12-22T09:10:46.602770+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-22",
-  "target_day_name": "Tuesday",
-  "total_events": 1,
+  "target_date_pkt": "2026-12-23",
+  "target_day_name": "Wednesday",
+  "total_events": 3,
   "events": [
     {
-      "event_id": "club-friendlies-2026-12-22-1400-tigres-uanl-fc-juarez",
-      "event_name": "Tigres UANL vs FC Juárez",
+      "event_id": "club-friendlies-2026-12-23-1200-retro-abc",
+      "event_name": "Retró vs ABC",
       "competition": {
         "id": "club-friendlies",
         "name": "Club Friendly Games",
@@ -25,38 +25,38 @@
         "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-22",
-      "match_date": "2026-12-22",
-      "match_date_utc": "2026-12-22",
-      "match_date_pkt": "2026-12-22",
-      "start_time_utc": "2026-12-22T14:00:00Z",
-      "start_time_pkt": "2026-12-22T19:00:00+05:00",
-      "start_timestamp": 1797948000,
-      "display_date": "2026-12-22",
-      "display_time": "07:00 PM",
+      "source_date": "2026-12-23",
+      "match_date": "2026-12-23",
+      "match_date_utc": "2026-12-23",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-23T12:00:00Z",
+      "start_time_pkt": "2026-12-23T17:00:00+05:00",
+      "start_timestamp": 1798027200,
+      "display_date": "2026-12-23",
+      "display_time": "05:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Tigres UANL",
-        "slug": "tigres-uanl",
-        "espn_id": "232",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
+        "name": "Retró",
+        "slug": "retro",
+        "espn_id": "20896",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/retro.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Tigres UANL",
-          "is_fallback": false
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
         }
       },
       "away_team": {
-        "name": "FC Juárez",
-        "slug": "fc-juarez",
-        "espn_id": "17851",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17851.png",
+        "name": "ABC",
+        "slug": "abc",
+        "espn_id": "9965",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9965.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "FC Juárez",
+          "matched_name": "ABC",
           "is_fallback": false
         }
       },
@@ -66,8 +66,120 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-22-1400-tigres-uanl-fc-juarez.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-23-1200-retro-abc.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-23-1300-maringa-gremio-prudente",
+      "event_name": "Maringá vs Gremio Prudente",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-23",
+      "match_date": "2026-12-23",
+      "match_date_utc": "2026-12-23",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-23T13:00:00Z",
+      "start_time_pkt": "2026-12-23T18:00:00+05:00",
+      "start_timestamp": 1798030800,
+      "display_date": "2026-12-23",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Maringá",
+        "slug": "maringa",
+        "espn_id": "17715",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/maringa.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Gremio Prudente",
+        "slug": "gremio-prudente",
+        "espn_id": "134303",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/gremio-prudente.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-23-1300-maringa-gremio-prudente.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-23-1830-botafogo-pb-quinho-fc",
+      "event_name": "Botafogo PB vs Quinho FC",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-23",
+      "match_date": "2026-12-23",
+      "match_date_utc": "2026-12-23",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-23T18:30:00Z",
+      "start_time_pkt": "2026-12-23T23:30:00+05:00",
+      "start_timestamp": 1798050600,
+      "display_date": "2026-12-23",
+      "display_time": "11:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Botafogo PB",
+        "slug": "botafogo-pb",
+        "espn_id": "17317",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17317.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Botafogo PB",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Quinho FC",
+        "slug": "quinho-fc",
+        "espn_id": "134207",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/quinho-fc.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-23-1830-botafogo-pb-quinho-fc.png"
     }
   ]
 }

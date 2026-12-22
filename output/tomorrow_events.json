@@ -2,182 +2,294 @@
   "version": "1.1.0",
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "target_date_pkt": "2026-12-22",
-  "target_day_name": "Tuesday",
-  "generated_at": "2026-12-21T17:04:33.090819+00:00",
-  "total_events": 8,
+  "target_date_pkt": "2026-12-23",
+  "target_day_name": "Wednesday",
+  "generated_at": "2026-12-22T09:10:43.470140+00:00",
+  "total_events": 10,
   "events": [
     {
-      "event_id": "la-liga-2-2026-12-21-1930-rc-celta-fortuna-eldense",
-      "event_name": "RC Celta Fortuna vs Eldense",
+      "event_id": "efl-trophy-2026-12-22-1900-barnet-leicester-city",
+      "event_name": "Barnet vs Leicester City",
       "competition": {
-        "id": "la-liga-2",
-        "name": "Spanish La Liga 2",
-        "country": "Spain",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/107.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-21",
-      "match_date": "2026-12-21",
-      "match_date_utc": "2026-12-21",
-      "match_date_pkt": "2026-12-22",
-      "start_time_utc": "2026-12-21T19:30:00Z",
-      "start_time_pkt": "2026-12-22T00:30:00+05:00",
-      "start_timestamp": 1797881400,
-      "display_date": "2026-12-22",
-      "display_time": "12:30 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "RC Celta Fortuna",
-        "slug": "rc-celta-fortuna",
-        "espn_id": "131858",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131858.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "RC Celta Fortuna",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Eldense",
-        "slug": "eldense",
-        "espn_id": "7320",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7320.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Eldense",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2026-12-21-1930-rc-celta-fortuna-eldense.png"
-    },
-    {
-      "event_id": "premier-league-2026-12-21-2000-chelsea-aston-villa",
-      "event_name": "Chelsea vs Aston Villa",
-      "competition": {
-        "id": "premier-league",
-        "name": "English Premier League",
+        "id": "efl-trophy",
+        "name": "English EFL Trophy",
         "country": "England",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2308.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-21",
-      "match_date": "2026-12-21",
-      "match_date_utc": "2026-12-21",
-      "match_date_pkt": "2026-12-22",
-      "start_time_utc": "2026-12-21T20:00:00Z",
-      "start_time_pkt": "2026-12-22T01:00:00+05:00",
-      "start_timestamp": 1797883200,
-      "display_date": "2026-12-22",
-      "display_time": "01:00 AM",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-22T19:00:00Z",
+      "start_time_pkt": "2026-12-23T00:00:00+05:00",
+      "start_timestamp": 1797966000,
+      "display_date": "2026-12-23",
+      "display_time": "12:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Chelsea",
-        "slug": "chelsea",
-        "espn_id": "363",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+        "name": "Barnet",
+        "slug": "barnet",
+        "espn_id": "280",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Chelsea",
+          "matched_name": "Barnet",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Aston Villa",
-        "slug": "aston-villa",
-        "espn_id": "362",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "name": "Leicester City",
+        "slug": "leicester-city",
+        "espn_id": "375",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Aston Villa",
+          "matched_name": "Leicester City",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.trophy/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2026-12-21-2000-chelsea-aston-villa.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/efl-trophy-2026-12-22-1900-barnet-leicester-city.png"
     },
     {
-      "event_id": "la-liga-2026-12-21-2000-athletic-club-real-betis",
-      "event_name": "Athletic Club vs Real Betis",
+      "event_id": "efl-trophy-2026-12-22-1900-luton-town-crystal-palace-u21",
+      "event_name": "Luton Town vs Crystal Palace U21",
       "competition": {
-        "id": "la-liga",
-        "name": "Spanish La Liga",
-        "country": "Spain",
+        "id": "efl-trophy",
+        "name": "English EFL Trophy",
+        "country": "England",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2308.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-21",
-      "match_date": "2026-12-21",
-      "match_date_utc": "2026-12-21",
-      "match_date_pkt": "2026-12-22",
-      "start_time_utc": "2026-12-21T20:00:00Z",
-      "start_time_pkt": "2026-12-22T01:00:00+05:00",
-      "start_timestamp": 1797883200,
-      "display_date": "2026-12-22",
-      "display_time": "01:00 AM",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-22T19:00:00Z",
+      "start_time_pkt": "2026-12-23T00:00:00+05:00",
+      "start_timestamp": 1797966000,
+      "display_date": "2026-12-23",
+      "display_time": "12:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Athletic Club",
-        "slug": "athletic-club",
-        "espn_id": "93",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+        "name": "Luton Town",
+        "slug": "luton-town",
+        "espn_id": "301",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/301.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Athletic Club",
+          "matched_name": "Luton Town",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Real Betis",
-        "slug": "real-betis",
-        "espn_id": "244",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+        "name": "Crystal Palace U21",
+        "slug": "crystal-palace-u21",
+        "espn_id": "21033",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21033.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Real Betis",
+          "matched_name": "Crystal Palace U21",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.trophy/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2026-12-21-2000-athletic-club-real-betis.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/efl-trophy-2026-12-22-1900-luton-town-crystal-palace-u21.png"
     },
     {
-      "event_id": "primeira-liga-2026-12-21-2045-fc-famalicao-fc-porto",
-      "event_name": "FC Famalicao vs FC Porto",
+      "event_id": "efl-trophy-2026-12-22-1900-notts-county-blackpool",
+      "event_name": "Notts County vs Blackpool",
+      "competition": {
+        "id": "efl-trophy",
+        "name": "English EFL Trophy",
+        "country": "England",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2308.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-22T19:00:00Z",
+      "start_time_pkt": "2026-12-23T00:00:00+05:00",
+      "start_timestamp": 1797966000,
+      "display_date": "2026-12-23",
+      "display_time": "12:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Notts County",
+        "slug": "notts-county",
+        "espn_id": "340",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Notts County",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Blackpool",
+        "slug": "blackpool",
+        "espn_id": "346",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Blackpool",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.trophy/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/efl-trophy-2026-12-22-1900-notts-county-blackpool.png"
+    },
+    {
+      "event_id": "efl-trophy-2026-12-22-1900-wycombe-wanderers-arsenal-u21",
+      "event_name": "Wycombe Wanderers vs Arsenal U21",
+      "competition": {
+        "id": "efl-trophy",
+        "name": "English EFL Trophy",
+        "country": "England",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2308.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-22T19:00:00Z",
+      "start_time_pkt": "2026-12-23T00:00:00+05:00",
+      "start_timestamp": 1797966000,
+      "display_date": "2026-12-23",
+      "display_time": "12:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Wycombe Wanderers",
+        "slug": "wycombe-wanderers",
+        "espn_id": "344",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Wycombe Wanderers",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Arsenal U21",
+        "slug": "arsenal-u21",
+        "espn_id": "19299",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19299.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Arsenal U21",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.trophy/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/efl-trophy-2026-12-22-1900-wycombe-wanderers-arsenal-u21.png"
+    },
+    {
+      "event_id": "league-one-2026-12-22-1945-mansfield-town-leyton-orient",
+      "event_name": "Mansfield Town vs Leyton Orient",
+      "competition": {
+        "id": "league-one",
+        "name": "English League One",
+        "country": "England",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/25.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-22T19:45:00Z",
+      "start_time_pkt": "2026-12-23T00:45:00+05:00",
+      "start_timestamp": 1797968700,
+      "display_date": "2026-12-23",
+      "display_time": "12:45 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Mansfield Town",
+        "slug": "mansfield-town",
+        "espn_id": "304",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Mansfield Town",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Leyton Orient",
+        "slug": "leyton-orient",
+        "espn_id": "309",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Leyton Orient",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2026-12-22-1945-mansfield-town-leyton-orient.png"
+    },
+    {
+      "event_id": "primeira-liga-2026-12-22-2045-sporting-cp-estoril",
+      "event_name": "Sporting CP vs Estoril",
       "competition": {
         "id": "primeira-liga",
         "name": "Portuguese Primeira Liga",
@@ -187,38 +299,38 @@
         "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-21",
-      "match_date": "2026-12-21",
-      "match_date_utc": "2026-12-21",
-      "match_date_pkt": "2026-12-22",
-      "start_time_utc": "2026-12-21T20:45:00Z",
-      "start_time_pkt": "2026-12-22T01:45:00+05:00",
-      "start_timestamp": 1797885900,
-      "display_date": "2026-12-22",
+      "source_date": "2026-12-22",
+      "match_date": "2026-12-22",
+      "match_date_utc": "2026-12-22",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-22T20:45:00Z",
+      "start_time_pkt": "2026-12-23T01:45:00+05:00",
+      "start_timestamp": 1797972300,
+      "display_date": "2026-12-23",
       "display_time": "01:45 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "FC Famalicao",
-        "slug": "fc-famalicao",
-        "espn_id": "12698",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+        "name": "Sporting CP",
+        "slug": "sporting-cp",
+        "espn_id": "2250",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "FC Famalicao",
+          "matched_name": "Sporting CP",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "FC Porto",
-        "slug": "fc-porto",
-        "espn_id": "437",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+        "name": "Estoril",
+        "slug": "estoril",
+        "espn_id": "12216",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "FC Porto",
+          "matched_name": "Estoril",
           "is_fallback": false
         }
       },
@@ -228,68 +340,68 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-21-2045-fc-famalicao-fc-porto.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-22-2045-sporting-cp-estoril.png"
     },
     {
-      "event_id": "indian-super-league-2026-12-22-1130-bengaluru-fc-punjab-fc",
-      "event_name": "Bengaluru FC vs Punjab FC",
+      "event_id": "liga-mx-women-2026-12-23-0200-america-monterrey",
+      "event_name": "América vs Monterrey",
       "competition": {
-        "id": "indian-super-league",
-        "name": "Indian Super League",
-        "country": "India",
-        "round": "Regular Fixture",
+        "id": "liga-mx-women",
+        "name": "Liga MX Femenil",
+        "country": "Mexico",
+        "round": "2nd Leg - América lead 4-2 on aggregate",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
+        "logo_url": null
       },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-22",
-      "match_date": "2026-12-22",
-      "match_date_utc": "2026-12-22",
-      "match_date_pkt": "2026-12-22",
-      "start_time_utc": "2026-12-22T11:30:00Z",
-      "start_time_pkt": "2026-12-22T16:30:00+05:00",
-      "start_timestamp": 1797939000,
-      "display_date": "2026-12-22",
-      "display_time": "04:30 PM",
+      "round": "2nd Leg - América lead 4-2 on aggregate",
+      "source_date": "2026-12-23",
+      "match_date": "2026-12-23",
+      "match_date_utc": "2026-12-23",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-23T02:00:00Z",
+      "start_time_pkt": "2026-12-23T07:00:00+05:00",
+      "start_timestamp": 1797991200,
+      "display_date": "2026-12-23",
+      "display_time": "07:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Bengaluru FC",
-        "slug": "bengaluru-fc",
-        "espn_id": "18851",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18851.png",
+        "name": "América",
+        "slug": "america",
+        "espn_id": "22415",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22415.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Bengaluru FC",
+          "matched_name": "América",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Punjab FC",
-        "slug": "punjab-fc",
-        "espn_id": "18894",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18894.png",
+        "name": "Monterrey",
+        "slug": "monterrey",
+        "espn_id": "21537",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21537.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Punjab FC",
+          "matched_name": "Monterrey",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-22-1130-bengaluru-fc-punjab-fc.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-mx-women-2026-12-23-0200-america-monterrey.png"
     },
     {
-      "event_id": "club-friendlies-2026-12-22-1400-tigres-uanl-fc-juarez",
-      "event_name": "Tigres UANL vs FC Juárez",
+      "event_id": "club-friendlies-2026-12-23-1200-retro-abc",
+      "event_name": "Retró vs ABC",
       "competition": {
         "id": "club-friendlies",
         "name": "Club Friendly Games",
@@ -299,38 +411,38 @@
         "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-22",
-      "match_date": "2026-12-22",
-      "match_date_utc": "2026-12-22",
-      "match_date_pkt": "2026-12-22",
-      "start_time_utc": "2026-12-22T14:00:00Z",
-      "start_time_pkt": "2026-12-22T19:00:00+05:00",
-      "start_timestamp": 1797948000,
-      "display_date": "2026-12-22",
-      "display_time": "07:00 PM",
+      "source_date": "2026-12-23",
+      "match_date": "2026-12-23",
+      "match_date_utc": "2026-12-23",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-23T12:00:00Z",
+      "start_time_pkt": "2026-12-23T17:00:00+05:00",
+      "start_timestamp": 1798027200,
+      "display_date": "2026-12-23",
+      "display_time": "05:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Tigres UANL",
-        "slug": "tigres-uanl",
-        "espn_id": "232",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
+        "name": "Retró",
+        "slug": "retro",
+        "espn_id": "20896",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/retro.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Tigres UANL",
-          "is_fallback": false
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
         }
       },
       "away_team": {
-        "name": "FC Juárez",
-        "slug": "fc-juarez",
-        "espn_id": "17851",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17851.png",
+        "name": "ABC",
+        "slug": "abc",
+        "espn_id": "9965",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9965.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "FC Juárez",
+          "matched_name": "ABC",
           "is_fallback": false
         }
       },
@@ -340,120 +452,120 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-22-1400-tigres-uanl-fc-juarez.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-23-1200-retro-abc.png"
     },
     {
-      "event_id": "indian-super-league-2026-12-22-1400-fc-goa-mohun-bagan-super-giant",
-      "event_name": "FC GOA vs Mohun Bagan Super Giant",
+      "event_id": "club-friendlies-2026-12-23-1300-maringa-gremio-prudente",
+      "event_name": "Maringá vs Gremio Prudente",
       "competition": {
-        "id": "indian-super-league",
-        "name": "Indian Super League",
-        "country": "India",
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
+        "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-22",
-      "match_date": "2026-12-22",
-      "match_date_utc": "2026-12-22",
-      "match_date_pkt": "2026-12-22",
-      "start_time_utc": "2026-12-22T14:00:00Z",
-      "start_time_pkt": "2026-12-22T19:00:00+05:00",
-      "start_timestamp": 1797948000,
-      "display_date": "2026-12-22",
-      "display_time": "07:00 PM",
+      "source_date": "2026-12-23",
+      "match_date": "2026-12-23",
+      "match_date_utc": "2026-12-23",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-23T13:00:00Z",
+      "start_time_pkt": "2026-12-23T18:00:00+05:00",
+      "start_timestamp": 1798030800,
+      "display_date": "2026-12-23",
+      "display_time": "06:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "FC GOA",
-        "slug": "fc-goa",
-        "espn_id": "18003",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18003.png",
+        "name": "Maringá",
+        "slug": "maringa",
+        "espn_id": "17715",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/maringa.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "FC GOA",
-          "is_fallback": false
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
         }
       },
       "away_team": {
-        "name": "Mohun Bagan Super Giant",
-        "slug": "mohun-bagan-super-giant",
-        "espn_id": "20774",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20774.png",
+        "name": "Gremio Prudente",
+        "slug": "gremio-prudente",
+        "espn_id": "134303",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/gremio-prudente.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Mohun Bagan Super Giant",
-          "is_fallback": false
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2026-12-22-1400-fc-goa-mohun-bagan-super-giant.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-23-1300-maringa-gremio-prudente.png"
     },
     {
-      "event_id": "primeira-liga-2026-12-22-1845-braga-academico-de-viseu",
-      "event_name": "Braga vs Académico de Viseu",
+      "event_id": "club-friendlies-2026-12-23-1830-botafogo-pb-quinho-fc",
+      "event_name": "Botafogo PB vs Quinho FC",
       "competition": {
-        "id": "primeira-liga",
-        "name": "Portuguese Primeira Liga",
-        "country": "Portugal",
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+        "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-22",
-      "match_date": "2026-12-22",
-      "match_date_utc": "2026-12-22",
-      "match_date_pkt": "2026-12-22",
-      "start_time_utc": "2026-12-22T18:45:00Z",
-      "start_time_pkt": "2026-12-22T23:45:00+05:00",
-      "start_timestamp": 1797965100,
-      "display_date": "2026-12-22",
-      "display_time": "11:45 PM",
+      "source_date": "2026-12-23",
+      "match_date": "2026-12-23",
+      "match_date_utc": "2026-12-23",
+      "match_date_pkt": "2026-12-23",
+      "start_time_utc": "2026-12-23T18:30:00Z",
+      "start_time_pkt": "2026-12-23T23:30:00+05:00",
+      "start_timestamp": 1798050600,
+      "display_date": "2026-12-23",
+      "display_time": "11:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Braga",
-        "slug": "braga",
-        "espn_id": "2994",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+        "name": "Botafogo PB",
+        "slug": "botafogo-pb",
+        "espn_id": "17317",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17317.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Braga",
+          "matched_name": "Botafogo PB",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Académico de Viseu",
-        "slug": "academico-de-viseu",
-        "espn_id": "21607",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
+        "name": "Quinho FC",
+        "slug": "quinho-fc",
+        "espn_id": "134207",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/quinho-fc.png",
         "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Académico de Viseu",
-          "is_fallback": false
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-21T16:58:19.675227+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2026-12-22-1845-braga-academico-de-viseu.png"
+      "last_updated": "2026-12-22T08:59:06.834677+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-23-1830-botafogo-pb-quinho-fc.png"
     }
   ]
 }

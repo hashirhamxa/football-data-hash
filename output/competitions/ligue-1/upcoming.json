@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-23T01:45:49.622342+00:00",
+  "generated_at": "2026-12-24T13:03:44.952585+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 5,
+  "total_events": 6,
   "events": [
     {
       "event_id": "ligue-1-2027-01-02-1600-brest-marseille",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-23T01:37:39.645521+00:00",
+      "last_updated": "2026-12-24T12:54:41.741815+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-02-1600-brest-marseille.png"
     },
     {
@@ -120,7 +120,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-23T01:37:39.645521+00:00",
+      "last_updated": "2026-12-24T12:54:41.741815+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-02-2000-as-monaco-nice.png"
     },
     {
@@ -176,7 +176,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-23T01:37:39.645521+00:00",
+      "last_updated": "2026-12-24T12:54:41.741815+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-02-2000-lorient-aj-auxerre.png"
     },
     {
@@ -232,7 +232,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-23T01:37:39.645521+00:00",
+      "last_updated": "2026-12-24T12:54:41.741815+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-02-2000-toulouse-angers.png"
     },
     {
@@ -288,8 +288,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-23T01:37:39.645521+00:00",
+      "last_updated": "2026-12-24T12:54:41.741815+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-02-2000-troyes-stade-rennais.png"
+    },
+    {
+      "event_id": "ligue-1-2027-01-03-1400-le-mans-lyon",
+      "event_name": "Le Mans vs Lyon",
+      "competition": {
+        "id": "ligue-1",
+        "name": "French Ligue 1",
+        "country": "France",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-03",
+      "match_date": "2027-01-03",
+      "match_date_utc": "2027-01-03",
+      "match_date_pkt": "2027-01-03",
+      "start_time_utc": "2027-01-03T14:00:00Z",
+      "start_time_pkt": "2027-01-03T19:00:00+05:00",
+      "start_timestamp": 1798984800,
+      "display_date": "2027-01-03",
+      "display_time": "07:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Le Mans",
+        "slug": "le-mans",
+        "espn_id": "2697",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Le Mans",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Lyon",
+        "slug": "lyon",
+        "espn_id": "167",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Lyon",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-24T12:54:41.741815+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-03-1400-le-mans-lyon.png"
     }
   ]
 }

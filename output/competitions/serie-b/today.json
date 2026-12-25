@@ -7,10 +7,67 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-24T13:03:45.107645+00:00",
+  "generated_at": "2026-12-25T21:36:14.356731+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-24",
-  "target_day_name": "Thursday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-26",
+  "target_day_name": "Saturday",
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "serie-b-2026-12-26-1615-us-avellino-juve-stabia",
+      "event_name": "US Avellino vs Juve Stabia",
+      "competition": {
+        "id": "serie-b",
+        "name": "Italian Serie B",
+        "country": "Italy",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-26",
+      "match_date": "2026-12-26",
+      "match_date_utc": "2026-12-26",
+      "match_date_pkt": "2026-12-26",
+      "start_time_utc": "2026-12-26T16:15:00Z",
+      "start_time_pkt": "2026-12-26T21:15:00+05:00",
+      "start_timestamp": 1798301700,
+      "display_date": "2026-12-26",
+      "display_time": "09:15 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "US Avellino",
+        "slug": "us-avellino",
+        "espn_id": "4055",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "US Avellino",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Juve Stabia",
+        "slug": "juve-stabia",
+        "espn_id": "3975",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Juve Stabia",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-25T21:29:19.164098+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-b-2026-12-26-1615-us-avellino-juve-stabia.png"
+    }
+  ]
 }

@@ -7,71 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-25T21:36:14.045451+00:00",
+  "generated_at": "2026-12-26T19:11:12.246408+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-27",
-  "target_day_name": "Sunday",
-  "total_events": 3,
+  "target_date_pkt": "2026-12-28",
+  "target_day_name": "Monday",
+  "total_events": 1,
   "events": [
     {
-      "event_id": "premier-league-2026-12-26-2000-newcastle-united-manchester-city",
-      "event_name": "Newcastle United vs Manchester City",
-      "competition": {
-        "id": "premier-league",
-        "name": "English Premier League",
-        "country": "England",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-26",
-      "match_date": "2026-12-26",
-      "match_date_utc": "2026-12-26",
-      "match_date_pkt": "2026-12-27",
-      "start_time_utc": "2026-12-26T20:00:00Z",
-      "start_time_pkt": "2026-12-27T01:00:00+05:00",
-      "start_timestamp": 1798315200,
-      "display_date": "2026-12-27",
-      "display_time": "01:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Newcastle United",
-        "slug": "newcastle-united",
-        "espn_id": "361",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Newcastle United",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Manchester City",
-        "slug": "manchester-city",
-        "espn_id": "382",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Manchester City",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-25T21:29:19.164098+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2026-12-26-2000-newcastle-united-manchester-city.png"
-    },
-    {
-      "event_id": "premier-league-2026-12-27-1400-coventry-city-chelsea",
-      "event_name": "Coventry City vs Chelsea",
+      "event_id": "premier-league-2026-12-27-1900-crystal-palace-arsenal",
+      "event_name": "Crystal Palace vs Arsenal",
       "competition": {
         "id": "premier-league",
         "name": "English Premier League",
@@ -84,35 +28,35 @@
       "source_date": "2026-12-27",
       "match_date": "2026-12-27",
       "match_date_utc": "2026-12-27",
-      "match_date_pkt": "2026-12-27",
-      "start_time_utc": "2026-12-27T14:00:00Z",
-      "start_time_pkt": "2026-12-27T19:00:00+05:00",
-      "start_timestamp": 1798380000,
-      "display_date": "2026-12-27",
-      "display_time": "07:00 PM",
+      "match_date_pkt": "2026-12-28",
+      "start_time_utc": "2026-12-27T19:00:00Z",
+      "start_time_pkt": "2026-12-28T00:00:00+05:00",
+      "start_timestamp": 1798398000,
+      "display_date": "2026-12-28",
+      "display_time": "12:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Coventry City",
-        "slug": "coventry-city",
-        "espn_id": "388",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+        "name": "Crystal Palace",
+        "slug": "crystal-palace",
+        "espn_id": "384",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Coventry City",
+          "matched_name": "Crystal Palace",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Chelsea",
-        "slug": "chelsea",
-        "espn_id": "363",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+        "name": "Arsenal",
+        "slug": "arsenal",
+        "espn_id": "359",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Chelsea",
+          "matched_name": "Arsenal",
           "is_fallback": false
         }
       },
@@ -122,64 +66,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-25T21:29:19.164098+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2026-12-27-1400-coventry-city-chelsea.png"
-    },
-    {
-      "event_id": "premier-league-2026-12-27-1630-manchester-united-nottingham-forest",
-      "event_name": "Manchester United vs Nottingham Forest",
-      "competition": {
-        "id": "premier-league",
-        "name": "English Premier League",
-        "country": "England",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-27",
-      "match_date": "2026-12-27",
-      "match_date_utc": "2026-12-27",
-      "match_date_pkt": "2026-12-27",
-      "start_time_utc": "2026-12-27T16:30:00Z",
-      "start_time_pkt": "2026-12-27T21:30:00+05:00",
-      "start_timestamp": 1798389000,
-      "display_date": "2026-12-27",
-      "display_time": "09:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Manchester United",
-        "slug": "manchester-united",
-        "espn_id": "360",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Manchester United",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Nottingham Forest",
-        "slug": "nottingham-forest",
-        "espn_id": "393",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Nottingham Forest",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-25T21:29:19.164098+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2026-12-27-1630-manchester-united-nottingham-forest.png"
+      "last_updated": "2026-12-26T19:02:42.628129+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2026-12-27-1900-crystal-palace-arsenal.png"
     }
   ]
 }

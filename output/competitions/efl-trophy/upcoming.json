@@ -7,8 +7,65 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-25T21:36:14.454058+00:00",
+  "generated_at": "2026-12-26T19:11:12.674213+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 0,
-  "events": []
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "efl-trophy-2027-01-05-1945-fleetwood-town-sheffield-wednesday",
+      "event_name": "Fleetwood Town vs Sheffield Wednesday",
+      "competition": {
+        "id": "efl-trophy",
+        "name": "English EFL Trophy",
+        "country": "England",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2308.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-05",
+      "match_date": "2027-01-05",
+      "match_date_utc": "2027-01-05",
+      "match_date_pkt": "2027-01-06",
+      "start_time_utc": "2027-01-05T19:45:00Z",
+      "start_time_pkt": "2027-01-06T00:45:00+05:00",
+      "start_timestamp": 1799178300,
+      "display_date": "2027-01-06",
+      "display_time": "12:45 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Fleetwood Town",
+        "slug": "fleetwood-town",
+        "espn_id": "3891",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Fleetwood Town",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Sheffield Wednesday",
+        "slug": "sheffield-wednesday",
+        "espn_id": "399",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/399.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Sheffield Wednesday",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.trophy/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-26T19:02:42.628129+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/efl-trophy-2027-01-05-1945-fleetwood-town-sheffield-wednesday.png"
+    }
+  ]
 }

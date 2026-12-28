@@ -346,6 +346,9 @@ TOURNAMENT_NAME_MAP = {
     "dutch eerste divisie": "eerste-divisie",
     "keuken kampioen divisie": "eerste-divisie",
     "dutch keuken kampioen divisie": "eerste-divisie",
+    "egyptian premier league": "egyptian-premier-league",
+    "egypt premier league": "egyptian-premier-league",
+    "nile league": "egyptian-premier-league",
 }
 
 

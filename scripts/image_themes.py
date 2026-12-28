@@ -2653,6 +2653,25 @@ THEMES_REGISTRY: Dict[str, CompetitionTheme] = {
         crest_container_style="modern_frame"
     ),
 
+    # Egyptian Premier League: Pharaonic gold, deep Nile teal & scarlet crimson
+    "egyptian-premier-league": CompetitionTheme(
+        competition_id="egyptian-premier-league",
+        name="Egyptian Premier League",
+        background_top=(20, 14, 14),
+        background_bottom=(8, 20, 22),
+        primary=(235, 180, 45),
+        secondary=(195, 25, 45),
+        highlight=(255, 235, 165),
+        text_primary=(255, 255, 255),
+        text_secondary=(240, 225, 200),
+        panel_color=(24, 18, 20, 225),
+        panel_border=(235, 180, 45, 185),
+        pattern="laliga_radial_spectrum",
+        center_style="nations_league_vs",
+        font_family="montserrat",
+        crest_container_style="halo"
+    ),
+
     # 56. Neutral / Unknown Fallback: Sleek graphite/slate, ice-blue/platinum accents
     "neutral-fallback": CompetitionTheme(
         competition_id="neutral-fallback",

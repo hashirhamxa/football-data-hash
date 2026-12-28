@@ -7,10 +7,67 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-26T19:11:12.778107+00:00",
+  "generated_at": "2026-12-28T14:08:05.205942+00:00",
   "feed_type": "today",
-  "target_date_pkt": "2026-12-27",
-  "target_day_name": "Sunday",
-  "total_events": 0,
-  "events": []
+  "target_date_pkt": "2026-12-28",
+  "target_day_name": "Monday",
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "club-friendlies-2026-12-28-1600-necaxa-club-atletico-morelia",
+      "event_name": "Necaxa vs Club Atlético Morelia",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-28",
+      "match_date": "2026-12-28",
+      "match_date_utc": "2026-12-28",
+      "match_date_pkt": "2026-12-28",
+      "start_time_utc": "2026-12-28T16:00:00Z",
+      "start_time_pkt": "2026-12-28T21:00:00+05:00",
+      "start_timestamp": 1798473600,
+      "display_date": "2026-12-28",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Necaxa",
+        "slug": "necaxa",
+        "espn_id": "229",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Necaxa",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Club Atlético Morelia",
+        "slug": "club-atletico-morelia",
+        "espn_id": "221",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/221.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Club Atlético Morelia",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-28T14:00:23.578237+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-28-1600-necaxa-club-atletico-morelia.png"
+    }
+  ]
 }

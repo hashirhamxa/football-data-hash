@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-28T14:21:13.831694+00:00",
+  "generated_at": "2026-12-29T18:34:34.509726+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-29",
-  "target_day_name": "Tuesday",
-  "total_events": 3,
+  "target_date_pkt": "2026-12-30",
+  "target_day_name": "Wednesday",
+  "total_events": 5,
   "events": [
     {
-      "event_id": "club-friendlies-2026-12-28-2100-tijuana-puebla",
-      "event_name": "Tijuana vs Puebla",
+      "event_id": "club-friendlies-2026-12-30-1300-juventude-hercilio-luz",
+      "event_name": "Juventude vs Hercílio Luz",
       "competition": {
         "id": "club-friendlies",
         "name": "Club Friendly Games",
@@ -25,15 +25,127 @@
         "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-28",
-      "match_date": "2026-12-28",
-      "match_date_utc": "2026-12-28",
-      "match_date_pkt": "2026-12-29",
-      "start_time_utc": "2026-12-28T21:00:00Z",
-      "start_time_pkt": "2026-12-29T02:00:00+05:00",
-      "start_timestamp": 1798491600,
-      "display_date": "2026-12-29",
-      "display_time": "02:00 AM",
+      "source_date": "2026-12-30",
+      "match_date": "2026-12-30",
+      "match_date_utc": "2026-12-30",
+      "match_date_pkt": "2026-12-30",
+      "start_time_utc": "2026-12-30T13:00:00Z",
+      "start_time_pkt": "2026-12-30T18:00:00+05:00",
+      "start_timestamp": 1798635600,
+      "display_date": "2026-12-30",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Juventude",
+        "slug": "juventude",
+        "espn_id": "6270",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6270.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Juventude",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Hercílio Luz",
+        "slug": "hercilio-luz",
+        "espn_id": "134330",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/hercilio-luz.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-29T18:07:48.137134+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-30-1300-juventude-hercilio-luz.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-30-1800-america-mineiro-democrata-sl",
+      "event_name": "América Mineiro vs Democrata SL",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-30",
+      "match_date": "2026-12-30",
+      "match_date_utc": "2026-12-30",
+      "match_date_pkt": "2026-12-30",
+      "start_time_utc": "2026-12-30T18:00:00Z",
+      "start_time_pkt": "2026-12-30T23:00:00+05:00",
+      "start_timestamp": 1798653600,
+      "display_date": "2026-12-30",
+      "display_time": "11:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "América Mineiro",
+        "slug": "america-mineiro",
+        "espn_id": "6154",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6154.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "América Mineiro",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Democrata SL",
+        "slug": "democrata-sl",
+        "espn_id": "21776",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/democrata-sl.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-29T18:07:48.137134+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-30-1800-america-mineiro-democrata-sl.png"
+    },
+    {
+      "event_id": "club-friendlies-2026-12-30-1800-tijuana-fc-juarez",
+      "event_name": "Tijuana vs FC Juárez",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2026-12-30",
+      "match_date": "2026-12-30",
+      "match_date_utc": "2026-12-30",
+      "match_date_pkt": "2026-12-30",
+      "start_time_utc": "2026-12-30T18:00:00Z",
+      "start_time_pkt": "2026-12-30T23:00:00+05:00",
+      "start_timestamp": 1798653600,
+      "display_date": "2026-12-30",
+      "display_time": "11:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
@@ -49,14 +161,14 @@
         }
       },
       "away_team": {
-        "name": "Puebla",
-        "slug": "puebla",
-        "espn_id": "231",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png",
+        "name": "FC Juárez",
+        "slug": "fc-juarez",
+        "espn_id": "17851",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17851.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Puebla",
+          "matched_name": "FC Juárez",
           "is_fallback": false
         }
       },
@@ -66,12 +178,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-28T14:14:14.461118+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-28-2100-tijuana-puebla.png"
+      "last_updated": "2026-12-29T18:07:48.137134+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-30-1800-tijuana-fc-juarez.png"
     },
     {
-      "event_id": "club-friendlies-2026-12-29-1300-londrina-operario-ms",
-      "event_name": "Londrina vs Operário MS",
+      "event_id": "club-friendlies-2026-12-30-1815-csa-america-se",
+      "event_name": "CSA vs América SE",
       "competition": {
         "id": "club-friendlies",
         "name": "Club Friendly Games",
@@ -81,34 +193,34 @@
         "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-29",
-      "match_date": "2026-12-29",
-      "match_date_utc": "2026-12-29",
-      "match_date_pkt": "2026-12-29",
-      "start_time_utc": "2026-12-29T13:00:00Z",
-      "start_time_pkt": "2026-12-29T18:00:00+05:00",
-      "start_timestamp": 1798549200,
-      "display_date": "2026-12-29",
-      "display_time": "06:00 PM",
+      "source_date": "2026-12-30",
+      "match_date": "2026-12-30",
+      "match_date_utc": "2026-12-30",
+      "match_date_pkt": "2026-12-30",
+      "start_time_utc": "2026-12-30T18:15:00Z",
+      "start_time_pkt": "2026-12-30T23:15:00+05:00",
+      "start_timestamp": 1798654500,
+      "display_date": "2026-12-30",
+      "display_time": "11:15 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Londrina",
-        "slug": "londrina",
-        "espn_id": "17333",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17333.png",
+        "name": "CSA",
+        "slug": "csa",
+        "espn_id": "7531",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7531.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Londrina",
+          "matched_name": "CSA",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Operário MS",
-        "slug": "operario-ms",
-        "espn_id": "19400",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/operario-ms.png",
+        "name": "América SE",
+        "slug": "america-se",
+        "espn_id": "131677",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/america-se.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -122,12 +234,12 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-28T14:14:14.461118+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-29-1300-londrina-operario-ms.png"
+      "last_updated": "2026-12-29T18:07:48.137134+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-30-1815-csa-america-se.png"
     },
     {
-      "event_id": "club-friendlies-2026-12-29-1800-tropezon-rayo-cantabria",
-      "event_name": "Tropezón vs Rayo Cantabria",
+      "event_id": "club-friendlies-2026-12-30-1830-botafogo-pb-santa-cruz-de-natal",
+      "event_name": "Botafogo PB vs Santa Cruz de Natal",
       "competition": {
         "id": "club-friendlies",
         "name": "Club Friendly Games",
@@ -137,34 +249,34 @@
         "logo_url": null
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-29",
-      "match_date": "2026-12-29",
-      "match_date_utc": "2026-12-29",
-      "match_date_pkt": "2026-12-29",
-      "start_time_utc": "2026-12-29T18:00:00Z",
-      "start_time_pkt": "2026-12-29T23:00:00+05:00",
-      "start_timestamp": 1798567200,
-      "display_date": "2026-12-29",
-      "display_time": "11:00 PM",
+      "source_date": "2026-12-30",
+      "match_date": "2026-12-30",
+      "match_date_utc": "2026-12-30",
+      "match_date_pkt": "2026-12-30",
+      "start_time_utc": "2026-12-30T18:30:00Z",
+      "start_time_pkt": "2026-12-30T23:30:00+05:00",
+      "start_timestamp": 1798655400,
+      "display_date": "2026-12-30",
+      "display_time": "11:30 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Tropezón",
-        "slug": "tropezon",
-        "espn_id": "131462",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/tropezon.png",
+        "name": "Botafogo PB",
+        "slug": "botafogo-pb",
+        "espn_id": "17317",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17317.png",
         "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Botafogo PB",
+          "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Rayo Cantabria",
-        "slug": "rayo-cantabria",
-        "espn_id": "133049",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/rayo-cantabria.png",
+        "name": "Santa Cruz de Natal",
+        "slug": "santa-cruz-de-natal",
+        "espn_id": "19961",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/santa-cruz-de-natal.png",
         "logo_resolution": {
           "source": "fallback",
           "confidence": 0.0,
@@ -178,8 +290,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-28T14:14:14.461118+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-29-1800-tropezon-rayo-cantabria.png"
+      "last_updated": "2026-12-29T18:07:48.137134+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-30-1830-botafogo-pb-santa-cruz-de-natal.png"
     }
   ]
 }

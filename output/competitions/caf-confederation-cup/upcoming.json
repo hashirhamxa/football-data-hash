@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-30T18:48:47.041615+00:00",
+  "generated_at": "2026-12-31T17:54:32.131969+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 1,
+  "total_events": 2,
   "events": [
     {
       "event_id": "caf-confederation-cup-2027-01-08-1300-singida-black-stars-red-arrows",
@@ -64,8 +64,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-30T18:38:11.901776+00:00",
+      "last_updated": "2026-12-31T17:43:10.130417+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2027-01-08-1300-singida-black-stars-red-arrows.png"
+    },
+    {
+      "event_id": "caf-confederation-cup-2027-01-08-1600-al-ahli-tripoli-durban-city",
+      "event_name": "Al Ahli Tripoli vs Durban City",
+      "competition": {
+        "id": "caf-confederation-cup",
+        "name": "CAF Confederation Cup",
+        "country": "Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-08",
+      "match_date": "2027-01-08",
+      "match_date_utc": "2027-01-08",
+      "match_date_pkt": "2027-01-08",
+      "start_time_utc": "2027-01-08T16:00:00Z",
+      "start_time_pkt": "2027-01-08T21:00:00+05:00",
+      "start_timestamp": 1799424000,
+      "display_date": "2027-01-08",
+      "display_time": "09:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Al Ahli Tripoli",
+        "slug": "al-ahli-tripoli",
+        "espn_id": "18827",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/al-ahli-tripoli.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Durban City",
+        "slug": "durban-city",
+        "espn_id": "22348",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22348.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Durban City",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2027-01-08-1600-al-ahli-tripoli-durban-city.png"
     }
   ]
 }

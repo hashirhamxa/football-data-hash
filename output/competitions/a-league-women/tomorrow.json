@@ -7,15 +7,15 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-30T18:48:46.896320+00:00",
+  "generated_at": "2026-12-31T17:54:31.965689+00:00",
   "feed_type": "tomorrow",
-  "target_date_pkt": "2026-12-31",
-  "target_day_name": "Thursday",
+  "target_date_pkt": "2027-01-01",
+  "target_day_name": "Friday",
   "total_events": 1,
   "events": [
     {
-      "event_id": "a-league-women-2026-12-31-0515-central-coast-mariners-melbourne-city",
-      "event_name": "Central Coast Mariners vs Melbourne City",
+      "event_id": "a-league-women-2027-01-01-0600-newcastle-jets-wellington-phoenix",
+      "event_name": "Newcastle Jets  vs Wellington Phoenix",
       "competition": {
         "id": "a-league-women",
         "name": "Australian A-League Women",
@@ -25,38 +25,38 @@
         "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-31",
-      "match_date": "2026-12-31",
-      "match_date_utc": "2026-12-31",
-      "match_date_pkt": "2026-12-31",
-      "start_time_utc": "2026-12-31T05:15:00Z",
-      "start_time_pkt": "2026-12-31T10:15:00+05:00",
-      "start_timestamp": 1798694100,
-      "display_date": "2026-12-31",
-      "display_time": "10:15 AM",
+      "source_date": "2027-01-01",
+      "match_date": "2027-01-01",
+      "match_date_utc": "2027-01-01",
+      "match_date_pkt": "2027-01-01",
+      "start_time_utc": "2027-01-01T06:00:00Z",
+      "start_time_pkt": "2027-01-01T11:00:00+05:00",
+      "start_timestamp": 1798783200,
+      "display_date": "2027-01-01",
+      "display_time": "11:00 AM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "Central Coast Mariners",
-        "slug": "central-coast-mariners",
-        "espn_id": "21991",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/central-coast-mariners.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "away_team": {
-        "name": "Melbourne City",
-        "slug": "melbourne-city",
-        "espn_id": "20280",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20280.png",
+        "name": "Newcastle Jets ",
+        "slug": "newcastle-jets",
+        "espn_id": "20287",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20287.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Melbourne City",
+          "matched_name": "Newcastle Jets ",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Wellington Phoenix",
+        "slug": "wellington-phoenix",
+        "espn_id": "21133",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21133.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Wellington Phoenix",
           "is_fallback": false
         }
       },
@@ -66,8 +66,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-30T18:38:11.901776+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2026-12-31-0515-central-coast-mariners-melbourne-city.png"
+      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2027-01-01-0600-newcastle-jets-wellington-phoenix.png"
     }
   ]
 }

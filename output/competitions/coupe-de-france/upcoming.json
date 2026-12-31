@@ -7,8 +7,121 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-30T18:48:47.086931+00:00",
+  "generated_at": "2026-12-31T17:54:32.181261+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 0,
-  "events": []
+  "total_events": 2,
+  "events": [
+    {
+      "event_id": "coupe-de-france-2027-01-08-1945-nimes-montpellier",
+      "event_name": "Nimes vs Montpellier",
+      "competition": {
+        "id": "coupe-de-france",
+        "name": "Coupe de France",
+        "country": "France",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-08",
+      "match_date": "2027-01-08",
+      "match_date_utc": "2027-01-08",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-08T19:45:00Z",
+      "start_time_pkt": "2027-01-09T00:45:00+05:00",
+      "start_timestamp": 1799437500,
+      "display_date": "2027-01-09",
+      "display_time": "12:45 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Nimes",
+        "slug": "nimes",
+        "espn_id": "7730",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7730.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Nimes",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Montpellier",
+        "slug": "montpellier",
+        "espn_id": "274",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Montpellier",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/coupe-de-france-2027-01-08-1945-nimes-montpellier.png"
+    },
+    {
+      "event_id": "coupe-de-france-2027-01-08-2000-us-marseille-endoume-lyon",
+      "event_name": "US Marseille Endoume vs Lyon",
+      "competition": {
+        "id": "coupe-de-france",
+        "name": "Coupe de France",
+        "country": "France",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-08",
+      "match_date": "2027-01-08",
+      "match_date_utc": "2027-01-08",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-08T20:00:00Z",
+      "start_time_pkt": "2027-01-09T01:00:00+05:00",
+      "start_timestamp": 1799438400,
+      "display_date": "2027-01-09",
+      "display_time": "01:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "US Marseille Endoume",
+        "slug": "us-marseille-endoume",
+        "espn_id": "17623",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/us-marseille-endoume.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "Lyon",
+        "slug": "lyon",
+        "espn_id": "167",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Lyon",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/coupe-de-france-2027-01-08-2000-us-marseille-endoume-lyon.png"
+    }
+  ]
 }

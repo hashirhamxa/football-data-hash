@@ -2,290 +2,66 @@
   "version": "1.1.0",
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "target_date_pkt": "2026-12-30",
-  "target_day_name": "Wednesday",
-  "generated_at": "2026-12-30T18:48:46.613504+00:00",
-  "total_events": 5,
+  "target_date_pkt": "2026-12-31",
+  "target_day_name": "Thursday",
+  "generated_at": "2026-12-31T17:54:30.298962+00:00",
+  "total_events": 1,
   "events": [
     {
-      "event_id": "club-friendlies-2026-12-30-1800-america-mineiro-democrata-sl",
-      "event_name": "América Mineiro vs Democrata SL",
+      "event_id": "saudi-pro-league-2026-12-31-1700-al-ittihad-al-taawoun",
+      "event_name": "Al Ittihad vs Al Taawoun",
       "competition": {
-        "id": "club-friendlies",
-        "name": "Club Friendly Games",
-        "country": "International",
+        "id": "saudi-pro-league",
+        "name": "Saudi Pro League",
+        "country": "Saudi Arabia",
         "round": "Regular Fixture",
         "group": null,
-        "logo_url": null
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
       },
       "round": "Regular Fixture",
-      "source_date": "2026-12-30",
-      "match_date": "2026-12-30",
-      "match_date_utc": "2026-12-30",
-      "match_date_pkt": "2026-12-30",
-      "start_time_utc": "2026-12-30T18:00:00Z",
-      "start_time_pkt": "2026-12-30T23:00:00+05:00",
-      "start_timestamp": 1798653600,
-      "display_date": "2026-12-30",
-      "display_time": "11:00 PM",
+      "source_date": "2026-12-31",
+      "match_date": "2026-12-31",
+      "match_date_utc": "2026-12-31",
+      "match_date_pkt": "2026-12-31",
+      "start_time_utc": "2026-12-31T17:00:00Z",
+      "start_time_pkt": "2026-12-31T22:00:00+05:00",
+      "start_timestamp": 1798736400,
+      "display_date": "2026-12-31",
+      "display_time": "10:00 PM",
       "display_timezone": "Asia/Karachi",
       "time_status": "confirmed",
       "home_team": {
-        "name": "América Mineiro",
-        "slug": "america-mineiro",
-        "espn_id": "6154",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6154.png",
+        "name": "Al Ittihad",
+        "slug": "al-ittihad",
+        "espn_id": "2276",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "América Mineiro",
+          "matched_name": "Al Ittihad",
           "is_fallback": false
         }
       },
       "away_team": {
-        "name": "Democrata SL",
-        "slug": "democrata-sl",
-        "espn_id": "21776",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/democrata-sl.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-30T18:38:11.901776+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-30-1800-america-mineiro-democrata-sl.png"
-    },
-    {
-      "event_id": "club-friendlies-2026-12-30-1800-tijuana-fc-juarez",
-      "event_name": "Tijuana vs FC Juárez",
-      "competition": {
-        "id": "club-friendlies",
-        "name": "Club Friendly Games",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": null
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-30",
-      "match_date": "2026-12-30",
-      "match_date_utc": "2026-12-30",
-      "match_date_pkt": "2026-12-30",
-      "start_time_utc": "2026-12-30T18:00:00Z",
-      "start_time_pkt": "2026-12-30T23:00:00+05:00",
-      "start_timestamp": 1798653600,
-      "display_date": "2026-12-30",
-      "display_time": "11:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Tijuana",
-        "slug": "tijuana",
-        "espn_id": "10125",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/10125.png",
+        "name": "Al Taawoun",
+        "slug": "al-taawoun",
+        "espn_id": "18459",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Tijuana",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "FC Juárez",
-        "slug": "fc-juarez",
-        "espn_id": "17851",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17851.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "FC Juárez",
+          "matched_name": "Al Taawoun",
           "is_fallback": false
         }
       },
       "data_source": {
         "provider": "ESPN",
         "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-30T18:38:11.901776+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-30-1800-tijuana-fc-juarez.png"
-    },
-    {
-      "event_id": "club-friendlies-2026-12-30-1800-treze-palmeira",
-      "event_name": "Treze vs Palmeira",
-      "competition": {
-        "id": "club-friendlies",
-        "name": "Club Friendly Games",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": null
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-30",
-      "match_date": "2026-12-30",
-      "match_date_utc": "2026-12-30",
-      "match_date_pkt": "2026-12-30",
-      "start_time_utc": "2026-12-30T18:00:00Z",
-      "start_time_pkt": "2026-12-30T23:00:00+05:00",
-      "start_timestamp": 1798653600,
-      "display_date": "2026-12-30",
-      "display_time": "11:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Treze",
-        "slug": "treze",
-        "espn_id": "4902",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Treze",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Palmeira",
-        "slug": "palmeira",
-        "espn_id": "134266",
-        "logo_url": "https://raw.githubusercontent.com/luukhopman/football-logos/master/history/2022-23/Spain%20-%20LaLiga/UD%20Almer%C3%ADa.png",
-        "logo_resolution": {
-          "source": "fuzzy",
-          "confidence": 0.8,
-          "matched_name": "UD Almería",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-30T18:38:11.901776+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-30-1800-treze-palmeira.png"
-    },
-    {
-      "event_id": "club-friendlies-2026-12-30-1815-csa-america-se",
-      "event_name": "CSA vs América SE",
-      "competition": {
-        "id": "club-friendlies",
-        "name": "Club Friendly Games",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": null
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-30",
-      "match_date": "2026-12-30",
-      "match_date_utc": "2026-12-30",
-      "match_date_pkt": "2026-12-30",
-      "start_time_utc": "2026-12-30T18:15:00Z",
-      "start_time_pkt": "2026-12-30T23:15:00+05:00",
-      "start_timestamp": 1798654500,
-      "display_date": "2026-12-30",
-      "display_time": "11:15 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "CSA",
-        "slug": "csa",
-        "espn_id": "7531",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7531.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "CSA",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "América SE",
-        "slug": "america-se",
-        "espn_id": "131677",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/america-se.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-30T18:38:11.901776+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-30-1815-csa-america-se.png"
-    },
-    {
-      "event_id": "club-friendlies-2026-12-30-1830-botafogo-pb-santa-cruz-de-natal",
-      "event_name": "Botafogo PB vs Santa Cruz de Natal",
-      "competition": {
-        "id": "club-friendlies",
-        "name": "Club Friendly Games",
-        "country": "International",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": null
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-30",
-      "match_date": "2026-12-30",
-      "match_date_utc": "2026-12-30",
-      "match_date_pkt": "2026-12-30",
-      "start_time_utc": "2026-12-30T18:30:00Z",
-      "start_time_pkt": "2026-12-30T23:30:00+05:00",
-      "start_timestamp": 1798655400,
-      "display_date": "2026-12-30",
-      "display_time": "11:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Botafogo PB",
-        "slug": "botafogo-pb",
-        "espn_id": "17317",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17317.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Botafogo PB",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Santa Cruz de Natal",
-        "slug": "santa-cruz-de-natal",
-        "espn_id": "19961",
-        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/santa-cruz-de-natal.png",
-        "logo_resolution": {
-          "source": "fallback",
-          "confidence": 0.0,
-          "matched_name": null,
-          "is_fallback": true
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-30T18:38:11.901776+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2026-12-30-1830-botafogo-pb-santa-cruz-de-natal.png"
+      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-31-1700-al-ittihad-al-taawoun.png"
     }
   ]
 }

@@ -7,8 +7,65 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-30T18:48:46.697931+00:00",
+  "generated_at": "2026-12-31T17:54:30.459880+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 0,
-  "events": []
+  "total_events": 1,
+  "events": [
+    {
+      "event_id": "bundesliga-2027-01-08-1930-borussia-dortmund-mainz",
+      "event_name": "Borussia Dortmund vs Mainz",
+      "competition": {
+        "id": "bundesliga",
+        "name": "German Bundesliga",
+        "country": "Germany",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-08",
+      "match_date": "2027-01-08",
+      "match_date_utc": "2027-01-08",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-08T19:30:00Z",
+      "start_time_pkt": "2027-01-09T00:30:00+05:00",
+      "start_timestamp": 1799436600,
+      "display_date": "2027-01-09",
+      "display_time": "12:30 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Borussia Dortmund",
+        "slug": "borussia-dortmund",
+        "espn_id": "124",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Borussia Dortmund",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Mainz",
+        "slug": "mainz",
+        "espn_id": "2950",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Mainz",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2027-01-08-1930-borussia-dortmund-mainz.png"
+    }
+  ]
 }

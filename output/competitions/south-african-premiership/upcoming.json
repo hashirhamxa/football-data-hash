@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2026-12-30T18:48:46.914028+00:00",
+  "generated_at": "2026-12-31T17:54:31.989677+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 1,
+  "total_events": 2,
   "events": [
     {
       "event_id": "south-african-premiership-2027-01-05-1730-mamelodi-sundowns-orlando-pirates",
@@ -64,8 +64,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-30T18:38:11.901776+00:00",
+      "last_updated": "2026-12-31T17:43:10.130417+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2027-01-05-1730-mamelodi-sundowns-orlando-pirates.png"
+    },
+    {
+      "event_id": "south-african-premiership-2027-01-08-1730-milford-fc-marumo-gallants",
+      "event_name": "Milford FC vs Marumo Gallants",
+      "competition": {
+        "id": "south-african-premiership",
+        "name": "South African Premiership",
+        "country": "South Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2311.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-08",
+      "match_date": "2027-01-08",
+      "match_date_utc": "2027-01-08",
+      "match_date_pkt": "2027-01-08",
+      "start_time_utc": "2027-01-08T17:30:00Z",
+      "start_time_pkt": "2027-01-08T22:30:00+05:00",
+      "start_timestamp": 1799429400,
+      "display_date": "2027-01-08",
+      "display_time": "10:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Milford FC",
+        "slug": "milford-fc",
+        "espn_id": "21990",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21990.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Milford FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Marumo Gallants",
+        "slug": "marumo-gallants",
+        "espn_id": "13317",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/13317.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Marumo Gallants",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2027-01-08-1730-milford-fc-marumo-gallants.png"
     }
   ]
 }

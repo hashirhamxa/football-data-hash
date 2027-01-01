@@ -1,9 +1,9 @@
 {
   "version": "1.1.0",
-  "generated_at": "2026-12-31T17:43:10.130417+00:00",
+  "generated_at": "2027-01-01T16:23:50.363192+00:00",
   "total_events": 250,
   "date_range": {
-    "start_date": "2026-12-31",
+    "start_date": "2027-01-01",
     "days_ahead": 30
   },
   "data_sources": {
@@ -38,398 +38,6 @@
     }
   },
   "events": [
-    {
-      "event_id": "saudi-pro-league-2026-12-31-1700-al-ittihad-al-taawoun",
-      "event_name": "Al Ittihad vs Al Taawoun",
-      "competition": {
-        "id": "saudi-pro-league",
-        "name": "Saudi Pro League",
-        "country": "Saudi Arabia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2026-12-31",
-      "match_date": "2026-12-31",
-      "match_date_utc": "2026-12-31",
-      "match_date_pkt": "2026-12-31",
-      "start_time_utc": "2026-12-31T17:00:00Z",
-      "start_time_pkt": "2026-12-31T22:00:00+05:00",
-      "start_timestamp": 1798736400,
-      "display_date": "2026-12-31",
-      "display_time": "10:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Al Ittihad",
-        "slug": "al-ittihad",
-        "espn_id": "2276",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Al Ittihad",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Al Taawoun",
-        "slug": "al-taawoun",
-        "espn_id": "18459",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Al Taawoun",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2026-12-31-1700-al-ittihad-al-taawoun.png"
-    },
-    {
-      "event_id": "a-league-men-2027-01-01-0400-auckland-fc-adelaide-united-fc",
-      "event_name": "Auckland FC vs Adelaide United FC",
-      "competition": {
-        "id": "a-league-men",
-        "name": "Australian A-League Men",
-        "country": "Australia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2027-01-01",
-      "match_date": "2027-01-01",
-      "match_date_utc": "2027-01-01",
-      "match_date_pkt": "2027-01-01",
-      "start_time_utc": "2027-01-01T04:00:00Z",
-      "start_time_pkt": "2027-01-01T09:00:00+05:00",
-      "start_timestamp": 1798776000,
-      "display_date": "2027-01-01",
-      "display_time": "09:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Auckland FC",
-        "slug": "auckland-fc",
-        "espn_id": "22344",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22344.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Auckland FC",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Adelaide United FC",
-        "slug": "adelaide-united-fc",
-        "espn_id": "5321",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Adelaide United FC",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2027-01-01-0400-auckland-fc-adelaide-united-fc.png"
-    },
-    {
-      "event_id": "a-league-women-2027-01-01-0600-newcastle-jets-wellington-phoenix",
-      "event_name": "Newcastle Jets  vs Wellington Phoenix",
-      "competition": {
-        "id": "a-league-women",
-        "name": "Australian A-League Women",
-        "country": "Australia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2027-01-01",
-      "match_date": "2027-01-01",
-      "match_date_utc": "2027-01-01",
-      "match_date_pkt": "2027-01-01",
-      "start_time_utc": "2027-01-01T06:00:00Z",
-      "start_time_pkt": "2027-01-01T11:00:00+05:00",
-      "start_timestamp": 1798783200,
-      "display_date": "2027-01-01",
-      "display_time": "11:00 AM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Newcastle Jets ",
-        "slug": "newcastle-jets",
-        "espn_id": "20287",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20287.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Newcastle Jets ",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Wellington Phoenix",
-        "slug": "wellington-phoenix",
-        "espn_id": "21133",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21133.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Wellington Phoenix",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2027-01-01-0600-newcastle-jets-wellington-phoenix.png"
-    },
-    {
-      "event_id": "a-league-men-2027-01-01-0800-western-sydney-wanderers-fc-macarthur-fc",
-      "event_name": "Western Sydney Wanderers FC vs Macarthur FC",
-      "competition": {
-        "id": "a-league-men",
-        "name": "Australian A-League Men",
-        "country": "Australia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2027-01-01",
-      "match_date": "2027-01-01",
-      "match_date_utc": "2027-01-01",
-      "match_date_pkt": "2027-01-01",
-      "start_time_utc": "2027-01-01T08:00:00Z",
-      "start_time_pkt": "2027-01-01T13:00:00+05:00",
-      "start_timestamp": 1798790400,
-      "display_date": "2027-01-01",
-      "display_time": "01:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Western Sydney Wanderers FC",
-        "slug": "western-sydney-wanderers-fc",
-        "espn_id": "13696",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Western Sydney Wanderers FC",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Macarthur FC",
-        "slug": "macarthur-fc",
-        "espn_id": "19340",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Macarthur FC",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2027-01-01-0800-western-sydney-wanderers-fc-macarthur-fc.png"
-    },
-    {
-      "event_id": "championship-2027-01-01-1230-millwall-wolverhampton-wanderers",
-      "event_name": "Millwall vs Wolverhampton Wanderers",
-      "competition": {
-        "id": "championship",
-        "name": "English Championship",
-        "country": "England",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2027-01-01",
-      "match_date": "2027-01-01",
-      "match_date_utc": "2027-01-01",
-      "match_date_pkt": "2027-01-01",
-      "start_time_utc": "2027-01-01T12:30:00Z",
-      "start_time_pkt": "2027-01-01T17:30:00+05:00",
-      "start_timestamp": 1798806600,
-      "display_date": "2027-01-01",
-      "display_time": "05:30 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Millwall",
-        "slug": "millwall",
-        "espn_id": "391",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Millwall",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Wolverhampton Wanderers",
-        "slug": "wolverhampton-wanderers",
-        "espn_id": "380",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Wolverhampton Wanderers",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1230-millwall-wolverhampton-wanderers.png"
-    },
-    {
-      "event_id": "saudi-pro-league-2027-01-01-1250-abha-al-fateh",
-      "event_name": "Abha vs Al Fateh",
-      "competition": {
-        "id": "saudi-pro-league",
-        "name": "Saudi Pro League",
-        "country": "Saudi Arabia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2027-01-01",
-      "match_date": "2027-01-01",
-      "match_date_utc": "2027-01-01",
-      "match_date_pkt": "2027-01-01",
-      "start_time_utc": "2027-01-01T12:50:00Z",
-      "start_time_pkt": "2027-01-01T17:50:00+05:00",
-      "start_timestamp": 1798807800,
-      "display_date": "2027-01-01",
-      "display_time": "05:50 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Abha",
-        "slug": "abha",
-        "espn_id": "21833",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Abha",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Al Fateh",
-        "slug": "al-fateh",
-        "espn_id": "13033",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Al Fateh",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-01-1250-abha-al-fateh.png"
-    },
-    {
-      "event_id": "saudi-pro-league-2027-01-01-1400-neom-sc-al-ahli",
-      "event_name": "Neom SC vs Al Ahli",
-      "competition": {
-        "id": "saudi-pro-league",
-        "name": "Saudi Pro League",
-        "country": "Saudi Arabia",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2027-01-01",
-      "match_date": "2027-01-01",
-      "match_date_utc": "2027-01-01",
-      "match_date_pkt": "2027-01-01",
-      "start_time_utc": "2027-01-01T14:00:00Z",
-      "start_time_pkt": "2027-01-01T19:00:00+05:00",
-      "start_timestamp": 1798812000,
-      "display_date": "2027-01-01",
-      "display_time": "07:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Neom SC",
-        "slug": "neom-sc",
-        "espn_id": "130899",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Neom SC",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Al Ahli",
-        "slug": "al-ahli",
-        "espn_id": "8346",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Al Ahli",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-01-1400-neom-sc-al-ahli.png"
-    },
     {
       "event_id": "championship-2027-01-01-1500-birmingham-city-portsmouth",
       "event_name": "Birmingham City vs Portsmouth",
@@ -483,7 +91,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1500-birmingham-city-portsmouth.png"
     },
     {
@@ -539,7 +147,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1500-bristol-city-west-ham-united.png"
     },
     {
@@ -595,7 +203,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1500-derby-county-blackburn-rovers.png"
     },
     {
@@ -651,7 +259,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1500-middlesbrough-preston-north-end.png"
     },
     {
@@ -707,7 +315,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1500-norwich-city-lincoln-city.png"
     },
     {
@@ -763,7 +371,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1500-southampton-cardiff-city.png"
     },
     {
@@ -819,7 +427,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1500-swansea-city-charlton-athletic.png"
     },
     {
@@ -875,7 +483,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1500-watford-queens-park-rangers.png"
     },
     {
@@ -931,7 +539,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1500-west-bromwich-albion-stoke-city.png"
     },
     {
@@ -987,7 +595,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1500-wrexham-bolton-wanderers.png"
     },
     {
@@ -1043,7 +651,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-01-1500-afc-wimbledon-peterborough-united.png"
     },
     {
@@ -1099,7 +707,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-01-1500-barnsley-notts-county.png"
     },
     {
@@ -1155,7 +763,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-01-1500-blackpool-doncaster-rovers.png"
     },
     {
@@ -1211,7 +819,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-01-1500-bromley-stevenage.png"
     },
     {
@@ -1267,7 +875,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-01-1500-leyton-orient-oxford-united.png"
     },
     {
@@ -1323,7 +931,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-01-1500-reading-milton-keynes-dons.png"
     },
     {
@@ -1379,7 +987,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-01-1500-sheffield-wednesday-huddersfield-town.png"
     },
     {
@@ -1435,7 +1043,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-01-1500-wigan-athletic-bradford-city.png"
     },
     {
@@ -1491,7 +1099,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-01-1500-wycombe-wanderers-leicester-city.png"
     },
     {
@@ -1547,64 +1155,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-01-1500-accrington-stanley-shrewsbury-town.png"
-    },
-    {
-      "event_id": "league-two-2027-01-01-1500-colchester-united-rotherham-united",
-      "event_name": "Colchester United vs Rotherham United",
-      "competition": {
-        "id": "league-two",
-        "name": "English League Two",
-        "country": "England",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/26.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2027-01-01",
-      "match_date": "2027-01-01",
-      "match_date_utc": "2027-01-01",
-      "match_date_pkt": "2027-01-01",
-      "start_time_utc": "2027-01-01T15:00:00Z",
-      "start_time_pkt": "2027-01-01T20:00:00+05:00",
-      "start_timestamp": 1798815600,
-      "display_date": "2027-01-01",
-      "display_time": "08:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Colchester United",
-        "slug": "colchester-united",
-        "espn_id": "339",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Colchester United",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Rotherham United",
-        "slug": "rotherham-united",
-        "espn_id": "402",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Rotherham United",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-01-1500-colchester-united-rotherham-united.png"
     },
     {
       "event_id": "league-two-2027-01-01-1500-crewe-alexandra-oldham-athletic",
@@ -1659,7 +1211,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-01-1500-crewe-alexandra-oldham-athletic.png"
     },
     {
@@ -1715,7 +1267,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-01-1500-grimsby-town-tranmere-rovers.png"
     },
     {
@@ -1771,7 +1323,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-01-1500-newport-county-barnet.png"
     },
     {
@@ -1827,7 +1379,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-01-1500-port-vale-fleetwood-town.png"
     },
     {
@@ -1883,64 +1435,8 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-01-1500-rochdale-chesterfield.png"
-    },
-    {
-      "event_id": "league-two-2027-01-01-1500-swindon-town-crawley-town",
-      "event_name": "Swindon Town vs Crawley Town",
-      "competition": {
-        "id": "league-two",
-        "name": "English League Two",
-        "country": "England",
-        "round": "Regular Fixture",
-        "group": null,
-        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/26.png"
-      },
-      "round": "Regular Fixture",
-      "source_date": "2027-01-01",
-      "match_date": "2027-01-01",
-      "match_date_utc": "2027-01-01",
-      "match_date_pkt": "2027-01-01",
-      "start_time_utc": "2027-01-01T15:00:00Z",
-      "start_time_pkt": "2027-01-01T20:00:00+05:00",
-      "start_timestamp": 1798815600,
-      "display_date": "2027-01-01",
-      "display_time": "08:00 PM",
-      "display_timezone": "Asia/Karachi",
-      "time_status": "confirmed",
-      "home_team": {
-        "name": "Swindon Town",
-        "slug": "swindon-town",
-        "espn_id": "341",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Swindon Town",
-          "is_fallback": false
-        }
-      },
-      "away_team": {
-        "name": "Crawley Town",
-        "slug": "crawley-town",
-        "espn_id": "2594",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-        "logo_resolution": {
-          "source": "espn_direct",
-          "confidence": 1.0,
-          "matched_name": "Crawley Town",
-          "is_fallback": false
-        }
-      },
-      "data_source": {
-        "provider": "ESPN",
-        "season": "2026-27",
-        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
-        "priority_applied": false
-      },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-01-1500-swindon-town-crawley-town.png"
     },
     {
       "event_id": "league-two-2027-01-01-1500-walsall-cheltenham-town",
@@ -1995,7 +1491,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-01-1500-walsall-cheltenham-town.png"
     },
     {
@@ -2051,7 +1547,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-01-1500-york-city-salford-city.png"
     },
     {
@@ -2107,7 +1603,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-01-1630-al-nassr-al-hilal.png"
     },
     {
@@ -2163,7 +1659,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/championship-2027-01-01-1730-burnley-sheffield-united.png"
     },
     {
@@ -2219,7 +1715,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-01-2000-leeds-united-everton.png"
     },
     {
@@ -2275,7 +1771,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2027-01-02-0400-wellington-phoenix-newcastle-jets.png"
     },
     {
@@ -2331,7 +1827,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2027-01-02-0550-sydney-fc-brisbane-roar.png"
     },
     {
@@ -2387,7 +1883,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2027-01-02-0600-canberra-united-melbourne-victory.png"
     },
     {
@@ -2443,7 +1939,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2027-01-02-0700-western-sydney-adelaide-united.png"
     },
     {
@@ -2499,7 +1995,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2027-01-02-0840-sydney-fc-brisbane-roar-fc.png"
     },
     {
@@ -2555,7 +2051,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-02-1130-cagliari-genoa.png"
     },
     {
@@ -2611,7 +2107,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-02-1230-brighton-hove-albion-manchester-united.png"
     },
     {
@@ -2667,7 +2163,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-02-1300-rayo-vallecano-atletico-madrid.png"
     },
     {
@@ -2723,7 +2219,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-02-1300-eibar-real-sociedad-ii.png"
     },
     {
@@ -2779,7 +2275,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-02-1330-al-faisaly-al-riyadh.png"
     },
     {
@@ -2835,7 +2331,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-02-1400-fiorentina-lazio.png"
     },
     {
@@ -2891,7 +2387,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-02-1400-torino-venezia.png"
     },
     {
@@ -2947,7 +2443,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-02-1455-al-diriyah-al-shabab.png"
     },
     {
@@ -3003,7 +2499,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-02-1500-cambridge-united-mansfield-town.png"
     },
     {
@@ -3059,7 +2555,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-02-1500-plymouth-argyle-luton-town.png"
     },
     {
@@ -3115,7 +2611,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-one-2027-01-02-1500-stockport-county-burton-albion.png"
     },
     {
@@ -3171,7 +2667,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-02-1500-gillingham-exeter-city.png"
     },
     {
@@ -3227,7 +2723,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/league-two-2027-01-02-1500-northampton-town-bristol-rovers.png"
     },
     {
@@ -3283,7 +2779,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-02-1500-arsenal-ipswich-town.png"
     },
     {
@@ -3339,7 +2835,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-02-1500-brentford-crystal-palace.png"
     },
     {
@@ -3395,7 +2891,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-02-1500-liverpool-coventry-city.png"
     },
     {
@@ -3451,7 +2947,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-02-1500-nottingham-forest-fulham.png"
     },
     {
@@ -3507,7 +3003,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-02-1500-sunderland-hull-city.png"
     },
     {
@@ -3563,7 +3059,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/international-friendlies-2027-01-02-1500-saudi-arabia-jordan.png"
     },
     {
@@ -3619,7 +3115,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/scottish-championship-2027-01-02-1500-greenock-morton-livingston.png"
     },
     {
@@ -3675,7 +3171,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/scottish-championship-2027-01-02-1500-inverness-caledonian-thistle-dunfermline-athletic.png"
     },
     {
@@ -3731,7 +3227,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/scottish-championship-2027-01-02-1500-queen-s-park-ayr-united.png"
     },
     {
@@ -3787,7 +3283,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/scottish-championship-2027-01-02-1500-raith-rovers-arbroath.png"
     },
     {
@@ -3843,7 +3339,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/scottish-championship-2027-01-02-1500-stenhousemuir-partick-thistle.png"
     },
     {
@@ -3899,7 +3395,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-02-1515-levante-valencia.png"
     },
     {
@@ -3955,7 +3451,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-02-1515-girona-cd-sabadell.png"
     },
     {
@@ -4011,7 +3507,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-02-1600-brest-marseille.png"
     },
     {
@@ -4067,7 +3563,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-02-1630-al-qadsiah-al-khaleej.png"
     },
     {
@@ -4123,7 +3619,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-02-1700-as-roma-frosinone.png"
     },
     {
@@ -4179,7 +3675,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-02-1730-afc-bournemouth-aston-villa.png"
     },
     {
@@ -4235,7 +3731,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-02-1730-real-sociedad-osasuna.png"
     },
     {
@@ -4291,7 +3787,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-02-1730-real-valladolid-burgos.png"
     },
     {
@@ -4347,7 +3843,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2027-01-02-1800-clermont-foot-pau.png"
     },
     {
@@ -4403,7 +3899,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2027-01-02-1800-dijon-fco-nantes.png"
     },
     {
@@ -4459,7 +3955,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2027-01-02-1800-dunkerque-boulogne.png"
     },
     {
@@ -4515,7 +4011,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2027-01-02-1800-grenoble-sochaux.png"
     },
     {
@@ -4571,7 +4067,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2027-01-02-1800-montpellier-guingamp.png"
     },
     {
@@ -4627,7 +4123,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2027-01-02-1800-rodez-aveyron-red-star-fc-93.png"
     },
     {
@@ -4683,7 +4179,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-02-1945-monza-ac-milan.png"
     },
     {
@@ -4739,7 +4235,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-02-2000-as-monaco-nice.png"
     },
     {
@@ -4795,7 +4291,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-02-2000-lorient-aj-auxerre.png"
     },
     {
@@ -4851,7 +4347,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-02-2000-toulouse-angers.png"
     },
     {
@@ -4907,7 +4403,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-02-2000-troyes-stade-rennais.png"
     },
     {
@@ -4963,7 +4459,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-02-2000-espanyol-barcelona.png"
     },
     {
@@ -5019,7 +4515,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-02-2000-granada-almeria.png"
     },
     {
@@ -5075,7 +4571,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2027-01-02-2030-sporting-cp-santa-clara.png"
     },
     {
@@ -5131,7 +4627,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2027-01-03-0600-melbourne-victory-perth-glory-fc.png"
     },
     {
@@ -5187,7 +4683,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2027-01-03-1130-east-bengal-fc-odisha-fc.png"
     },
     {
@@ -5243,7 +4739,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-03-1130-internazionale-sassuolo.png"
     },
     {
@@ -5299,7 +4795,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-03-1300-villarreal-sevilla.png"
     },
     {
@@ -5355,7 +4851,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-03-1300-cordoba-fc-andorra.png"
     },
     {
@@ -5411,7 +4907,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-03-1400-chelsea-newcastle-united.png"
     },
     {
@@ -5467,7 +4963,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-03-1400-le-mans-lyon.png"
     },
     {
@@ -5523,7 +5019,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2027-01-03-1400-bengaluru-fc-kerala-blasters-fc.png"
     },
     {
@@ -5579,7 +5075,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-03-1400-como-lecce.png"
     },
     {
@@ -5635,7 +5131,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-03-1400-udinese-atalanta.png"
     },
     {
@@ -5691,7 +5187,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-03-1515-real-madrid-getafe.png"
     },
     {
@@ -5747,7 +5243,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-03-1515-cadiz-albacete.png"
     },
     {
@@ -5803,7 +5299,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-03-1530-tigres-uanl-correcaminos-uat.png"
     },
     {
@@ -5859,7 +5355,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2027-01-03-1530-moreirense-academico-de-viseu.png"
     },
     {
@@ -5915,7 +5411,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.taca.portugal/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/taca-de-portugal-2027-01-03-1530-sc-farense-academica-de-coimbra.png"
     },
     {
@@ -5971,7 +5467,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-03-1615-lille-strasbourg.png"
     },
     {
@@ -6027,7 +5523,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-03-1615-paris-fc-le-havre-ac.png"
     },
     {
@@ -6083,7 +5579,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-03-1630-manchester-city-tottenham-hotspur.png"
     },
     {
@@ -6139,7 +5635,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-03-1700-parma-napoli.png"
     },
     {
@@ -6195,7 +5691,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-03-1730-malaga-elche.png"
     },
     {
@@ -6251,7 +5747,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-03-1730-racing-santander-athletic-club.png"
     },
     {
@@ -6307,7 +5803,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-03-1730-las-palmas-tenerife.png"
     },
     {
@@ -6363,7 +5859,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-03-1730-real-oviedo-castellon.png"
     },
     {
@@ -6419,7 +5915,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-03-1800-leones-negros-atlas.png"
     },
     {
@@ -6475,7 +5971,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.taca.portugal/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/taca-de-portugal-2027-01-03-1800-gil-vicente-braga.png"
     },
     {
@@ -6531,7 +6027,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-1-2027-01-03-1945-lens-paris-saint-germain.png"
     },
     {
@@ -6587,7 +6083,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-03-1945-bologna-juventus.png"
     },
     {
@@ -6643,7 +6139,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-03-2000-celta-vigo-deportivo.png"
     },
     {
@@ -6699,7 +6195,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-03-2000-mallorca-sporting-gijon.png"
     },
     {
@@ -6755,7 +6251,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2027-01-03-2030-vitoria-de-guimaraes-rio-ave.png"
     },
     {
@@ -6811,7 +6307,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-03-2100-club-atletico-morelia-america.png"
     },
     {
@@ -6867,7 +6363,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-04-1300-vfb-stuttgart-austria-lustenau.png"
     },
     {
@@ -6923,7 +6419,7 @@
         "source_url": "https://www.livescore.com/en/football/egypt/premier-league/",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/egyptian-premier-league-2027-01-04-1500-pyramids-fc-al-mokawloon-al-arab.png"
     },
     {
@@ -6979,7 +6475,7 @@
         "source_url": "https://www.livescore.com/en/football/egypt/premier-league/",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/egyptian-premier-league-2027-01-04-1800-el-zamalek-wadi-degla-fc.png"
     },
     {
@@ -7035,7 +6531,7 @@
         "source_url": "https://www.livescore.com/en/football/egypt/premier-league/",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/egyptian-premier-league-2027-01-04-1800-smouha-sc-modern-sport-fc.png"
     },
     {
@@ -7091,7 +6587,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-04-1800-leganes-rc-celta-fortuna.png"
     },
     {
@@ -7147,7 +6643,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2027-01-04-1945-annecy-saint-etienne.png"
     },
     {
@@ -7203,7 +6699,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2027-01-04-1945-metz-as-nancy-lorraine.png"
     },
     {
@@ -7259,7 +6755,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/ligue-2-2027-01-04-1945-stade-de-reims-stade-laval.png"
     },
     {
@@ -7315,7 +6811,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-04-2000-real-betis-alaves.png"
     },
     {
@@ -7371,7 +6867,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-04-2000-eldense-ceuta.png"
     },
     {
@@ -7427,7 +6923,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/primeira-liga-2027-01-04-2015-estoril-maritimo.png"
     },
     {
@@ -7483,7 +6979,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-05-1200-fc-augsburg-fc-ingolstadt-04.png"
     },
     {
@@ -7539,7 +7035,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-05-1200-fc-lugano-go-ahead-eagles.png"
     },
     {
@@ -7595,7 +7091,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-05-1300-dynamo-dresden-saarbrucken.png"
     },
     {
@@ -7651,7 +7147,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-05-1430-sv-meppen-st-pauli.png"
     },
     {
@@ -7707,7 +7203,7 @@
         "source_url": "https://www.livescore.com/en/football/egypt/premier-league/",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/egyptian-premier-league-2027-01-05-1500-el-gounah-al-ahly.png"
     },
     {
@@ -7763,7 +7259,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-05-1715-bayern-munich-ajax-amsterdam.png"
     },
     {
@@ -7819,7 +7315,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-05-1730-genoa-monza.png"
     },
     {
@@ -7875,7 +7371,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-05-1730-venezia-as-roma.png"
     },
     {
@@ -7931,7 +7427,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2027-01-05-1730-mamelodi-sundowns-orlando-pirates.png"
     },
     {
@@ -7987,7 +7483,7 @@
         "source_url": "https://www.livescore.com/en/football/egypt/premier-league/",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/egyptian-premier-league-2027-01-05-1800-ghazl-al-mehalla-zed-fc.png"
     },
     {
@@ -8043,7 +7539,7 @@
         "source_url": "https://www.livescore.com/en/football/egypt/premier-league/",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/egyptian-premier-league-2027-01-05-1800-petrojet-enppi.png"
     },
     {
@@ -8099,7 +7595,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-05-1930-arsenal-brentford.png"
     },
     {
@@ -8155,7 +7651,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-05-1930-brighton-hove-albion-afc-bournemouth.png"
     },
     {
@@ -8211,7 +7707,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-05-1930-everton-aston-villa.png"
     },
     {
@@ -8267,7 +7763,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-05-1930-nottingham-forest-hull-city.png"
     },
     {
@@ -8323,7 +7819,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.trophy/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/efl-trophy-2027-01-05-1945-fleetwood-town-sheffield-wednesday.png"
     },
     {
@@ -8379,7 +7875,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-05-1945-ac-milan-fiorentina.png"
     },
     {
@@ -8435,7 +7931,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/scottish-championship-2027-01-05-1945-greenock-morton-ayr-united.png"
     },
     {
@@ -8491,7 +7987,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-05-2000-tsg-hoffenheim-bodo-glimt.png"
     },
     {
@@ -8547,7 +8043,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2027-01-05-2000-rayo-majadahonda-atletico-madrid.png"
     },
     {
@@ -8603,7 +8099,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-05-2015-sunderland-liverpool.png"
     },
     {
@@ -8659,7 +8155,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-05-2230-capitao-poco-atletico-piauiense.png"
     },
     {
@@ -8715,7 +8211,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-05-2230-madureira-serra.png"
     },
     {
@@ -8771,7 +8267,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-05-2230-marcilio-dias-primavera-sp.png"
     },
     {
@@ -8827,7 +8323,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-05-2230-uniao-to-sinop.png"
     },
     {
@@ -8883,7 +8379,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-06-0030-capivariano-bataguassu.png"
     },
     {
@@ -8939,7 +8435,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2027-01-06-0630-melbourne-city-western-sydney.png"
     },
     {
@@ -8995,7 +8491,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-06-1100-hansa-rostock-vfb-lubeck.png"
     },
     {
@@ -9051,7 +8547,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-06-1130-juventus-torino.png"
     },
     {
@@ -9107,7 +8603,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-06-1300-samsunspor-young-boys.png"
     },
     {
@@ -9163,7 +8659,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-06-1400-1-fc-heidenheim-1846-kv-mechelen.png"
     },
     {
@@ -9219,7 +8715,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-06-1400-sv-darmstadt-98-fc-zurich.png"
     },
     {
@@ -9275,7 +8771,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-06-1400-servette-viktoria-plzen.png"
     },
     {
@@ -9331,7 +8827,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-06-1400-shakhtar-donetsk-fc-aarau.png"
     },
     {
@@ -9387,7 +8883,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-06-1400-tsv-eintracht-braunschweig-sv-waldhof-mannheim.png"
     },
     {
@@ -9443,7 +8939,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-06-1400-frosinone-bologna.png"
     },
     {
@@ -9499,7 +8995,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-06-1400-lecce-parma.png"
     },
     {
@@ -9555,7 +9051,7 @@
         "source_url": "https://www.livescore.com/en/football/egypt/premier-league/",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/egyptian-premier-league-2027-01-06-1500-abo-qir-semad-olympic-el-qanah-fc.png"
     },
     {
@@ -9611,7 +9107,7 @@
         "source_url": "https://www.livescore.com/en/football/egypt/premier-league/",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/egyptian-premier-league-2027-01-06-1500-asyut-petroleum-el-geish.png"
     },
     {
@@ -9667,7 +9163,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2027-01-06-1530-antequera-cf-real-sociedad.png"
     },
     {
@@ -9723,7 +9219,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-06-1700-atalanta-como.png"
     },
     {
@@ -9779,7 +9275,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2027-01-06-1745-athletic-club-deportivo.png"
     },
     {
@@ -9835,7 +9331,7 @@
         "source_url": "https://www.livescore.com/en/football/egypt/premier-league/",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/egyptian-premier-league-2027-01-06-1800-al-masry-ceramica-cleopatra.png"
     },
     {
@@ -9891,7 +9387,7 @@
         "source_url": "https://www.livescore.com/en/football/egypt/premier-league/",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/egyptian-premier-league-2027-01-06-1800-national-bank-al-ittihad-alexandria.png"
     },
     {
@@ -9947,7 +9443,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-06-1930-crystal-palace-chelsea.png"
     },
     {
@@ -10003,7 +9499,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-06-1930-fulham-tottenham-hotspur.png"
     },
     {
@@ -10059,7 +9555,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-06-1930-ipswich-town-coventry-city.png"
     },
     {
@@ -10115,7 +9611,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-06-1945-lazio-internazionale.png"
     },
     {
@@ -10171,7 +9667,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-06-2000-universitatea-cluj-gangwon-fc.png"
     },
     {
@@ -10227,7 +9723,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2027-01-06-2000-ce-europa-real-madrid.png"
     },
     {
@@ -10283,7 +9779,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-06-2015-leeds-united-manchester-city.png"
     },
     {
@@ -10339,7 +9835,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-06-2230-agro-esporte-club-bare.png"
     },
     {
@@ -10395,7 +9891,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-06-2230-cse-potiguar-de-mossoro.png"
     },
     {
@@ -10451,7 +9947,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-06-2230-castanhal-u20-sao-jose-ap.png"
     },
     {
@@ -10507,7 +10003,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-06-2230-icasa-decisao-goiana-futebol-clube.png"
     },
     {
@@ -10563,7 +10059,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-06-2230-jequie-north-ec.png"
     },
     {
@@ -10619,7 +10115,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-06-2230-naviraiense-sao-joseense.png"
     },
     {
@@ -10675,7 +10171,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-06-2230-parana-novo-hamburgo.png"
     },
     {
@@ -10731,7 +10227,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-06-2230-rondoniense-rio-branco-fc.png"
     },
     {
@@ -10787,7 +10283,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-06-2230-vitoria-es-porta-ba.png"
     },
     {
@@ -10843,7 +10339,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-07-0030-bangu-uniao-sao-joao.png"
     },
     {
@@ -10899,7 +10395,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-07-1230-vfl-wolfsburg-ararat-armenia.png"
     },
     {
@@ -10955,7 +10451,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-07-1335-al-fayha-neom-sc.png"
     },
     {
@@ -11011,7 +10507,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2027-01-07-1400-punjab-fc-inter-kashi.png"
     },
     {
@@ -11067,7 +10563,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-07-1510-al-kholood-al-ittihad.png"
     },
     {
@@ -11123,7 +10619,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-07-1630-al-fateh-al-nassr.png"
     },
     {
@@ -11179,7 +10675,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-07-1730-sassuolo-udinese.png"
     },
     {
@@ -11235,7 +10731,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2027-01-07-1800-castellon-real-betis.png"
     },
     {
@@ -11291,7 +10787,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2027-01-07-1900-tenerife-sevilla.png"
     },
     {
@@ -11347,7 +10843,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/serie-a-2027-01-07-1945-napoli-cagliari.png"
     },
     {
@@ -11403,7 +10899,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/premier-league-2027-01-07-2000-manchester-united-newcastle-united.png"
     },
     {
@@ -11459,7 +10955,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2027-01-07-2000-sporting-gijon-barcelona.png"
     },
     {
@@ -11515,7 +11011,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-del-rey-2027-01-07-2000-valencia-alaves.png"
     },
     {
@@ -11571,7 +11067,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-07-2230-cameta-oratorio.png"
     },
     {
@@ -11627,7 +11123,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-07-2230-sobradinho-anapolina.png"
     },
     {
@@ -11683,7 +11179,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-07-2230-urt-boavista.png"
     },
     {
@@ -11739,7 +11235,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-08-0030-ji-parana-fc-galvez.png"
     },
     {
@@ -11795,7 +11291,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.copa_do_brazil/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/copa-do-brasil-2027-01-08-0030-luverdense-gurupi.png"
     },
     {
@@ -11851,7 +11347,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2027-01-08-0840-central-coast-mariners-fc-western-sydney-wanderers-fc.png"
     },
     {
@@ -11907,7 +11403,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2027-01-08-1045-perth-glory-fc-macarthur-fc.png"
     },
     {
@@ -11963,7 +11459,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-08-1100-fc-lugano-standard-liege.png"
     },
     {
@@ -12019,7 +11515,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-08-1200-spvgg-greuther-furth-sv-wehen-wiesbaden.png"
     },
     {
@@ -12075,7 +11571,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2027-01-08-1300-singida-black-stars-red-arrows.png"
     },
     {
@@ -12131,7 +11627,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-08-1300-grazer-ak-tsv-hartberg.png"
     },
     {
@@ -12187,7 +11683,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-08-1300-vfl-bochum-alemannia-aachen.png"
     },
     {
@@ -12243,7 +11739,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-08-1330-rodez-aveyron-le-puy.png"
     },
     {
@@ -12299,7 +11795,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-08-1335-al-faisaly-al-hilal.png"
     },
     {
@@ -12355,7 +11851,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2027-01-08-1400-chennaiyin-fc-odisha-fc.png"
     },
     {
@@ -12411,7 +11907,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-08-1445-al-khaleej-al-taawoun.png"
     },
     {
@@ -12467,7 +11963,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2027-01-08-1600-al-ahli-tripoli-durban-city.png"
     },
     {
@@ -12523,7 +12019,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/saudi-pro-league-2027-01-08-1700-al-ahli-al-diriyah.png"
     },
     {
@@ -12579,7 +12075,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/rsa.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/south-african-premiership-2027-01-08-1730-milford-fc-marumo-gallants.png"
     },
     {
@@ -12635,7 +12131,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-f-2027-01-08-1800-real-madrid-dux-logrono.png"
     },
     {
@@ -12691,7 +12187,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eredivisie-2027-01-08-1900-fc-twente-fortuna-sittard.png"
     },
     {
@@ -12747,7 +12243,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eerste-divisie-2027-01-08-1900-fc-den-bosch-de-graafschap.png"
     },
     {
@@ -12803,7 +12299,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eerste-divisie-2027-01-08-1900-fc-eindhoven-jong-az.png"
     },
     {
@@ -12859,7 +12355,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eerste-divisie-2027-01-08-1900-fc-volendam-helmond-sport.png"
     },
     {
@@ -12915,7 +12411,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eerste-divisie-2027-01-08-1900-jong-psv-almere-city.png"
     },
     {
@@ -12971,7 +12467,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/eerste-divisie-2027-01-08-1900-roda-jc-kerkrade-vvv-venlo.png"
     },
     {
@@ -13027,7 +12523,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fa-cup-2027-01-08-1930-leicester-city-wigan-athletic.png"
     },
     {
@@ -13083,7 +12579,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fa-cup-2027-01-08-1930-southampton-millwall.png"
     },
     {
@@ -13139,7 +12635,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fa-cup-2027-01-08-1930-wolverhampton-wanderers-everton.png"
     },
     {
@@ -13195,7 +12691,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/bundesliga-2027-01-08-1930-borussia-dortmund-mainz.png"
     },
     {
@@ -13251,7 +12747,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2-2027-01-08-1930-cd-sabadell-real-valladolid.png"
     },
     {
@@ -13307,7 +12803,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/coupe-de-france-2027-01-08-1945-nimes-montpellier.png"
     },
     {
@@ -13363,7 +12859,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fa-cup-2027-01-08-1945-bradford-city-arsenal.png"
     },
     {
@@ -13419,7 +12915,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-08-2000-austria-vienna-universitatea-craiova.png"
     },
     {
@@ -13475,7 +12971,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-08-2000-levski-sofia-petrolul-ploiesti.png"
     },
     {
@@ -13531,7 +13027,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-08-2000-lillestrom-holstein-kiel.png"
     },
     {
@@ -13587,7 +13083,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-08-2000-osijek-neftchi.png"
     },
     {
@@ -13643,7 +13139,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-08-2000-sk-artis-brno-msk-zilina.png"
     },
     {
@@ -13699,7 +13195,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/coupe-de-france-2027-01-08-2000-us-marseille-endoume-lyon.png"
     },
     {
@@ -13755,7 +13251,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/la-liga-2027-01-08-2000-elche-getafe.png"
     },
     {
@@ -13811,7 +13307,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-mx-2027-01-09-0100-atlante-queretaro.png"
     },
     {
@@ -13867,7 +13363,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-mx-2027-01-09-0300-atlas-leon.png"
     },
     {
@@ -13923,7 +13419,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-mx-2027-01-09-0300-fc-juarez-cruz-azul.png"
     },
     {
@@ -13979,7 +13475,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2027-01-09-0400-wellington-phoenix-central-coast-mariners.png"
     },
     {
@@ -14035,8 +13531,512 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2026-12-31T17:43:10.130417+00:00",
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2027-01-09-0550-adelaide-united-canberra-united.png"
+    },
+    {
+      "event_id": "a-league-men-2027-01-09-0600-newcastle-jets-auckland-fc",
+      "event_name": "Newcastle Jets vs Auckland FC",
+      "competition": {
+        "id": "a-league-men",
+        "name": "Australian A-League Men",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T06:00:00Z",
+      "start_time_pkt": "2027-01-09T11:00:00+05:00",
+      "start_timestamp": 1799474400,
+      "display_date": "2027-01-09",
+      "display_time": "11:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Newcastle Jets",
+        "slug": "newcastle-jets",
+        "espn_id": "5323",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Newcastle Jets",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Auckland FC",
+        "slug": "auckland-fc",
+        "espn_id": "22344",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/22344.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Auckland FC",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2027-01-09-0600-newcastle-jets-auckland-fc.png"
+    },
+    {
+      "event_id": "a-league-women-2027-01-09-0600-melbourne-victory-western-sydney",
+      "event_name": "Melbourne Victory  vs Western Sydney ",
+      "competition": {
+        "id": "a-league-women",
+        "name": "Australian A-League Women",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "http://a.espncdn.com/i/leaguelogos/soccer/500/2402.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T06:00:00Z",
+      "start_time_pkt": "2027-01-09T11:00:00+05:00",
+      "start_timestamp": 1799474400,
+      "display_date": "2027-01-09",
+      "display_time": "11:00 AM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Melbourne Victory ",
+        "slug": "melbourne-victory",
+        "espn_id": "20284",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20284.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Melbourne Victory ",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Western Sydney ",
+        "slug": "western-sydney",
+        "espn_id": "20283",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20283.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Western Sydney ",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-women-2027-01-09-0600-melbourne-victory-western-sydney.png"
+    },
+    {
+      "event_id": "a-league-men-2027-01-09-0700-brisbane-roar-fc-melbourne-victory",
+      "event_name": "Brisbane Roar FC vs Melbourne Victory",
+      "competition": {
+        "id": "a-league-men",
+        "name": "Australian A-League Men",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T07:00:00Z",
+      "start_time_pkt": "2027-01-09T12:00:00+05:00",
+      "start_timestamp": 1799478000,
+      "display_date": "2027-01-09",
+      "display_time": "12:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Brisbane Roar FC",
+        "slug": "brisbane-roar-fc",
+        "espn_id": "5326",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5326.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Brisbane Roar FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Melbourne Victory",
+        "slug": "melbourne-victory",
+        "espn_id": "5328",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5328.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Melbourne Victory",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2027-01-09-0700-brisbane-roar-fc-melbourne-victory.png"
+    },
+    {
+      "event_id": "club-friendlies-2027-01-09-0830-hannover-96-sv-waldhof-mannheim",
+      "event_name": "Hannover 96 vs SV Waldhof Mannheim",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T08:30:00Z",
+      "start_time_pkt": "2027-01-09T13:30:00+05:00",
+      "start_timestamp": 1799483400,
+      "display_date": "2027-01-09",
+      "display_time": "01:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Hannover 96",
+        "slug": "hannover-96",
+        "espn_id": "2428",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2428.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Hannover 96",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "SV Waldhof Mannheim",
+        "slug": "sv-waldhof-mannheim",
+        "espn_id": "6610",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/sv-waldhof-mannheim.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-09-0830-hannover-96-sv-waldhof-mannheim.png"
+    },
+    {
+      "event_id": "a-league-men-2027-01-09-0840-adelaide-united-fc-sydney-fc",
+      "event_name": "Adelaide United FC vs Sydney FC",
+      "competition": {
+        "id": "a-league-men",
+        "name": "Australian A-League Men",
+        "country": "Australia",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T08:40:00Z",
+      "start_time_pkt": "2027-01-09T13:40:00+05:00",
+      "start_timestamp": 1799484000,
+      "display_date": "2027-01-09",
+      "display_time": "01:40 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Adelaide United FC",
+        "slug": "adelaide-united-fc",
+        "espn_id": "5321",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Adelaide United FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Sydney FC",
+        "slug": "sydney-fc",
+        "espn_id": "5327",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5327.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Sydney FC",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/a-league-men-2027-01-09-0840-adelaide-united-fc-sydney-fc.png"
+    },
+    {
+      "event_id": "club-friendlies-2027-01-09-0930-fk-teplice-fk-as-pardubice",
+      "event_name": "FK Teplice vs FK AS Pardubice",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T09:30:00Z",
+      "start_time_pkt": "2027-01-09T14:30:00+05:00",
+      "start_timestamp": 1799487000,
+      "display_date": "2027-01-09",
+      "display_time": "02:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "FK Teplice",
+        "slug": "fk-teplice",
+        "espn_id": "2783",
+        "logo_url": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FK%20Teplice.png",
+        "logo_resolution": {
+          "source": "exact",
+          "confidence": 0.98,
+          "matched_name": "FK Teplice",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "FK AS Pardubice",
+        "slug": "fk-as-pardubice",
+        "espn_id": "21578",
+        "logo_url": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FK%20Pardubice.png",
+        "logo_resolution": {
+          "source": "exact",
+          "confidence": 0.98,
+          "matched_name": "FK Pardubice",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-09-0930-fk-teplice-fk-as-pardubice.png"
+    },
+    {
+      "event_id": "club-friendlies-2027-01-09-1000-1-fc-heidenheim-1846-oh-leuven",
+      "event_name": "1. FC Heidenheim 1846 vs OH Leuven",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T10:00:00Z",
+      "start_time_pkt": "2027-01-09T15:00:00+05:00",
+      "start_timestamp": 1799488800,
+      "display_date": "2027-01-09",
+      "display_time": "03:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "1. FC Heidenheim 1846",
+        "slug": "1-fc-heidenheim-1846",
+        "espn_id": "6418",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6418.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "1. FC Heidenheim 1846",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "OH Leuven",
+        "slug": "oh-leuven",
+        "espn_id": "5579",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/5579.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "OH Leuven",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-09-1000-1-fc-heidenheim-1846-oh-leuven.png"
+    },
+    {
+      "event_id": "club-friendlies-2027-01-09-1000-1-fc-koln-ii-ssvg-velbert",
+      "event_name": "1. FC Köln II vs SSVg Velbert",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T10:00:00Z",
+      "start_time_pkt": "2027-01-09T15:00:00+05:00",
+      "start_timestamp": 1799488800,
+      "display_date": "2027-01-09",
+      "display_time": "03:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "1. FC Köln II",
+        "slug": "1-fc-koln-ii",
+        "espn_id": "11238",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/1-fc-koln-ii.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "SSVg Velbert",
+        "slug": "ssvg-velbert",
+        "espn_id": "6339",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/ssvg-velbert.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-09-1000-1-fc-koln-ii-ssvg-velbert.png"
+    },
+    {
+      "event_id": "club-friendlies-2027-01-09-1000-tbs-pinneberg-1-fc-phonix-lubeck",
+      "event_name": "TBS Pinneberg vs 1. FC Phönix Lübeck",
+      "competition": {
+        "id": "club-friendlies",
+        "name": "Club Friendly Games",
+        "country": "International",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": null
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T10:00:00Z",
+      "start_time_pkt": "2027-01-09T15:00:00+05:00",
+      "start_timestamp": 1799488800,
+      "display_date": "2027-01-09",
+      "display_time": "03:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "TBS Pinneberg",
+        "slug": "tbs-pinneberg",
+        "espn_id": "134301",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/tbs-pinneberg.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "1. FC Phönix Lübeck",
+        "slug": "1-fc-phonix-lubeck",
+        "espn_id": "22272",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/1-fc-phonix-lubeck.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/club.friendly/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/club-friendlies-2027-01-09-1000-tbs-pinneberg-1-fc-phonix-lubeck.png"
     }
   ]
 }

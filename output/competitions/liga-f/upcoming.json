@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2027-01-01T16:38:14.103464+00:00",
+  "generated_at": "2027-01-02T12:16:28.344573+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 1,
+  "total_events": 3,
   "events": [
     {
       "event_id": "liga-f-2027-01-08-1800-real-madrid-dux-logrono",
@@ -38,7 +38,7 @@
         "name": "Real Madrid",
         "slug": "real-madrid",
         "espn_id": "21128",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21128.png",
+        "logo_url": "https://a.espncdn.com/guid/78d4a88f-1e84-3815-8d06-8f57e84077d9/logos/default.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
@@ -50,11 +50,67 @@
         "name": "Dux Logroño",
         "slug": "dux-logrono",
         "espn_id": "21175",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21175.png",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/dux-logrono.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-f-2027-01-08-1800-real-madrid-dux-logrono.png"
+    },
+    {
+      "event_id": "liga-f-2027-01-09-1100-fc-badalona-alaves",
+      "event_name": "FC Badalona vs Alavés",
+      "competition": {
+        "id": "liga-f",
+        "name": "Spanish Liga F",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T11:00:00Z",
+      "start_time_pkt": "2027-01-09T16:00:00+05:00",
+      "start_timestamp": 1799492400,
+      "display_date": "2027-01-09",
+      "display_time": "04:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "FC Badalona",
+        "slug": "fc-badalona",
+        "espn_id": "21149",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21149.png",
         "logo_resolution": {
           "source": "espn_direct",
           "confidence": 1.0,
-          "matched_name": "Dux Logroño",
+          "matched_name": "FC Badalona",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Alavés",
+        "slug": "alaves",
+        "espn_id": "21378",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21378.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Alavés",
           "is_fallback": false
         }
       },
@@ -64,8 +120,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2027-01-01T16:23:50.363192+00:00",
-      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-f-2027-01-08-1800-real-madrid-dux-logrono.png"
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-f-2027-01-09-1100-fc-badalona-alaves.png"
+    },
+    {
+      "event_id": "liga-f-2027-01-09-1130-eibar-barcelona",
+      "event_name": "Eibar vs Barcelona",
+      "competition": {
+        "id": "liga-f",
+        "name": "Spanish Liga F",
+        "country": "Spain",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T11:30:00Z",
+      "start_time_pkt": "2027-01-09T16:30:00+05:00",
+      "start_timestamp": 1799494200,
+      "display_date": "2027-01-09",
+      "display_time": "04:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Eibar",
+        "slug": "eibar",
+        "espn_id": "21376",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/21376.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Eibar",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "Barcelona",
+        "slug": "barcelona",
+        "espn_id": "20091",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20091.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "Barcelona",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/liga-f-2027-01-09-1130-eibar-barcelona.png"
     }
   ]
 }

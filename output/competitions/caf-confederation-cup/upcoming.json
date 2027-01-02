@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2027-01-01T16:38:14.560158+00:00",
+  "generated_at": "2027-01-02T12:16:28.672511+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 2,
+  "total_events": 3,
   "events": [
     {
       "event_id": "caf-confederation-cup-2027-01-08-1300-singida-black-stars-red-arrows",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2027-01-08-1300-singida-black-stars-red-arrows.png"
     },
     {
@@ -120,8 +120,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2027-01-08-1600-al-ahli-tripoli-durban-city.png"
+    },
+    {
+      "event_id": "caf-confederation-cup-2027-01-09-1300-azam-fc-as-far",
+      "event_name": "Azam FC vs AS FAR",
+      "competition": {
+        "id": "caf-confederation-cup",
+        "name": "CAF Confederation Cup",
+        "country": "Africa",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T13:00:00Z",
+      "start_time_pkt": "2027-01-09T18:00:00+05:00",
+      "start_timestamp": 1799499600,
+      "display_date": "2027-01-09",
+      "display_time": "06:00 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "Azam FC",
+        "slug": "azam-fc",
+        "espn_id": "131551",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/azam-fc.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "away_team": {
+        "name": "AS FAR",
+        "slug": "as-far",
+        "espn_id": "21801",
+        "logo_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/fallbacks/as-far.png",
+        "logo_resolution": {
+          "source": "fallback",
+          "confidence": 0.0,
+          "matched_name": null,
+          "is_fallback": true
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.confed/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/caf-confederation-cup-2027-01-09-1300-azam-fc-as-far.png"
     }
   ]
 }

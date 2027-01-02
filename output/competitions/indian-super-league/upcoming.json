@@ -7,9 +7,9 @@
   },
   "timezone": "Asia/Karachi",
   "timezone_label": "PKT (UTC+05:00)",
-  "generated_at": "2027-01-01T16:38:14.310345+00:00",
+  "generated_at": "2027-01-02T12:16:28.500399+00:00",
   "feed_type": "upcoming_30_days",
-  "total_events": 4,
+  "total_events": 5,
   "events": [
     {
       "event_id": "indian-super-league-2027-01-03-1130-east-bengal-fc-odisha-fc",
@@ -64,7 +64,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2027-01-03-1130-east-bengal-fc-odisha-fc.png"
     },
     {
@@ -120,7 +120,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2027-01-03-1400-bengaluru-fc-kerala-blasters-fc.png"
     },
     {
@@ -176,7 +176,7 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2027-01-07-1400-punjab-fc-inter-kashi.png"
     },
     {
@@ -232,8 +232,64 @@
         "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
         "priority_applied": false
       },
-      "last_updated": "2027-01-01T16:23:50.363192+00:00",
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
       "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2027-01-08-1400-chennaiyin-fc-odisha-fc.png"
+    },
+    {
+      "event_id": "indian-super-league-2027-01-09-1130-east-bengal-fc-fc-goa",
+      "event_name": "East Bengal FC vs FC GOA",
+      "competition": {
+        "id": "indian-super-league",
+        "name": "Indian Super League",
+        "country": "India",
+        "round": "Regular Fixture",
+        "group": null,
+        "logo_url": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png"
+      },
+      "round": "Regular Fixture",
+      "source_date": "2027-01-09",
+      "match_date": "2027-01-09",
+      "match_date_utc": "2027-01-09",
+      "match_date_pkt": "2027-01-09",
+      "start_time_utc": "2027-01-09T11:30:00Z",
+      "start_time_pkt": "2027-01-09T16:30:00+05:00",
+      "start_timestamp": 1799494200,
+      "display_date": "2027-01-09",
+      "display_time": "04:30 PM",
+      "display_timezone": "Asia/Karachi",
+      "time_status": "confirmed",
+      "home_team": {
+        "name": "East Bengal FC",
+        "slug": "east-bengal-fc",
+        "espn_id": "8897",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/8897.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "East Bengal FC",
+          "is_fallback": false
+        }
+      },
+      "away_team": {
+        "name": "FC GOA",
+        "slug": "fc-goa",
+        "espn_id": "18003",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18003.png",
+        "logo_resolution": {
+          "source": "espn_direct",
+          "confidence": 1.0,
+          "matched_name": "FC GOA",
+          "is_fallback": false
+        }
+      },
+      "data_source": {
+        "provider": "ESPN",
+        "season": "2026-27",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard",
+        "priority_applied": false
+      },
+      "last_updated": "2027-01-02T12:09:53.214050+00:00",
+      "event_image_url": "https://raw.githubusercontent.com/hashirhamxa/football-data-hash/main/output/images/indian-super-league-2027-01-09-1130-east-bengal-fc-fc-goa.png"
     }
   ]
 }
